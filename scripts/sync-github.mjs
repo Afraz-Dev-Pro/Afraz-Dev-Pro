@@ -254,7 +254,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
     (a, b) => b.stargazerCount - a.stargazerCount || a.name.localeCompare(b.name)
   );
   const labeledRepos = sortedRepos.slice(0, GALAXY_SLOTS.length);
-    };
+
   });
 
   let nextSlot = 0;
