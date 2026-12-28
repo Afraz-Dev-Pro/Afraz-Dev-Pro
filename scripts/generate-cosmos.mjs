@@ -59,3 +59,4 @@ function resolveCalendarData(config) {
     return {
       activeDays: cal.activeDays,
       months: cal.months,
+      activeNights: cal.activeNights ?? cal.activeDays.length,
