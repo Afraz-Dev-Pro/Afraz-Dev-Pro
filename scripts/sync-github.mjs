@@ -250,7 +250,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
       name: repo.name,
       stars: repo.stargazerCount,
       x: prev.x,
-
+      y: prev.y,
     if (!res.ok) {
       throw new Error(`GitHub GraphQL HTTP ${res.status}: ${await res.text()}`);
     }
