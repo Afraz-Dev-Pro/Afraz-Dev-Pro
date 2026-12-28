@@ -96,7 +96,7 @@ function generateSpiralArms(rng, exclusions, arms) {
         `    <circle cx="${fmt(x)}" cy="${fmt(y)}" r="${fmt(r)}" fill="${arm.color}" opacity="${fmt(opacity)}" />`
       );
     }
-  return particles.join("\n");
+  }
 }
 
 function renderMinorRepos(minorRepos) {
