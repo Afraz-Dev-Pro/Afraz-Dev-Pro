@@ -80,3 +80,5 @@ export function buildConstellationCosmosSvg(config) {
     const wave = Math.sin(nx * Math.PI * 2.1 + 0.4) * 48 + Math.cos(nx * Math.PI * 4.2) * 16;
     const z = day.inStreak ? 0.85 : 0.25 + rng() * 0.7;
     const perspective = 0.72 + z * 0.36;
+
+    const x = 48 + nx * (W - 96) + (rng() - 0.5) * 20;
