@@ -267,7 +267,6 @@ export function generateGalaxy(providedConfig = null) {
   }
     </g>
 
-    <!-- Featured starred repository stars -->
   return relPath;
 }
 
