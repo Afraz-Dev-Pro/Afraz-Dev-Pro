@@ -30,7 +30,7 @@ function getLabelExclusions(repos) {
       x1: repo.x - 12,
       x2: repo.x + 18 + labelLen,
       y1: repo.y - 14,
-    .replaceAll(">", "&gt;")
+      y2: repo.y + 14,
     .replaceAll('"', "&quot;")
     .replaceAll("'", "&apos;");
 }
