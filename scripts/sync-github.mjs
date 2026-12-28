@@ -104,3 +104,4 @@ export function computeArms(repos, existingArms = []) {
   const sourceRepos = nonForks.length > 0 ? nonForks : repos;
 
   const byteTotals = new Map();
+  const githubColors = new Map();
