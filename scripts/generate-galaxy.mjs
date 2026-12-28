@@ -38,3 +38,5 @@ function escapeXml(value) {
 function fmt(num) {
   return Number(num).toFixed(2);
 }
+
+/** Label safety boxes so dust particles don't obscure repo text. */
