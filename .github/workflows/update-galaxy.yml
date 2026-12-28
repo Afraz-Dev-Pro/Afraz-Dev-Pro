@@ -34,3 +34,4 @@ jobs:
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "Afraz-Dev-Pro"
             git config user.email "afrazvonlifa@gmail.com"
+            git add galaxy.config.json assets/repo-galaxy-v2.svg README.md
