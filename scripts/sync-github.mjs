@@ -67,7 +67,7 @@ query($login: String!, $cursor: String) {
         isFork
         languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
           edges {
-            }
+            size
           }
         }
       }
