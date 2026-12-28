@@ -160,3 +160,4 @@ export function buildConstellationCosmosSvg(config) {
         const op = 0.62 + rng() * 0.36;
         const col = anchor.inStreak && rng() > 0.35 ? "#fef08a" : midColors[Math.floor(rng() * midColors.length)];
         midStars.push(`<circle cx="${fmt(sx)}" cy="${fmt(sy)}" r="${fmt(r)}" fill="${col}" opacity="${fmt(op)}"/>`);
+        if (rng() > 0.94 && sy < 295) {
