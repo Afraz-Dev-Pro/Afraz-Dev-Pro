@@ -158,3 +158,4 @@ export function buildConstellationCosmosSvg(config) {
       } else if (layerRoll < 0.96) {
         const r = 0.78 + rng() * 0.62;
         const op = 0.62 + rng() * 0.36;
+        const col = anchor.inStreak && rng() > 0.35 ? "#fef08a" : midColors[Math.floor(rng() * midColors.length)];
