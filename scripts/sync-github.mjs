@@ -144,7 +144,7 @@ export function computeCalendarSummary(weeks) {
     } else {
       runLen = 0;
     }
-
+  }
   // Preserve visual positions for repos already placed in the galaxy
   topRepos.forEach((repo, i) => {
     const prev = existingByName.get(repo.name);
