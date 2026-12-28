@@ -198,7 +198,7 @@ export function buildGalaxySvg(config) {
       <stop offset="0%" stop-color="#eab308" stop-opacity="0.11" />
       <stop offset="60%" stop-color="#854d0e" stop-opacity="0.03" />
       <stop offset="100%" stop-color="${OBSIDIAN_THEME.bgMid}" stop-opacity="0" />
-
+    </radialGradient>
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${WIDTH} ${HEIGHT}" width="${WIDTH}" height="${HEIGHT}" role="img" aria-labelledby="galaxyTitle galaxyDesc">
   <title id="galaxyTitle">@${escapeXml(config.username)} Repo Galaxy</title>
   <desc id="galaxyDesc">${config.totalStars} stars across ${config.totalRepos} repositories and ${formattedContributions} contributions. Language arms: ${config.arms.map((a) => `${a.name} ${a.percent}%`).join(", ")}.</desc>
