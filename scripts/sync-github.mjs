@@ -14,3 +14,4 @@ const LANGUAGE_PALETTE = {
   Kotlin: "#a855f7",
   PLpgSQL: "#4c8cb5",
   Python: "#38bdf8",
+  Rust: "#f97316",
