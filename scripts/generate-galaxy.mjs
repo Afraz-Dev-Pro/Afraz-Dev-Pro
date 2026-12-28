@@ -131,7 +131,7 @@ function renderFeaturedRepos(repos) {
       <radialGradient id="${gradId}" cx="50%" cy="50%" r="50%">
         <stop offset="0%" stop-color="${repo.color}" stop-opacity="0.72" />
         <stop offset="45%" stop-color="${repo.color}" stop-opacity="0.24" />
-        `    <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(repo.r)}" fill="${repo.color}" opacity="0.92" />`,
+        <stop offset="100%" stop-color="${repo.color}" stop-opacity="0" />
         `    <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(repo.r * 0.45)}" fill="#ffffff" opacity="0.85" />`,
       ].join("\n");
     })
