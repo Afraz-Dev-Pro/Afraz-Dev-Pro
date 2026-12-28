@@ -82,7 +82,7 @@ query($login: String!, $cursor: String) {
 
 export function computeLongestStreak(weeks) {
   const days = [];
-  }
+  for (const week of weeks || []) {
   days.sort((a, b) => a.date.localeCompare(b.date));
 
   let longest = 0;
