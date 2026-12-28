@@ -406,6 +406,7 @@ async function fetchGitHubUser(login, token) {
   };
 }
 
+async function main() {
   );
 }
 
