@@ -180,7 +180,7 @@ export function computeCalendarSummary(weeks) {
         day: d.day,
         count: d.count,
         inStreak: streakDates.has(d.date),
-  return result;
+      });
 }
 
 export function applyGitHubData(config, userData) {
