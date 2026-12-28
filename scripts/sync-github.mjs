@@ -105,7 +105,7 @@ export function computeLongestStreak(weeks) {
 export function computeCalendarSummary(weeks) {
   const flatDays = [];
   (weeks || []).forEach((week, weekIdx) => {
-  let totalBytes = 0;
+    (week.contributionDays || []).forEach((day, idx) => {
 
   for (const repo of sourceRepos) {
     for (const edge of repo.languages?.edges || []) {
