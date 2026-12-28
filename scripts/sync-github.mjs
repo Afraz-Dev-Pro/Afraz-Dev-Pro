@@ -89,7 +89,7 @@ query($login: String!, $cursor: String) {
         languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
           edges {
             size
-  let longest = 0;
+            node {
   let current = 0;
   for (const day of days) {
     if (day.contributionCount > 0) {
