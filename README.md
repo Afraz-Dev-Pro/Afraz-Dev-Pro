@@ -61,3 +61,4 @@ Frontend &amp; Full-Stack Engineer · TypeScript · JavaScript · Kotlin
     <img src="https://img.shields.io/badge/GitHub-afraz--dev--pro-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <!-- Uncomment and fill in your links:
+  <a href="https://linkedin.com/in/YOUR-HANDLE">
