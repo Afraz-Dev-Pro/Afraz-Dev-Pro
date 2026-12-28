@@ -72,3 +72,4 @@ export function buildConstellationCosmosSvg(config) {
   const rng = createRng(7741);
   const W = 960;
   const H = 460;
+  const { activeDays, months, activeNights } = resolveCalendarData(config);
