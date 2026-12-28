@@ -66,7 +66,7 @@ query($login: String!, $cursor: String) {
         stargazerCount
         isFork
         languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
-              color
+          edges {
             }
           }
         }
