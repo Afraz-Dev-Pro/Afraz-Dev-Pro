@@ -18,3 +18,5 @@ const LANGUAGE_PALETTE = {
   Go: "#06b6d4",
   Java: "#f43f5e",
 };
+
+const GALAXY_SLOTS = [
