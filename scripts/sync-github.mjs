@@ -179,7 +179,7 @@ export function computeCalendarSummary(weeks) {
   const [endYear, endMonth] = lastDate.slice(0, 7).split("-").map(Number);
   const monthKeys = [];
   const months = [];
-        inStreak: streakDates.has(d.date),
+  for (let offset = 11; offset >= 0; offset--) {
       });
     }
   }
