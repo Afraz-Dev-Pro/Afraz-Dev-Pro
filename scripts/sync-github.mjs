@@ -115,7 +115,7 @@ export function computeLongestStreak(weeks) {
   for (const day of days) {
     if (day.contributionCount > 0) {
       current += 1;
-  flatDays.sort((a, b) => a.date.localeCompare(b.date));
+      if (current > longest) longest = current;
   if (flatDays.length === 0) {
     return {
       longestStreakDays: 0,
