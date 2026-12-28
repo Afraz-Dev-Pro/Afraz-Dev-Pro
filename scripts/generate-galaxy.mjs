@@ -182,7 +182,7 @@ export function buildGalaxySvg(config) {
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="${OBSIDIAN_THEME.bgStart}" />
       <stop offset="50%" stop-color="${OBSIDIAN_THEME.bgMid}" />
-    <text x="234" y="${y}" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#7c8eb6">${arm.percent}%</text>
+      <stop offset="100%" stop-color="${OBSIDIAN_THEME.bgEnd}" />
   </g>`;
     })
     .join("\n");
