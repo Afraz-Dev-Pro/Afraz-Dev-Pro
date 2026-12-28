@@ -11,3 +11,4 @@ const config = JSON.parse(fs.readFileSync(configPath, "utf8"));
 
 const WIDTH = 960;
 const HEIGHT = 480;
+const GALAXY_CX = 648;
