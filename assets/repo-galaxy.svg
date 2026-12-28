@@ -467,3 +467,4 @@
     <defs>
       <radialGradient id="starHalo1" cx="50%" cy="50%" r="50%">
         <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.72" />
+        <stop offset="45%" stop-color="#3b82f6" stop-opacity="0.24" />
