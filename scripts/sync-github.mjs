@@ -108,3 +108,4 @@ export function computeArms(repos, existingArms = []) {
   let totalBytes = 0;
 
   for (const repo of sourceRepos) {
+    for (const edge of repo.languages?.edges || []) {
