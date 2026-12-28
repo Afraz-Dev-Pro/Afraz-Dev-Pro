@@ -28,3 +28,4 @@ function synthesizeFallbackCalendar(totalTarget, longestStreakDays) {
     activeDays.push({
       month: 11,
       week: 47.4 + i * 0.34,
+      day: i % 7,
