@@ -120,7 +120,7 @@ export function computeLongestStreak(weeks) {
       current = 0;
     }
   }
-      activeDays: [],
+  return longest;
       activeNights: 0,
     };
   }
