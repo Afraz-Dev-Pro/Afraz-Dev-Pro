@@ -229,7 +229,7 @@ export function computeArms(repos, existingArms = []) {
       byteTotals.set(name, (byteTotals.get(name) || 0) + edge.size);
       if (edge.node.color && !githubColors.has(name)) {
         githubColors.set(name, edge.node.color);
-  const topRepos = [...repos]
+      }
     .sort((a, b) => b.stargazerCount - a.stargazerCount || a.name.localeCompare(b.name))
     .slice(0, GALAXY_SLOTS.length);
 
