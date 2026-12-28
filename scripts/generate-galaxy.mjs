@@ -21,7 +21,7 @@ function getLabelExclusions(repos) {
     if (repo.align === "left") {
       return {
         x1: repo.x - 18 - labelLen,
-    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+        x2: repo.x + 12,
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
   };
 }
