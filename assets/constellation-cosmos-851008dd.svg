@@ -96,3 +96,4 @@
     </g>
     <g>
       <circle cx="138.00" cy="312" r="2.1" fill="#38bdf8" opacity="0.95"/>
+      <text x="138.00" y="330" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#94a3b8">FEB</text>
