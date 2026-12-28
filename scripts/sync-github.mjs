@@ -281,7 +281,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
   let nextSlot = 0;
   for (let i = 0; i < labeledRepos.length; i++) {
     if (result[i]) continue;
-  const calendarSummary = calendar?.weeks ? computeCalendarSummary(calendar.weeks) : null;
+    while (usedSlots.has(nextSlot) && nextSlot < GALAXY_SLOTS.length - 1) {
   const longestStreakDays = calendarSummary ? calendarSummary.longestStreakDays : config.longestStreakDays;
   const followers = userData.followers?.totalCount ?? config.followers;
 
