@@ -40,7 +40,7 @@
     <circle cx="703" cy="278" r="210" fill="url(#nebulaPurple)" />
     <circle cx="583" cy="196" r="185" fill="url(#nebulaGold)" />
 
-    <circle cx="583" cy="196" r="185" fill="url(#nebulaGold)" />
+    <g>
 
     <!-- Distant background starfield -->
     <g>
