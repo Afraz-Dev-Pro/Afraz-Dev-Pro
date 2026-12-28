@@ -51,3 +51,4 @@ function synthesizeFallbackCalendar(totalTarget, longestStreakDays) {
   }));
 
   return { activeDays, months, activeNights: activeDays.length };
+}
