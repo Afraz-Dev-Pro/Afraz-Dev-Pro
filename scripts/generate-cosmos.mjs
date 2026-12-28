@@ -315,3 +315,4 @@ export function buildDeepSpaceGravitySvg(config) {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="gravityTitle gravityDesc">
   <title id="gravityTitle">@${escapeXml(config.username)} Deep Space Gravity</title>
+  <desc id="gravityDesc">${config.totalStars} stars, ${config.followers} followers, ${config.totalRepos} repositories, ${config.longestStreakDays} days in a row.</desc>
