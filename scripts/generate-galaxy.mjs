@@ -94,3 +94,4 @@ function generateSpiralArms(rng, exclusions) {
 
   const tilt = (-15 * Math.PI) / 180;
   const cosT = Math.cos(tilt);
+  const sinT = Math.sin(tilt);
