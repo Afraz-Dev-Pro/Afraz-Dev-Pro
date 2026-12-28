@@ -73,3 +73,5 @@ export function buildConstellationCosmosSvg(config) {
   const W = 960;
   const H = 460;
   const { activeDays, months, activeNights } = resolveCalendarData(config);
+
+  const anchors = activeDays.map((day, idx) => {
