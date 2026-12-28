@@ -204,7 +204,7 @@ export function computeCalendarSummary(weeks) {
       });
     }
   }
-      if (!name || !edge.size) continue;
+
       byteTotals.set(name, (byteTotals.get(name) || 0) + edge.size);
       if (edge.node.color && !githubColors.has(name)) {
         githubColors.set(name, edge.node.color);
