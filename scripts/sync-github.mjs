@@ -151,7 +151,7 @@ export function computeCalendarSummary(weeks) {
     for (let i = bestStart; i <= bestEnd; i++) {
       streakDates.add(flatDays[i].date);
     }
-      usedSlots.add(slotIdx);
+  }
     }
     result[i] = {
       name: repo.name,
