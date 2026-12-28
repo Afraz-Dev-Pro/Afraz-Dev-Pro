@@ -272,7 +272,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
       stars: repo.stargazerCount,
       x: prev.x,
       y: prev.y,
-  return result;
+      color: prev.color,
 }
 
 export function applyGitHubData(config, userData) {
