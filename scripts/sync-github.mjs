@@ -313,6 +313,7 @@ function normalizeRel(p) {
 }
 
 export function updateReadmeStats(readmeText, config, svgPaths = null) {
+  const formattedContribs = Number(config.contributionsLastYear).toLocaleString("en-US");
   );
 }
 
