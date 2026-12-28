@@ -147,7 +147,7 @@ function renderFeaturedRepos(repos) {
 }
 
 function renderArmsLegend(arms) {
-      const isLeft = repo.align === "left";
+  const startY = 304;
       const textX = isLeft ? repo.x - (coreR + 14) : repo.x + (coreR + 14);
       const anchor = isLeft ? "end" : "start";
       const textY = repo.y + 4.5;
