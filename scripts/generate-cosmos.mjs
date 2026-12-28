@@ -339,3 +339,4 @@ export function buildDeepSpaceGravitySvg(config) {
       <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.16"/>
       <stop offset="35%" stop-color="#ec4899" stop-opacity="0.14"/>
       <stop offset="68%" stop-color="#f59e0b" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.18"/>
