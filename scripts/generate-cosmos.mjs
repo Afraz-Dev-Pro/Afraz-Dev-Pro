@@ -268,3 +268,4 @@ export function buildDeepSpaceGravitySvg(config) {
   for (let i = 0; i < 185; i++) {
     const x = 14 + rng() * (W - 28);
     const y = 12 + rng() * (H - 24);
+    const r = 0.4 + rng() * 0.95;
