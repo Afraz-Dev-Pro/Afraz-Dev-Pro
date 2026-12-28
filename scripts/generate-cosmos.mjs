@@ -41,3 +41,4 @@ function synthesizeFallbackCalendar(totalTarget, longestStreakDays) {
       i === activeDays.length - 1
         ? Math.max(1, totalTarget - assigned)
         : Math.max(1, Math.round((activeDays[i].weight / totalWeight) * totalTarget));
+    activeDays[i].count = count;
