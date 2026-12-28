@@ -134,7 +134,7 @@ function renderFeaturedRepos(repos) {
         <stop offset="100%" stop-color="${repo.color}" stop-opacity="0" />
       </radialGradient>
     </defs>
-    })
+    <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(outerR)}" fill="url(#${gradId})" />
     .join("\n");
 }
 
