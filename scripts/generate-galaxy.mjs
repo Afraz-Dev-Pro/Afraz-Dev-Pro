@@ -37,3 +37,4 @@ function escapeXml(value) {
 
 function fmt(num) {
   return Number(num).toFixed(2);
+}
