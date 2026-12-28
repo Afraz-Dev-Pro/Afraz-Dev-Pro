@@ -374,3 +374,5 @@ ${pulsarNodes}
 </svg>
 `;
 }
+
+export function generateCosmosCards(providedConfig = null) {
