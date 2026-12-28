@@ -426,6 +426,7 @@ async function main() {
     const nextReadme = updateReadmeStats(readmeText, nextConfig, {
       galaxyRelPath,
       cosmosRelPath,
+      gravityRelPath,
   );
 }
 
