@@ -324,6 +324,7 @@ export function updateReadmeStats(readmeText, config, svgPaths = null) {
   const paths =
     typeof svgPaths === "string"
       ? { galaxyRelPath: svgPaths }
+      : svgPaths || {};
   );
 }
 
