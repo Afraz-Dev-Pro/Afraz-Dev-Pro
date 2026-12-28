@@ -54,3 +54,4 @@ function synthesizeFallbackCalendar(totalTarget, longestStreakDays) {
 }
 
 function resolveCalendarData(config) {
+  const cal = config.calendar;
