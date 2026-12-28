@@ -231,3 +231,4 @@ function buildSvg() {
   </defs>
 
   <g clip-path="url(#cardClip)">
+    <!-- Deep space card background -->
