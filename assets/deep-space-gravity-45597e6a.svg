@@ -49,3 +49,4 @@
     </g>
     <circle cx="114" cy="120" r="27" fill="#020306" stroke="#fde047" stroke-width="1.6"/>
     <g transform="translate(114 120) rotate(-14)">
+      <path d="M -76 0 A 76 16 0 0 0 76 0" fill="none" stroke="url(#diskGrad)" stroke-width="7" opacity="0.88"/>
