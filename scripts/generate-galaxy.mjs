@@ -144,3 +144,5 @@ function renderFeaturedRepos(repos) {
       const midR = coreR * 2.15;
       const outerR = coreR * 4.4;
       const gradId = `starHalo${idx}`;
+
+      const isLeft = repo.align === "left";
