@@ -40,7 +40,7 @@ function inExclusions(x, y, boxes) {
   if (x < 290 && y > 40 && y < 425) return true;
   return boxes.some((b) => x >= b.x1 && x <= b.x2 && y >= b.y1 && y <= b.y2);
 }
-function generateBackgroundStars(rng, exclusions) {
+
   const stars = [];
   const palette = ["#e2e8f0", "#cbd5e1", "#93c5fd", "#c4b5fd", "#fef08a"];
   for (let i = 0; i < 155; i++) {
