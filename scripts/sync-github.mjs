@@ -374,6 +374,7 @@ async function fetchGitHubUser(login, token) {
       }),
     });
 
+    if (!res.ok) {
   );
 }
 
