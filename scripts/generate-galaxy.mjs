@@ -261,7 +261,7 @@ export function generateGalaxy(providedConfig = null) {
       /src="\.\/assets\/repo-galaxy[^"]*\.svg"/,
       `src="./${relPath}"`
     );
-
+    if (nextReadme !== readmeText) {
     <!-- Secondary public repositories -->
     <g>
 ${minorRepos}
