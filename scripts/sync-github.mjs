@@ -280,3 +280,5 @@ async function main() {
   if (!token) {
     throw new Error("Missing GITHUB_TOKEN or GH_STATS_TOKEN environment variable.");
   }
+
+  const currentConfig = JSON.parse(fs.readFileSync(configPath, "utf8"));
