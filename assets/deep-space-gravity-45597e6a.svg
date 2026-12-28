@@ -96,3 +96,4 @@
         </linearGradient>
       </defs>
       <circle cx="482" cy="112" r="32" fill="none" stroke="#f472b6" stroke-width="0.9" opacity="0.34"/>
+      <circle cx="482" cy="112" r="38" fill="none" stroke="#eab308" stroke-width="0.65" stroke-dasharray="1 6" opacity="0.3"/>
