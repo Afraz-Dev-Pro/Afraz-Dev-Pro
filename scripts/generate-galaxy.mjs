@@ -86,7 +86,7 @@ function generateSpiralArms(rng, exclusions, arms) {
       const x = GALAXY_CX + (lx * cosT - ly * sinT);
       const y = GALAXY_CY + (lx * sinT + ly * cosT);
 
-  // Four tilted spiral arms matching the language arm colors
+      if (x < 260 || x > WIDTH - 16 || y < 16 || y > HEIGHT - 16) continue;
   const armSpecs = [
     { baseAngle: 2.85, color: colors[0] || defaultColors[0], count: 95, maxR: 270, turns: 1.15 },
     { baseAngle: -0.35, color: colors[1] || defaultColors[1], count: 85, maxR: 260, turns: 1.18 },
