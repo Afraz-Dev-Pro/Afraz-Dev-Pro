@@ -94,7 +94,7 @@ query($login: String!, $cursor: String) {
               color
             }
           }
-      if (current > longest) longest = current;
+        }
     } else {
       current = 0;
     }
