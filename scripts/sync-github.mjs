@@ -197,7 +197,7 @@ export function computeArms(repos, existingArms = []) {
   const nonForks = repos.filter((r) => !r.isFork);
   const sourceRepos = nonForks.length > 0 ? nonForks : repos;
 
-    totalStars,
+  const byteTotals = new Map();
     totalRepos,
     contributionsLastYear,
     longestStreakDays,
