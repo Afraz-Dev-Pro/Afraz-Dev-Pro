@@ -314,6 +314,7 @@ function normalizeRel(p) {
 
 export function updateReadmeStats(readmeText, config, svgPaths = null) {
   const formattedContribs = Number(config.contributionsLastYear).toLocaleString("en-US");
+  const galaxyAlt = `${config.username} Repo Galaxy — ${config.totalStars} stars across ${config.totalRepos} repositories and ${formattedContribs} contributions`;
   );
 }
 
