@@ -52,3 +52,4 @@ function getLabelExclusions(repos) {
       };
     }
     return {
+      x1: repo.x - 12,
