@@ -383,3 +383,4 @@ export function generateCosmosCards(providedConfig = null) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const { cosmosRelPath, gravityRelPath } = generateCosmosCards();
