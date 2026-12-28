@@ -30,3 +30,4 @@ jobs:
         run: node scripts/sync-github.mjs
 
       - name: Commit and push updated stats
+        run: |
