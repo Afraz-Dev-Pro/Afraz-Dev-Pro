@@ -282,7 +282,6 @@ ${featuredRepos}
 ${armsLegend}
   </g>
 
-  <!-- Crisp border -->
   return relPath;
 }
 
