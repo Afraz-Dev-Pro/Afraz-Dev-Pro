@@ -237,7 +237,7 @@ export function computeArms(repos, existingArms = []) {
   if (totalBytes === 0) return existingArms;
 
   const ranked = [...byteTotals.entries()]
-  const result = new Array(topRepos.length);
+    .sort((a, b) => b[1] - a[1])
 
   topRepos.forEach((repo, i) => {
     const prev = existingByName.get(repo.name);
