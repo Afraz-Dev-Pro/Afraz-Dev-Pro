@@ -183,3 +183,4 @@ function renderArmsLegend(arms) {
     <text x="234" y="${y}" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#7c8eb6">${arm.percent}%</text>
   </g>`;
     })
+    .join("\n");
