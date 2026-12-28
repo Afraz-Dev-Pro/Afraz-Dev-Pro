@@ -150,7 +150,7 @@ function renderArmsLegend(arms) {
   const startY = 304;
   const rowPitch = 30;
   return arms
-      const textY = repo.y + 4.5;
+    .map((arm, idx) => {
 
       return `  <g>
     <defs>
