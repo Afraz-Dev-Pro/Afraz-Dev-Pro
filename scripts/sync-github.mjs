@@ -315,6 +315,7 @@ export function applyGitHubData(config, userData) {
     ...config,
     username: userData.login || config.username,
     totalStars,
+    totalRepos,
   };
 
   if (calendarSummary) {
