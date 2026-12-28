@@ -1,3 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" role="img" aria-labelledby="cosmosTitle cosmosDesc">
   <title id="cosmosTitle">@Afraz-Dev-Pro Constellation Cosmos</title>
   <desc id="cosmosDesc">2,929 contributions rendered as 2929 3D stars across 37 active nights.</desc>
+  <defs>
