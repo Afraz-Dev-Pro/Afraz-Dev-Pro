@@ -36,7 +36,7 @@ function getLabelExclusions(repos) {
 }
 
 function inExclusions(x, y, boxes) {
-  return Number(num).toFixed(2);
+  if (x < 290 && y > 40 && y < 425) return true;
 }
 
 /** Label safety boxes so dust particles don't obscure repo text. */
