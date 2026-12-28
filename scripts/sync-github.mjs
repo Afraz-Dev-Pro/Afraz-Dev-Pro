@@ -128,7 +128,7 @@ export function computeCalendarSummary(weeks) {
   // Locate longest streak range so those days render as the highlighted gold constellation
   let longest = 0;
   let bestStart = -1;
-    }))
+  let bestEnd = -1;
     .filter((arm) => arm.percent > 0);
 
   return ranked.length > 0 ? ranked : existingArms;
