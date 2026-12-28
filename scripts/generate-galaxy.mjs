@@ -72,3 +72,4 @@ function generateBackgroundStars(rng, exclusions) {
     const x = 18 + rng() * (WIDTH - 36);
     const y = 18 + rng() * (HEIGHT - 36);
     if (inExclusions(x, y, exclusions)) continue;
+    const r = 0.55 + rng() * 1.15;
