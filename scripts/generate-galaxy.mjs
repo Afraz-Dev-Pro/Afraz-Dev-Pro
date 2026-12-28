@@ -135,7 +135,7 @@ function renderFeaturedRepos(repos) {
         : Math.max(10, Math.floor((940 - textX - (hasStars ? 28 : 0)) / 6.8));
       const displayName =
         repo.name.length > maxChars ? `${repo.name.slice(0, maxChars - 1)}…` : repo.name;
-    <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(midR)}" fill="${repo.color}" opacity="0.34" />
+
     <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(coreR)}" fill="${repo.color}" />
     <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(coreR * 0.48)}" fill="${repo.coreColor}" />
     <text x="${fmt(textX)}" y="${fmt(textY)}" text-anchor="${anchor}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="-0.15">
