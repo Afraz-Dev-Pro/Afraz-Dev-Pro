@@ -359,3 +359,4 @@ export function buildDeepSpaceGravitySvg(config) {
     <g transform="translate(114 ${centerY + 8}) rotate(-14)">
       <ellipse cx="0" cy="-10" rx="34" ry="26" fill="none" stroke="#fde68a" stroke-width="3.2" opacity="0.55"/>
       <ellipse cx="0" cy="6" rx="32" ry="22" fill="none" stroke="#c084fc" stroke-width="2.2" opacity="0.35"/>
+      <ellipse cx="0" cy="0" rx="76" ry="16" fill="none" stroke="url(#diskGrad)" stroke-width="7" opacity="0.48"/>
