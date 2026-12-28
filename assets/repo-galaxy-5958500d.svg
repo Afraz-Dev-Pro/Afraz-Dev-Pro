@@ -465,7 +465,7 @@
       </radialGradient>
     </defs>
     <circle cx="644" cy="324" r="22.49" fill="url(#starHalo1)" />
-      <radialGradient id="starHalo1" cx="50%" cy="50%" r="50%">
+    <circle cx="644" cy="324" r="10.99" fill="#e11d48" opacity="0.34" />
         <stop offset="0%" stop-color="#e11d48" stop-opacity="0.72" />
         <stop offset="45%" stop-color="#e11d48" stop-opacity="0.24" />
         <stop offset="100%" stop-color="#e11d48" stop-opacity="0" />
