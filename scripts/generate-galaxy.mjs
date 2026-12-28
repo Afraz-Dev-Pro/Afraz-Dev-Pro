@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { fileURLToPath, pathToFileURL } from "node:url";
+import { createRng, escapeXml, fmt, OBSIDIAN_THEME, writeHashedSvg } from "./svg-utils.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, "..");
