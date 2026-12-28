@@ -232,3 +232,4 @@ export function buildConstellationCosmosSvg(config) {
   </defs>
   <g clip-path="url(#clipCosmos)">
     <rect width="${W}" height="${H}" fill="url(#obsidianBg)"/>
+    <rect width="${W}" height="${H}" fill="url(#nebulaA)"/>
