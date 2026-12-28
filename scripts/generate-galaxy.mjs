@@ -167,3 +167,4 @@ function renderFeaturedRepos(repos) {
     </text>
   </g>`;
     })
+    .join("\n");
