@@ -58,7 +58,7 @@ query($login: String!, $cursor: String) {
     ) {
       totalCount
       pageInfo {
-        name
+        hasNextPage
         stargazerCount
         isFork
         languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
