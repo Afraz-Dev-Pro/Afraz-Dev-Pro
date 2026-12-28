@@ -300,6 +300,7 @@ export function computeMinorRepos(repos) {
   const overflowCount = Math.max(0, repos.length - GALAXY_SLOTS.length);
   return OVERFLOW_MINOR_SLOTS.slice(0, overflowCount);
 }
+
   };
 
   if (calendarSummary) {
