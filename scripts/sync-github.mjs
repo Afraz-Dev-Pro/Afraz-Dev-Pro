@@ -133,7 +133,7 @@ export function computeCalendarSummary(weeks) {
   let runLen = 0;
 
   for (let i = 0; i < flatDays.length; i++) {
-
+    if (flatDays[i].count > 0) {
 export function computeFeaturedRepos(repos, existingFeatured = []) {
   const topRepos = [...repos]
     .sort((a, b) => b.stargazerCount - a.stargazerCount || a.name.localeCompare(b.name))
