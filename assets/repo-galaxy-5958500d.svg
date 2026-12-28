@@ -415,7 +415,7 @@
     </g>
 
     <g transform="translate(648 244) rotate(-15)">
-    <circle cx="777.68" cy="187.09" r="2.06" fill="#4c8cb5" opacity="0.75" />
+      <ellipse cx="0" cy="0" rx="88" ry="34" fill="#4338ca" opacity="0.11" />
     </g>
 
     <!-- Tilted galactic core -->
