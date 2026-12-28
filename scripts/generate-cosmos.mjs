@@ -62,3 +62,4 @@ function resolveCalendarData(config) {
       activeNights: cal.activeNights ?? cal.activeDays.length,
     };
   }
+  return synthesizeFallbackCalendar(
