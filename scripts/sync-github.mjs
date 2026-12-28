@@ -292,7 +292,7 @@ export function applyGitHubData(config, userData) {
     totalRepos,
     contributionsLastYear,
     longestStreakDays,
-
+    followers,
   fs.writeFileSync(configPath, `${JSON.stringify(nextConfig, null, 2)}\n`, "utf8");
   const svgRelPath = generateGalaxy();
 
