@@ -50,3 +50,4 @@ export function writeHashedSvg(assetsDir, prefix, svgContent) {
   fs.mkdirSync(assetsDir, { recursive: true });
   const pattern = new RegExp(`^${prefix}(?:-[0-9a-f]{8}|-v\\d+)?\\.svg$`);
   for (const entry of fs.readdirSync(assetsDir)) {
+    if (pattern.test(entry) && entry !== filename) {
