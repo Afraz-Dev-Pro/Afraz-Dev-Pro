@@ -122,7 +122,7 @@ export function computeCalendarSummary(weeks) {
       months: MONTH_NAMES.map((name) => ({ name, count: 0 })),
       activeDays: [],
       activeNights: 0,
-    .sort((a, b) => b[1] - a[1])
+    };
     .slice(0, 4)
     .map(([name, size]) => ({
       name,
