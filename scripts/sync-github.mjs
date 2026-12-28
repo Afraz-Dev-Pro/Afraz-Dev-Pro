@@ -125,7 +125,7 @@ export function computeLongestStreak(weeks) {
 
 export function computeCalendarSummary(weeks) {
   const flatDays = [];
-  // Locate longest streak range so those days render as the highlighted gold constellation
+  (weeks || []).forEach((week, weekIdx) => {
   let longest = 0;
   let bestStart = -1;
   let bestEnd = -1;
