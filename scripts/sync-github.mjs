@@ -13,7 +13,7 @@ const MONTH_NAMES = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SE
 
 const LANGUAGE_PALETTE = {
   TypeScript: "#3b82f6",
-  Python: "#38bdf8",
+  JavaScript: "#eab308",
   Rust: "#f97316",
   Go: "#06b6d4",
   Java: "#f43f5e",
