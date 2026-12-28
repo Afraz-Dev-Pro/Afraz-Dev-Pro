@@ -23,7 +23,7 @@ function getLabelExclusions(repos) {
       return {
         x1: repo.x - 16 - labelLen,
         x2: repo.x + 12,
-        y2: repo.y + 14,
+        y1: repo.y - 13,
       };
     }
     return {
