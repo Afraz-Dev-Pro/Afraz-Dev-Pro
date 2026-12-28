@@ -429,6 +429,7 @@ async function main() {
       gravityRelPath,
     });
     if (nextReadme !== readmeText) {
+      fs.writeFileSync(readmePath, nextReadme, "utf8");
   );
 }
 
