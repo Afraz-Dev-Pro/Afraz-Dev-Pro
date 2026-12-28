@@ -161,7 +161,7 @@ export function computeCalendarSummary(weeks) {
         longest = runLen;
         bestStart = runStart;
         bestEnd = i;
-    const m = (totalMonths % 12) + 1;
+      }
     monthKeys.push(`${y}-${String(m).padStart(2, "0")}`);
     months.push({ name: MONTH_NAMES[m - 1], count: 0 });
   }
