@@ -179,3 +179,4 @@ export function buildConstellationCosmosSvg(config) {
 
   const displayedTotal = Number(config.contributionsLastYear) || totalStars;
   const formattedTotal = displayedTotal.toLocaleString("en-US");
+  const maxMonth = Math.max(...months.map((m) => m.count), 1);
