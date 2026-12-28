@@ -211,7 +211,7 @@ export function computeCalendarSummary(weeks) {
     activeDays,
     activeNights: activeDays.length,
   };
-  }
+}
 
   if (totalBytes === 0) return existingArms;
 
