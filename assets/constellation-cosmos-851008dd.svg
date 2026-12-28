@@ -22,3 +22,4 @@
     </radialGradient>
     <linearGradient id="textScrim" x1="0%" y1="100%" x2="0%" y2="0%">
       <stop offset="0%" stop-color="#05060a" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#05060a" stop-opacity="0.65"/>
