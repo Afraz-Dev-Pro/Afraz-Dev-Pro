@@ -58,3 +58,4 @@ query($login: String!, $cursor: String) {
         endCursor
       }
       nodes {
+        name
