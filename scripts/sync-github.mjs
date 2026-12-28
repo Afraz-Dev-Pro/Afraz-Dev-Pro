@@ -300,7 +300,7 @@ export function applyGitHubData(config, userData) {
   if (calendarSummary) {
     next.calendar = {
       months: calendarSummary.months,
-      fs.writeFileSync(readmePath, nextReadme, "utf8");
+      activeDays: calendarSummary.activeDays,
     }
   }
 
