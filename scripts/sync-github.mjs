@@ -126,7 +126,7 @@ export function computeLongestStreak(weeks) {
 export function computeCalendarSummary(weeks) {
   const flatDays = [];
   (weeks || []).forEach((week, weekIdx) => {
-  let longest = 0;
+    (week.contributionDays || []).forEach((day, idx) => {
   let bestStart = -1;
   let bestEnd = -1;
   let runStart = -1;
