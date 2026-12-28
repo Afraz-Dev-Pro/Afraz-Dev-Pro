@@ -68,7 +68,7 @@ query($login: String!, $cursor: String) {
             weekday
           }
         }
-            node {
+      }
               name
               color
             }
