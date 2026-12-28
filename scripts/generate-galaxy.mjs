@@ -309,7 +309,6 @@ export function generateGalaxy() {
     const nextReadme = readmeText.replace(
       /src="\.\/assets\/repo-galaxy[^"]*\.svg"/,
       `src="./${relPath}"`
-    );
   return relPath;
 }
 
