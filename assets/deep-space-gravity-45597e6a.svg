@@ -68,3 +68,4 @@
           <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
         </linearGradient>
       </defs>
+      <circle cx="300" cy="112" r="32" fill="none" stroke="#2dd4bf" stroke-width="0.9" opacity="0.34"/>
