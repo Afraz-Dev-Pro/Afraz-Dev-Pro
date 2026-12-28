@@ -427,6 +427,7 @@ async function main() {
       galaxyRelPath,
       cosmosRelPath,
       gravityRelPath,
+    });
   );
 }
 
