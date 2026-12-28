@@ -416,6 +416,7 @@ async function main() {
   const userData = await fetchGitHubUser(currentConfig.username, token);
   const nextConfig = applyGitHubData(currentConfig, userData);
 
+  fs.writeFileSync(configPath, `${JSON.stringify(nextConfig, null, 2)}\n`, "utf8");
   );
 }
 
