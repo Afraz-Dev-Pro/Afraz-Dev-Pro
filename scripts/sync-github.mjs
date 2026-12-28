@@ -227,7 +227,7 @@ export function computeArms(repos, existingArms = []) {
 
   return ranked.length > 0 ? ranked : existingArms;
 }
-    newStatsLine
+
   );
   return updated;
 }
