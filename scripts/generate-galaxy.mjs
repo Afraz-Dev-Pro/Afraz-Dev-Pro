@@ -100,7 +100,7 @@ function generateSpiralArms(rng, exclusions, arms) {
 }
 
 function renderMinorRepos(minorRepos) {
-      const progress = Math.pow(rng(), 0.78); // slightly denser closer to core
+  return minorRepos
       const radius = 26 + progress * arm.maxR;
       const theta = arm.baseAngle + progress * Math.PI * arm.turns;
       const spread = (rng() - 0.5) * (14 + progress * 30);
