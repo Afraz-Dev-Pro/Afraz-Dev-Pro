@@ -153,3 +153,4 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
     if (slotIdx !== -1 && !usedSlots.has(slotIdx)) {
       usedSlots.add(slotIdx);
     }
+    result[i] = {
