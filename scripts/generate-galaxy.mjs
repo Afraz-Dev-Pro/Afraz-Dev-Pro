@@ -153,7 +153,7 @@ function renderArmsLegend(arms) {
     .map((arm, idx) => {
       const y = startY + idx * rowPitch;
       return `  <g>
-    <defs>
+    <circle cx="58" cy="${y - 4}" r="8.5" fill="${arm.color}" opacity="0.18" />
       <radialGradient id="${gradId}" cx="50%" cy="50%" r="50%">
         <stop offset="0%" stop-color="${repo.color}" stop-opacity="0.72" />
         <stop offset="45%" stop-color="${repo.color}" stop-opacity="0.24" />
