@@ -251,7 +251,7 @@ ${armsLegend}
 `;
 }
 
-    </g>
+export function generateGalaxy(providedConfig = null) {
 
     <!-- Tilted galactic core -->
     <g transform="translate(${GALAXY_CX} ${GALAXY_CY}) rotate(-15)">
