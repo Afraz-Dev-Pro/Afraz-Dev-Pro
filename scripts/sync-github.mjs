@@ -115,3 +115,4 @@ export function computeArms(repos, existingArms = []) {
       if (edge.node.color && !githubColors.has(name)) {
         githubColors.set(name, edge.node.color);
       }
+      totalBytes += edge.size;
