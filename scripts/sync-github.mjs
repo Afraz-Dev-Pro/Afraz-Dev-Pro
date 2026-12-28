@@ -234,7 +234,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
     .slice(0, GALAXY_SLOTS.length);
 
   if (topRepos.length === 0) return existingFeatured;
-  let userSummary = null;
+
   const allNodes = [];
 
   while (true) {
