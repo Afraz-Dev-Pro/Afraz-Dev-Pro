@@ -186,7 +186,7 @@ function renderArmsLegend(arms) {
     .join("\n");
 }
 
-function buildSvg() {
+function buildSvg(config) {
   const rng = createRng(20261228);
   const exclusions = getLabelExclusions(config.featuredRepos);
   const backgroundStars = generateBackgroundStars(rng, exclusions);
