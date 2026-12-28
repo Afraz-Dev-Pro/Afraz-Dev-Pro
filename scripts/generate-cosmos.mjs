@@ -194,3 +194,4 @@ export function buildConstellationCosmosSvg(config) {
       <text x="${fmt(x)}" y="330" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="${labelColor}">${escapeXml(m.name)}</text>
       <text x="${fmt(x)}" y="347" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12" font-weight="700" fill="${valColor}">${Number(m.count).toLocaleString("en-US")}</text>
     </g>`;
+    })
