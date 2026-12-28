@@ -104,7 +104,7 @@ query($login: String!, $cursor: String) {
 export function computeLongestStreak(weeks) {
   const days = [];
   for (const week of weeks || []) {
-  (weeks || []).forEach((week, weekIdx) => {
+    for (const day of week.contributionDays || []) {
     (week.contributionDays || []).forEach((day, idx) => {
       flatDays.push({
         date: day.date,
