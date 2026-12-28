@@ -4,6 +4,7 @@
   <img src="./assets/repo-galaxy-5958500d.svg" alt="Afraz-Dev-Pro Repo Galaxy — 18 stars across 12 repositories and 2,929 contributions" width="100%" />
 </a>
 
+<br />
 </a>
 
 <br />
