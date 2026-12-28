@@ -331,6 +331,7 @@ export function updateReadmeStats(readmeText, config, svgPaths = null) {
       /src="\.\/assets\/repo-galaxy[^"]*\.svg"/,
       `src="./${normalizeRel(paths.galaxyRelPath)}"`
     );
+  }
   );
 }
 
