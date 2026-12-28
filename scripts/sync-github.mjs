@@ -93,7 +93,7 @@ query($login: String!, $cursor: String) {
               name
               color
             }
-      current += 1;
+          }
       if (current > longest) longest = current;
     } else {
       current = 0;
