@@ -236,3 +236,4 @@ async function fetchGitHubUser(login, token) {
         Authorization: `Bearer ${token}`,
         "Content-Type": "application/json",
         "User-Agent": `${login}-readme-sync`,
+      },
