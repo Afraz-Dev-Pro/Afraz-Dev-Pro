@@ -246,3 +246,4 @@ ${backgroundStars}
 
     <!-- Spiral galaxy dust arms -->
     <g>
+${spiralParticles}
