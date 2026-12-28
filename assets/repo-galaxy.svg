@@ -39,3 +39,4 @@
 
     <!-- Soft cosmic nebula clouds -->
     <circle cx="638" cy="236" r="260" fill="url(#nebulaBlue)" />
+    <circle cx="703" cy="278" r="210" fill="url(#nebulaPurple)" />
