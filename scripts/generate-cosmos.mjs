@@ -231,3 +231,4 @@ export function buildConstellationCosmosSvg(config) {
     </linearGradient>
   </defs>
   <g clip-path="url(#clipCosmos)">
+    <rect width="${W}" height="${H}" fill="url(#obsidianBg)"/>
