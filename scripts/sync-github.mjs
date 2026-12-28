@@ -290,3 +290,4 @@ async function main() {
 
   if (fs.existsSync(readmePath)) {
     const readmeText = fs.readFileSync(readmePath, "utf8");
+    const nextReadme = updateReadmeStats(readmeText, nextConfig);
