@@ -308,3 +308,4 @@ export function buildDeepSpaceGravitySvg(config) {
       <circle cx="${p.x}" cy="${p.y}" r="5.5" fill="${p.core}"/>
       <path d="${flarePath(p.x, p.y, 16)}" fill="${p.core}" opacity="0.88"/>
       <text x="${p.x}" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="27" font-weight="800" fill="#f8fafc">${escapeXml(p.val)}</text>
+      <text x="${p.x}" y="203" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13" fill="#8899be">${escapeXml(p.label)}</text>
