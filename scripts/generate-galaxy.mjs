@@ -20,7 +20,7 @@ function getLabelExclusions(repos) {
     const labelLen = repo.name.length * 7.6 + 34;
     if (repo.align === "left") {
       return {
-    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+        x1: repo.x - 18 - labelLen,
     t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
   };
