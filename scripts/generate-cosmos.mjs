@@ -342,3 +342,4 @@ export function buildDeepSpaceGravitySvg(config) {
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.18"/>
     </linearGradient>
   </defs>
+  <g clip-path="url(#clipAC)">
