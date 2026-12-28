@@ -195,3 +195,4 @@ export function buildConstellationCosmosSvg(config) {
       <text x="${fmt(x)}" y="347" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12" font-weight="700" fill="${valColor}">${Number(m.count).toLocaleString("en-US")}</text>
     </g>`;
     })
+    .join("\n");
