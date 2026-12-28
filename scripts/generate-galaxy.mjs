@@ -151,3 +151,4 @@ function renderFeaturedRepos(repos) {
       const textY = repo.y + 4.5;
 
       return `  <g>
+    <defs>
