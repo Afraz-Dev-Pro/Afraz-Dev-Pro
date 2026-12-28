@@ -190,7 +190,7 @@ export function computeCalendarSummary(weeks) {
 
   const activeDays = [];
   for (const d of flatDays) {
-}
+    const ym = d.date.slice(0, 7);
 
 export function computeArms(repos, existingArms = []) {
   const existingColors = new Map(existingArms.map((a) => [a.name, a.color]));
