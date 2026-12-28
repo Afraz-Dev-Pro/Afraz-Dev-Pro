@@ -420,3 +420,4 @@
 
     <!-- Tilted galactic core -->
     <g transform="translate(648 244) rotate(-15)">
+      <ellipse cx="0" cy="0" rx="88" ry="34" fill="#4338ca" opacity="0.11" />
