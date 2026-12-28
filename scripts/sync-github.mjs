@@ -222,3 +222,4 @@ export function updateReadmeStats(readmeText, config) {
     newStatsLine
   );
   return updated;
+}
