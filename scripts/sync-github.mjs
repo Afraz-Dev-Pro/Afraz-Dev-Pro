@@ -119,7 +119,7 @@ export function computeCalendarSummary(weeks) {
   if (flatDays.length === 0) {
     return {
       longestStreakDays: 0,
-  if (totalBytes === 0) return existingArms;
+      months: MONTH_NAMES.map((name) => ({ name, count: 0 })),
 
   const ranked = [...byteTotals.entries()]
     .sort((a, b) => b[1] - a[1])
