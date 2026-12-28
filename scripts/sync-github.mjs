@@ -109,3 +109,4 @@ export function computeArms(repos, existingArms = []) {
 
   for (const repo of sourceRepos) {
     for (const edge of repo.languages?.edges || []) {
+      const name = edge.node?.name;
