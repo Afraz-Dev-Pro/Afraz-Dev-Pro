@@ -178,7 +178,7 @@ export function computeCalendarSummary(weeks) {
       activeDays.push({
         week: d.week,
         day: d.day,
-  }
+        count: d.count,
 
   return result;
 }
