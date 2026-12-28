@@ -235,7 +235,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
 
   if (topRepos.length === 0) return existingFeatured;
 
-  const allNodes = [];
+  const existingByName = new Map(existingFeatured.map((r) => [r.name, r]));
 
   while (true) {
     const res = await fetch("https://api.github.com/graphql", {
