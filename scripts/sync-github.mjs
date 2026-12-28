@@ -102,7 +102,7 @@ export function computeLongestStreak(weeks) {
   return longest;
 }
 
-
+export function computeCalendarSummary(weeks) {
   const byteTotals = new Map();
   const githubColors = new Map();
   let totalBytes = 0;
