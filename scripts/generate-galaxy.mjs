@@ -172,3 +172,4 @@ function renderFeaturedRepos(repos) {
 
 function renderArmsLegend(arms) {
   const startY = 304;
+  const rowPitch = 30;
