@@ -289,3 +289,4 @@ async function main() {
   const svgRelPath = generateGalaxy();
 
   if (fs.existsSync(readmePath)) {
+    const readmeText = fs.readFileSync(readmePath, "utf8");
