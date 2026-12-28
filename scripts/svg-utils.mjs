@@ -42,3 +42,4 @@ export function flarePath(cx, cy, size) {
 }
 
 /** Write SVG under a content-hashed filename and prune prior versions with the same prefix. */
+export function writeHashedSvg(assetsDir, prefix, svgContent) {
