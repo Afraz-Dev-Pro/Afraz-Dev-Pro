@@ -207,13 +207,21 @@ export function applyGitHubData(config, userData) {
   };
 }
 
-export function updateReadmeStats(readmeText, config) {
+export function updateReadmeStats(readmeText, config, svgRelPath = null) {
   const formattedContribs = Number(config.contributionsLastYear).toLocaleString("en-US");
   const newAlt = `${config.username} Repo Galaxy — ${config.totalStars} stars across ${config.totalRepos} repositories and ${formattedContribs} contributions`;
   const newStatsLine =
     `**${config.totalRepos}** public repositories · **${config.totalStars}** stars · **${formattedContribs}** contributions in the last year · **${config.longestStreakDays}-day** longest streak · **${config.followers}** followers`;
 
-  let updated = readmeText.replace(
+  let updated = readmeText;
+  if (svgRelPath) {
+    const normalized = svgRelPath.replace(/\\/g, "/").replace(/^\.\//, "");
+    updated = updated.replace(
+      /src="\.\/assets\/repo-galaxy[^"]*\.svg"/,
+      `src="./${normalized}"`
+    );
+  }
+  updated = updated.replace(
     /alt="[^"]*Repo Galaxy[^"]*"/,
     `alt="${newAlt}"`
   );
@@ -290,7 +298,7 @@ async function main() {
 
   if (fs.existsSync(readmePath)) {
     const readmeText = fs.readFileSync(readmePath, "utf8");
-    const nextReadme = updateReadmeStats(readmeText, nextConfig);
+    const nextReadme = updateReadmeStats(readmeText, nextConfig, svgRelPath);
     if (nextReadme !== readmeText) {
       fs.writeFileSync(readmePath, nextReadme, "utf8");
     }
