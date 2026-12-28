@@ -418,6 +418,7 @@ async function main() {
 
   fs.writeFileSync(configPath, `${JSON.stringify(nextConfig, null, 2)}\n`, "utf8");
 
+  const galaxyRelPath = generateGalaxy(nextConfig);
   );
 }
 
