@@ -206,3 +206,4 @@ export function buildConstellationCosmosSvg(config) {
       <stop offset="0%" stop-color="${OBSIDIAN_THEME.bgStart}"/>
       <stop offset="52%" stop-color="${OBSIDIAN_THEME.bgMid}"/>
       <stop offset="100%" stop-color="${OBSIDIAN_THEME.bgEnd}"/>
+    </linearGradient>
