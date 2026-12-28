@@ -200,7 +200,7 @@ export function buildGalaxySvg(config) {
       <stop offset="100%" stop-color="${OBSIDIAN_THEME.bgMid}" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
-  <title id="galaxyTitle">@${escapeXml(config.username)} Repo Galaxy</title>
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
   <desc id="galaxyDesc">${config.totalStars} stars across ${config.totalRepos} repositories and ${formattedContributions} contributions. Language arms: ${config.arms.map((a) => `${a.name} ${a.percent}%`).join(", ")}.</desc>
   <defs>
     <clipPath id="cardClip">
