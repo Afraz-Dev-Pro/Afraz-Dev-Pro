@@ -126,3 +126,4 @@ function generateSpiralArms(rng, exclusions) {
 function renderMinorRepos(minorRepos) {
   return minorRepos
     .map((repo) => {
+      const haloR = repo.r * 3.4;
