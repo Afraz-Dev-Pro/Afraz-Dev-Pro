@@ -255,3 +255,4 @@ ${spiralParticles}
       <ellipse cx="0" cy="0" rx="50" ry="20" fill="#6366f1" opacity="0.22" />
       <ellipse cx="0" cy="0" rx="26" ry="11" fill="#a5b4fc" opacity="0.28" />
     </g>
+    <circle cx="${GALAXY_CX}" cy="${GALAXY_CY}" r="24" fill="url(#coreGlow)" />
