@@ -74,7 +74,7 @@ query($login: String!, $cursor: String) {
       first: 100
       after: $cursor
       ownerAffiliations: OWNER
-      }
+      privacy: PUBLIC
     }
   }
 }
