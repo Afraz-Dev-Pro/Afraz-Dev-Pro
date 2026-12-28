@@ -364,6 +364,7 @@ async function fetchGitHubUser(login, token) {
     const res = await fetch("https://api.github.com/graphql", {
       method: "POST",
       headers: {
+        Authorization: `Bearer ${token}`,
   );
 }
 
