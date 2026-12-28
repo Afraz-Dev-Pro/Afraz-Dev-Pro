@@ -422,6 +422,7 @@ async function main() {
   const { cosmosRelPath, gravityRelPath } = generateCosmosCards(nextConfig);
 
   if (fs.existsSync(readmePath)) {
+    const readmeText = fs.readFileSync(readmePath, "utf8");
   );
 }
 
