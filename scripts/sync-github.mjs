@@ -168,3 +168,4 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
   let nextSlot = 0;
   for (let i = 0; i < topRepos.length; i++) {
     if (result[i]) continue;
+    while (usedSlots.has(nextSlot) && nextSlot < GALAXY_SLOTS.length - 1) {
