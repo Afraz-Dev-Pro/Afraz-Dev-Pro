@@ -275,3 +275,4 @@ export function buildDeepSpaceGravitySvg(config) {
   }
 
   const pulsars = [
+    { x: 300, y: centerY, val: String(config.totalStars), label: "stars", color: "#2dd4bf", core: "#f0fdfa", tilt: -32 },
