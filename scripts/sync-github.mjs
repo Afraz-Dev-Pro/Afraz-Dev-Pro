@@ -206,3 +206,5 @@ export function applyGitHubData(config, userData) {
     featuredRepos: computeFeaturedRepos(repos, config.featuredRepos),
   };
 }
+
+export function updateReadmeStats(readmeText, config) {
