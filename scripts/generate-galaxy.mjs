@@ -173,7 +173,7 @@ export function buildGalaxySvg(config) {
   const formattedContributions = Number(config.contributionsLastYear).toLocaleString("en-US");
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${WIDTH} ${HEIGHT}" width="${WIDTH}" height="${HEIGHT}" role="img" aria-labelledby="galaxyTitle galaxyDesc">
-  const startY = 304;
+  <title id="galaxyTitle">@${escapeXml(config.username)} Repo Galaxy</title>
   const rowPitch = 30;
   return arms
     .map((arm, idx) => {
