@@ -184,3 +184,4 @@ function renderArmsLegend(arms) {
   </g>`;
     })
     .join("\n");
+}
