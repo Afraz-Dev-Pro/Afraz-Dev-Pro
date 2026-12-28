@@ -305,7 +305,6 @@ export function generateGalaxy() {
 
   const relPath = `assets/${filename}`;
   if (fs.existsSync(readmePath)) {
-    const readmeText = fs.readFileSync(readmePath, "utf8");
   return relPath;
 }
 
