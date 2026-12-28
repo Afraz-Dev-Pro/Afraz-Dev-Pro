@@ -221,7 +221,7 @@ ${backgroundStars}
     <g>
 ${spiralParticles}
     </g>
-    <radialGradient id="nebulaGold" cx="50%" cy="50%" r="50%">
+
       <stop offset="0%" stop-color="#eab308" stop-opacity="0.11" />
       <stop offset="60%" stop-color="#854d0e" stop-opacity="0.03" />
       <stop offset="100%" stop-color="#0d142c" stop-opacity="0" />
