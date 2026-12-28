@@ -77,3 +77,4 @@ query($login: String!, $cursor: String) {
 `;
 
 export function computeLongestStreak(weeks) {
+  const days = [];
