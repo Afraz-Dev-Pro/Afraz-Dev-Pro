@@ -68,7 +68,7 @@ function generateSpiralArms(rng, exclusions, arms) {
     { baseAngle: 4.35, color: colors[3] || defaultColors[3], count: 52, maxR: 245, turns: 1.10 },
   ];
 
-  for (let i = 0; i < 155; i++) {
+  const tilt = (-15 * Math.PI) / 180;
     const x = 18 + rng() * (WIDTH - 36);
     const y = 18 + rng() * (HEIGHT - 36);
     if (inExclusions(x, y, exclusions)) continue;
