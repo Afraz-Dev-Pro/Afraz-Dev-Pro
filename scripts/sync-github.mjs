@@ -285,7 +285,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
       nextSlot += 1;
     }
     usedSlots.add(nextSlot);
-  const next = {
+    const slot = GALAXY_SLOTS[nextSlot % GALAXY_SLOTS.length];
     ...config,
     username: userData.login || config.username,
     totalStars,
