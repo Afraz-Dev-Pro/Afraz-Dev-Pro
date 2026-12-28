@@ -176,7 +176,7 @@ export function computeCalendarSummary(weeks) {
 
   // Build 12 chronological month slots ending at the latest calendar date
   const lastDate = flatDays[flatDays.length - 1].date;
-        week: d.week,
+  const [endYear, endMonth] = lastDate.slice(0, 7).split("-").map(Number);
         day: d.day,
         count: d.count,
         inStreak: streakDates.has(d.date),
