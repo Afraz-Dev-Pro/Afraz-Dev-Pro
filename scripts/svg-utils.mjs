@@ -54,3 +54,4 @@ export function writeHashedSvg(assetsDir, prefix, svgContent) {
       fs.unlinkSync(path.join(assetsDir, entry));
     }
   }
+  fs.writeFileSync(targetPath, svgContent, "utf8");
