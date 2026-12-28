@@ -6,3 +6,4 @@ import { createRng, escapeXml, flarePath, fmt, OBSIDIAN_THEME, writeHashedSvg } 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, "..");
 const configPath = path.join(rootDir, "galaxy.config.json");
+const assetsDir = path.join(rootDir, "assets");
