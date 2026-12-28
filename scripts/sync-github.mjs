@@ -48,7 +48,7 @@ query($login: String!, $cursor: String) {
           }
         }
       }
-      ownerAffiliations: OWNER
+    }
       privacy: PUBLIC
       orderBy: { field: STARGAZERS, direction: DESC }
     ) {
