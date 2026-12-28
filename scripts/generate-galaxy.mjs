@@ -181,7 +181,7 @@ export function buildGalaxySvg(config) {
     </clipPath>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="${OBSIDIAN_THEME.bgStart}" />
-    <text x="76" y="${y}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0">${escapeXml(arm.name)}</text>
+      <stop offset="50%" stop-color="${OBSIDIAN_THEME.bgMid}" />
     <text x="234" y="${y}" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#7c8eb6">${arm.percent}%</text>
   </g>`;
     })
