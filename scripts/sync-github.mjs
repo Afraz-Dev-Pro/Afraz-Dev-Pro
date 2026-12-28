@@ -310,6 +310,7 @@ export function applyGitHubData(config, userData) {
 
 function normalizeRel(p) {
   return p.replace(/\\/g, "/").replace(/^\.\//, "");
+}
   );
 }
 
