@@ -487,3 +487,4 @@
         <stop offset="100%" stop-color="#e11d48" stop-opacity="0" />
       </radialGradient>
     </defs>
+    <circle cx="644" cy="324" r="17.82" fill="url(#starHalo2)" />
