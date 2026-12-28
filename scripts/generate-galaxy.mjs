@@ -127,7 +127,7 @@ function renderFeaturedRepos(repos) {
       const textY = repo.y + 4.5;
 
       return `  <g>
-    .map((repo) => {
+    <defs>
       const haloR = repo.r * 3.4;
       return [
         `    <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(haloR)}" fill="${repo.color}" opacity="0.22" />`,
