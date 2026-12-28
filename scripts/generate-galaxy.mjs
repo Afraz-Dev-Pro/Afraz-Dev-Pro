@@ -104,7 +104,7 @@ function renderMinorRepos(minorRepos) {
     .map((repo) => {
       const haloR = repo.r * 3.4;
       return [
-      const radialJitter = (rng() - 0.5) * 14;
+        `    <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(haloR)}" fill="${repo.color}" opacity="0.22" />`,
 
       const lx = (radius + radialJitter) * Math.cos(theta) + spread * Math.cos(theta + Math.PI / 2);
       const ly = ((radius + radialJitter) * Math.sin(theta) + spread * Math.sin(theta + Math.PI / 2)) * 0.62;
