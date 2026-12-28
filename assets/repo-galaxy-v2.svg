@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" role="img" aria-labelledby="galaxyTitle galaxyDesc">
   <title id="galaxyTitle">@Afraz-Dev-Pro Repo Galaxy</title>
-  <desc id="galaxyDesc">14 stars across 10 repositories and 2,604 contributions. Language arms: TypeScript 36%, JavaScript 31%, Kotlin 23%, PLpgSQL 3%.</desc>
+  <desc id="galaxyDesc">17 stars across 12 repositories and 2,924 contributions. Language arms: TypeScript 35%, JavaScript 32%, Kotlin 23%, PLpgSQL 3%.</desc>
   <defs>
     <clipPath id="cardClip">
       <rect x="0" y="0" width="960" height="480" rx="18" ry="18" />
@@ -450,28 +450,44 @@
   <g>
     <defs>
       <radialGradient id="starHalo0" cx="50%" cy="50%" r="50%">
-        <stop offset="0%" stop-color="#facc15" stop-opacity="0.72" />
-        <stop offset="45%" stop-color="#facc15" stop-opacity="0.24" />
-        <stop offset="100%" stop-color="#facc15" stop-opacity="0" />
+        <stop offset="0%" stop-color="#a855f7" stop-opacity="0.72" />
+        <stop offset="45%" stop-color="#a855f7" stop-opacity="0.24" />
+        <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
       </radialGradient>
     </defs>
-    <circle cx="588" cy="206" r="22.49" fill="url(#starHalo0)" />
-    <circle cx="588" cy="206" r="10.99" fill="#facc15" opacity="0.34" />
-    <circle cx="588" cy="206" r="5.11" fill="#facc15" />
-    <circle cx="588" cy="206" r="2.45" fill="#fefce8" />
-    <text x="568.89" y="210.50" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="-0.15">
-      <tspan fill="#f1f5f9">AfrazGraphzzz</tspan><tspan fill="#7c8eb6" font-weight="500">  &#9733; 3</tspan>
+    <circle cx="706" cy="278" r="24.20" fill="url(#starHalo0)" />
+    <circle cx="706" cy="278" r="11.82" fill="#a855f7" opacity="0.34" />
+    <circle cx="706" cy="278" r="5.50" fill="#a855f7" />
+    <circle cx="706" cy="278" r="2.64" fill="#f3e8ff" />
+    <text x="725.50" y="282.50" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="-0.15">
+      <tspan fill="#f1f5f9">Afraz-CampusOS</tspan><tspan fill="#7c8eb6" font-weight="500">  &#9733; 4</tspan>
     </text>
   </g>
   <g>
     <defs>
       <radialGradient id="starHalo1" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#e11d48" stop-opacity="0.72" />
+        <stop offset="45%" stop-color="#e11d48" stop-opacity="0.24" />
+        <stop offset="100%" stop-color="#e11d48" stop-opacity="0" />
+      </radialGradient>
+    </defs>
+    <circle cx="644" cy="324" r="22.49" fill="url(#starHalo1)" />
+    <circle cx="644" cy="324" r="10.99" fill="#e11d48" opacity="0.34" />
+    <circle cx="644" cy="324" r="5.11" fill="#e11d48" />
+    <circle cx="644" cy="324" r="2.45" fill="#ffe4e6" />
+    <text x="624.89" y="328.50" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="-0.15">
+      <tspan fill="#f1f5f9">Afraga</tspan><tspan fill="#7c8eb6" font-weight="500">  &#9733; 3</tspan>
+    </text>
+  </g>
+  <g>
+    <defs>
+      <radialGradient id="starHalo2" cx="50%" cy="50%" r="50%">
         <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.72" />
         <stop offset="45%" stop-color="#3b82f6" stop-opacity="0.24" />
         <stop offset="100%" stop-color="#3b82f6" stop-opacity="0" />
       </radialGradient>
     </defs>
-    <circle cx="582" cy="268" r="22.49" fill="url(#starHalo1)" />
+    <circle cx="582" cy="268" r="22.49" fill="url(#starHalo2)" />
     <circle cx="582" cy="268" r="10.99" fill="#3b82f6" opacity="0.34" />
     <circle cx="582" cy="268" r="5.11" fill="#3b82f6" />
     <circle cx="582" cy="268" r="2.45" fill="#eff6ff" />
@@ -481,29 +497,29 @@
   </g>
   <g>
     <defs>
-      <radialGradient id="starHalo2" cx="50%" cy="50%" r="50%">
-        <stop offset="0%" stop-color="#e11d48" stop-opacity="0.72" />
-        <stop offset="45%" stop-color="#e11d48" stop-opacity="0.24" />
-        <stop offset="100%" stop-color="#e11d48" stop-opacity="0" />
+      <radialGradient id="starHalo3" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#facc15" stop-opacity="0.72" />
+        <stop offset="45%" stop-color="#facc15" stop-opacity="0.24" />
+        <stop offset="100%" stop-color="#facc15" stop-opacity="0" />
       </radialGradient>
     </defs>
-    <circle cx="644" cy="324" r="17.82" fill="url(#starHalo2)" />
-    <circle cx="644" cy="324" r="8.71" fill="#e11d48" opacity="0.34" />
-    <circle cx="644" cy="324" r="4.05" fill="#e11d48" />
-    <circle cx="644" cy="324" r="1.94" fill="#ffe4e6" />
-    <text x="625.95" y="328.50" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="-0.15">
-      <tspan fill="#f1f5f9">Leetcode-Solutions</tspan><tspan fill="#7c8eb6" font-weight="500">  &#9733; 1</tspan>
+    <circle cx="588" cy="206" r="22.49" fill="url(#starHalo3)" />
+    <circle cx="588" cy="206" r="10.99" fill="#facc15" opacity="0.34" />
+    <circle cx="588" cy="206" r="5.11" fill="#facc15" />
+    <circle cx="588" cy="206" r="2.45" fill="#fefce8" />
+    <text x="568.89" y="210.50" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="-0.15">
+      <tspan fill="#f1f5f9">AfrazGraphzzz</tspan><tspan fill="#7c8eb6" font-weight="500">  &#9733; 3</tspan>
     </text>
   </g>
   <g>
     <defs>
-      <radialGradient id="starHalo3" cx="50%" cy="50%" r="50%">
+      <radialGradient id="starHalo4" cx="50%" cy="50%" r="50%">
         <stop offset="0%" stop-color="#ef5b25" stop-opacity="0.72" />
         <stop offset="45%" stop-color="#ef5b25" stop-opacity="0.24" />
         <stop offset="100%" stop-color="#ef5b25" stop-opacity="0" />
       </radialGradient>
     </defs>
-    <circle cx="714" cy="214" r="22.49" fill="url(#starHalo3)" />
+    <circle cx="714" cy="214" r="22.49" fill="url(#starHalo4)" />
     <circle cx="714" cy="214" r="10.99" fill="#ef5b25" opacity="0.34" />
     <circle cx="714" cy="214" r="5.11" fill="#ef5b25" />
     <circle cx="714" cy="214" r="2.45" fill="#ffedd5" />
@@ -511,28 +527,12 @@
       <tspan fill="#f1f5f9">SIH-Farmer-Project</tspan><tspan fill="#7c8eb6" font-weight="500">  &#9733; 3</tspan>
     </text>
   </g>
-  <g>
-    <defs>
-      <radialGradient id="starHalo4" cx="50%" cy="50%" r="50%">
-        <stop offset="0%" stop-color="#a855f7" stop-opacity="0.72" />
-        <stop offset="45%" stop-color="#a855f7" stop-opacity="0.24" />
-        <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
-      </radialGradient>
-    </defs>
-    <circle cx="706" cy="278" r="24.20" fill="url(#starHalo4)" />
-    <circle cx="706" cy="278" r="11.82" fill="#a855f7" opacity="0.34" />
-    <circle cx="706" cy="278" r="5.50" fill="#a855f7" />
-    <circle cx="706" cy="278" r="2.64" fill="#f3e8ff" />
-    <text x="725.50" y="282.50" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="-0.15">
-      <tspan fill="#f1f5f9">Afraz-CampusOS</tspan><tspan fill="#7c8eb6" font-weight="500">  &#9733; 4</tspan>
-    </text>
-  </g>
 
     <!-- Left column header -->
     <text x="52" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.4" fill="#7c8eb6">REPO GALAXY</text>
     <text x="52" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="-0.6" fill="#f8fafc">@Afraz-Dev-Pro</text>
-    <text x="52" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#cbd5e1">14 stars &#183; 10 repositories</text>
-    <text x="52" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#93c5fd">2,604 total contributions</text>
+    <text x="52" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#cbd5e1">17 stars &#183; 12 repositories</text>
+    <text x="52" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#93c5fd">2,924 total contributions</text>
     <text x="52" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#7889ae">Each star is a repository, sized by its stars.</text>
 
     <!-- Language arms breakdown -->
@@ -541,13 +541,13 @@
     <circle cx="58" cy="300" r="8.5" fill="#3b82f6" opacity="0.18" />
     <circle cx="58" cy="300" r="4.6" fill="#3b82f6" />
     <text x="76" y="304" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0">TypeScript</text>
-    <text x="234" y="304" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#7c8eb6">36%</text>
+    <text x="234" y="304" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#7c8eb6">35%</text>
   </g>
   <g>
     <circle cx="58" cy="330" r="8.5" fill="#eab308" opacity="0.18" />
     <circle cx="58" cy="330" r="4.6" fill="#eab308" />
     <text x="76" y="334" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0">JavaScript</text>
-    <text x="234" y="334" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#7c8eb6">31%</text>
+    <text x="234" y="334" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#7c8eb6">32%</text>
   </g>
   <g>
     <circle cx="58" cy="360" r="8.5" fill="#a855f7" opacity="0.18" />

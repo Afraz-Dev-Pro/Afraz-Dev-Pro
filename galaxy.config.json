@@ -2,25 +2,50 @@
   "username": "Afraz-Dev-Pro",
   "title": "REPO GALAXY",
   "tagline": "Frontend or full-stack engineer",
-  "totalStars": 14,
-  "totalRepos": 10,
-  "contributionsLastYear": 2604,
+  "totalStars": 17,
+  "totalRepos": 12,
+  "contributionsLastYear": 2924,
   "longestStreakDays": 12,
   "followers": 5,
   "arms": [
-    { "name": "TypeScript", "percent": 36, "color": "#3b82f6" },
-    { "name": "JavaScript", "percent": 31, "color": "#eab308" },
-    { "name": "Kotlin", "percent": 23, "color": "#a855f7" },
-    { "name": "PLpgSQL", "percent": 3, "color": "#4c8cb5" }
+    {
+      "name": "TypeScript",
+      "percent": 35,
+      "color": "#3b82f6"
+    },
+    {
+      "name": "JavaScript",
+      "percent": 32,
+      "color": "#eab308"
+    },
+    {
+      "name": "Kotlin",
+      "percent": 23,
+      "color": "#a855f7"
+    },
+    {
+      "name": "PLpgSQL",
+      "percent": 3,
+      "color": "#4c8cb5"
+    }
   ],
   "featuredRepos": [
     {
-      "name": "AfrazGraphzzz",
+      "name": "Afraz-CampusOS",
+      "stars": 4,
+      "x": 706,
+      "y": 278,
+      "color": "#a855f7",
+      "coreColor": "#f3e8ff",
+      "align": "right"
+    },
+    {
+      "name": "Afraga",
       "stars": 3,
-      "x": 588,
-      "y": 206,
-      "color": "#facc15",
-      "coreColor": "#fefce8",
+      "x": 644,
+      "y": 324,
+      "color": "#e11d48",
+      "coreColor": "#ffe4e6",
       "align": "left"
     },
     {
@@ -33,12 +58,12 @@
       "align": "left"
     },
     {
-      "name": "Leetcode-Solutions",
-      "stars": 1,
-      "x": 644,
-      "y": 324,
-      "color": "#e11d48",
-      "coreColor": "#ffe4e6",
+      "name": "AfrazGraphzzz",
+      "stars": 3,
+      "x": 588,
+      "y": 206,
+      "color": "#facc15",
+      "coreColor": "#fefce8",
       "align": "left"
     },
     {
@@ -49,22 +74,38 @@
       "color": "#ef5b25",
       "coreColor": "#ffedd5",
       "align": "right"
-    },
-    {
-      "name": "Afraz-CampusOS",
-      "stars": 4,
-      "x": 706,
-      "y": 278,
-      "color": "#a855f7",
-      "coreColor": "#f3e8ff",
-      "align": "right"
     }
   ],
   "minorRepos": [
-    { "x": 516, "y": 150, "color": "#60a5fa", "r": 2.4 },
-    { "x": 658, "y": 170, "color": "#facc15", "r": 2.5 },
-    { "x": 514, "y": 240, "color": "#eab308", "r": 2.2 },
-    { "x": 786, "y": 260, "color": "#f43f5e", "r": 2.2 },
-    { "x": 686, "y": 344, "color": "#a855f7", "r": 2.1 }
+    {
+      "x": 516,
+      "y": 150,
+      "color": "#60a5fa",
+      "r": 2.4
+    },
+    {
+      "x": 658,
+      "y": 170,
+      "color": "#facc15",
+      "r": 2.5
+    },
+    {
+      "x": 514,
+      "y": 240,
+      "color": "#eab308",
+      "r": 2.2
+    },
+    {
+      "x": 786,
+      "y": 260,
+      "color": "#f43f5e",
+      "r": 2.2
+    },
+    {
+      "x": 686,
+      "y": 344,
+      "color": "#a855f7",
+      "r": 2.1
+    }
   ]
 }
