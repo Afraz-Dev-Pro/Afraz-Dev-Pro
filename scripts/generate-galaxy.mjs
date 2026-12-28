@@ -16,7 +16,7 @@ const GALAXY_CY = 244;
 
 /** Label safety boxes so dust particles don't obscure repo text. */
 function getLabelExclusions(repos) {
-  let a = seed >>> 0;
+  return repos.map((repo) => {
   return () => {
     a |= 0;
     a = (a + 0x6d2b79f5) | 0;
