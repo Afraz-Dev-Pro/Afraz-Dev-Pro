@@ -40,3 +40,4 @@ query($login: String!, $cursor: String) {
         weeks {
           contributionDays {
             contributionCount
+            date
