@@ -397,6 +397,7 @@ async function fetchGitHubUser(login, token) {
     cursor = user.repositories.pageInfo.endCursor;
   }
 
+  return {
   );
 }
 
