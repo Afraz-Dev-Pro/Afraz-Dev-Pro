@@ -131,7 +131,7 @@ export function computeCalendarSummary(weeks) {
   let bestEnd = -1;
   let runStart = -1;
   let runLen = 0;
-  return ranked.length > 0 ? ranked : existingArms;
+
 }
 
 export function computeFeaturedRepos(repos, existingFeatured = []) {
