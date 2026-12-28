@@ -345,6 +345,7 @@ export function updateReadmeStats(readmeText, config, svgPaths = null) {
     );
   }
 
+  updated = updated.replace(/alt="[^"]*Repo Galaxy[^"]*"/, `alt="${galaxyAlt}"`);
   );
 }
 
