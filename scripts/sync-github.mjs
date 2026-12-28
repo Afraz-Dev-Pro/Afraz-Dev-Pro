@@ -154,7 +154,7 @@ export function computeCalendarSummary(weeks) {
   }
 
   // Build 12 chronological month slots ending at the latest calendar date
-      name: repo.name,
+  const lastDate = flatDays[flatDays.length - 1].date;
       stars: repo.stargazerCount,
       x: prev.x,
       y: prev.y,
