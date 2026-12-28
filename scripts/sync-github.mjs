@@ -282,7 +282,7 @@ export function applyGitHubData(config, userData) {
   const calendar = userData.contributionsCollection?.contributionCalendar;
   const contributionsLastYear = calendar?.totalContributions ?? config.contributionsLastYear;
   const calendarSummary = calendar?.weeks ? computeCalendarSummary(calendar.weeks) : null;
-
+  const longestStreakDays = calendarSummary ? calendarSummary.longestStreakDays : config.longestStreakDays;
 async function main() {
   const token = process.env.GH_STATS_TOKEN || process.env.GITHUB_TOKEN;
   if (!token) {
