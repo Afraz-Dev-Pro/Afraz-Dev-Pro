@@ -311,7 +311,6 @@ export function generateGalaxy() {
       `src="./${relPath}"`
     );
     if (nextReadme !== readmeText) {
-      fs.writeFileSync(readmePath, nextReadme, "utf8");
   return relPath;
 }
 
