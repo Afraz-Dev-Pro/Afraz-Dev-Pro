@@ -44,3 +44,4 @@
 
     <!-- Distant background starfield -->
     <g>
+    <circle cx="437.43" cy="100.90" r="0.87" fill="#93c5fd" opacity="0.40" />
