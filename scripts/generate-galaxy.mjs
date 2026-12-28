@@ -185,3 +185,5 @@ function renderArmsLegend(arms) {
     })
     .join("\n");
 }
+
+function buildSvg() {
