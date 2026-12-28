@@ -170,7 +170,7 @@ export function buildGalaxySvg(config) {
   const minorRepos = renderMinorRepos(config.minorRepos || []);
   const featuredRepos = renderFeaturedRepos(config.featuredRepos);
   const armsLegend = renderArmsLegend(config.arms);
-}
+  const formattedContributions = Number(config.contributionsLastYear).toLocaleString("en-US");
 
 function renderArmsLegend(arms) {
   const startY = 304;
