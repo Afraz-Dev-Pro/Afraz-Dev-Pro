@@ -275,7 +275,6 @@ ${featuredRepos}
     <text x="52" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="-0.6" fill="#f8fafc">@${escapeXml(config.username)}</text>
     <text x="52" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#cbd5e1">${config.totalStars} stars &#183; ${config.totalRepos} repositories</text>
     <text x="52" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#93c5fd">${formattedContributions} total contributions</text>
-    <text x="52" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#7889ae">Each star is a repository, sized by its stars.</text>
   return relPath;
 }
 
