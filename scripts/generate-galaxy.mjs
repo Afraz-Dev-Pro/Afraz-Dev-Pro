@@ -118,3 +118,4 @@ function generateSpiralArms(rng, exclusions) {
       particles.push(
         `    <circle cx="${fmt(x)}" cy="${fmt(y)}" r="${fmt(r)}" fill="${arm.color}" opacity="${fmt(opacity)}" />`
       );
+    }
