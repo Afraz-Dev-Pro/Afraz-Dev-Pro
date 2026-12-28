@@ -63,3 +63,4 @@ function getLabelExclusions(repos) {
 function inExclusions(x, y, boxes) {
   if (x < 290 && y > 40 && y < 425) return true;
   return boxes.some((b) => x >= b.x1 && x <= b.x2 && y >= b.y1 && y <= b.y2);
+}
