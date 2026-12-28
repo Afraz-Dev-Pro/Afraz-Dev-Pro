@@ -118,7 +118,7 @@ export function computeLongestStreak(weeks) {
       if (current > longest) longest = current;
     } else {
       current = 0;
-      longestStreakDays: 0,
+    }
       months: MONTH_NAMES.map((name) => ({ name, count: 0 })),
       activeDays: [],
       activeNights: 0,
