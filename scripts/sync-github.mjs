@@ -181,7 +181,7 @@ export function computeCalendarSummary(weeks) {
         count: d.count,
         inStreak: streakDates.has(d.date),
       });
-}
+    }
 
 export function applyGitHubData(config, userData) {
   const repos = userData.repositories?.nodes || [];
