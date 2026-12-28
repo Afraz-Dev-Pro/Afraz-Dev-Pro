@@ -34,7 +34,7 @@ const GRAPHQL_QUERY = `
 query($login: String!, $cursor: String) {
   user(login: $login) {
     login
-    contributionsCollection {
+    followers {
       contributionCalendar {
         totalContributions
         weeks {
