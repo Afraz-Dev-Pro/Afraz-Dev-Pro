@@ -286,6 +286,14 @@ ${armsLegend}
 `;
 }
 
-fs.mkdirSync(path.dirname(outPath), { recursive: true });
-fs.writeFileSync(outPath, buildSvg(), "utf8");
-console.log(`Generated ${path.relative(rootDir, outPath)}`);
+export function generateGalaxy() {
+  const config = JSON.parse(fs.readFileSync(configPath, "utf8"));
+  fs.mkdirSync(path.dirname(outPath), { recursive: true });
+  fs.writeFileSync(outPath, buildSvg(config), "utf8");
+  return path.relative(rootDir, outPath);
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const rel = generateGalaxy();
+  console.log(`Generated ${rel}`);
+}
