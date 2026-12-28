@@ -78,7 +78,7 @@ query($login: String!, $cursor: String) {
       orderBy: { field: STARGAZERS, direction: DESC }
     ) {
       totalCount
-`;
+      pageInfo {
 
 export function computeLongestStreak(weeks) {
   const days = [];
