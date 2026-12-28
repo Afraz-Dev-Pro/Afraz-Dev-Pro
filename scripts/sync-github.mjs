@@ -49,7 +49,7 @@ const OVERFLOW_MINOR_SLOTS = [
   { x: 514, y: 240, color: "#eab308", r: 2.2 },
   { x: 786, y: 260, color: "#f43f5e", r: 2.2 },
   { x: 686, y: 344, color: "#a855f7", r: 2.1 },
-    repositories(
+];
       first: 100
       after: $cursor
       ownerAffiliations: OWNER
