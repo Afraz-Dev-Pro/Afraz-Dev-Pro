@@ -276,3 +276,5 @@ ${featuredRepos}
     <text x="52" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="2.2" fill="#6f81a8">ARMS</text>
 ${armsLegend}
   </g>
+
+  <!-- Crisp border -->
