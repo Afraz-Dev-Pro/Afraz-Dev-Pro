@@ -282,3 +282,5 @@ ${armsLegend}
 </svg>
 `;
 }
+
+fs.mkdirSync(path.dirname(outPath), { recursive: true });
