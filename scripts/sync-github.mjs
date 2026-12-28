@@ -51,7 +51,7 @@ const OVERFLOW_MINOR_SLOTS = [
   { x: 686, y: 344, color: "#a855f7", r: 2.1 },
 ];
 
-      after: $cursor
+const GRAPHQL_QUERY = `
       ownerAffiliations: OWNER
       privacy: PUBLIC
       orderBy: { field: STARGAZERS, direction: DESC }
