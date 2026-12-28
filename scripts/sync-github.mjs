@@ -65,7 +65,7 @@ query($login: String!, $cursor: String) {
           contributionDays {
             contributionCount
             date
-        languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
+            weekday
           edges {
             size
             node {
