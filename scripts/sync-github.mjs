@@ -186,7 +186,7 @@ export function computeCalendarSummary(weeks) {
     monthKeys.push(`${y}-${String(m).padStart(2, "0")}`);
     months.push({ name: MONTH_NAMES[m - 1], count: 0 });
   }
-    months,
+  const monthIndexMap = new Map(monthKeys.map((k, idx) => [k, idx]));
     activeDays,
     activeNights: activeDays.length,
   };
