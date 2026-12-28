@@ -72,7 +72,7 @@ function generateSpiralArms(rng, exclusions, arms) {
   const tilt = (-15 * Math.PI) / 180;
   const cosT = Math.cos(tilt);
   const sinT = Math.sin(tilt);
-  for (const arm of armSpecs) {
+
     for (let i = 0; i < arm.count; i++) {
       const progress = Math.pow(rng(), 0.78);
       const radius = 26 + progress * arm.maxR;
