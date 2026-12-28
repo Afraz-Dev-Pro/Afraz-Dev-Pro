@@ -45,7 +45,7 @@ function generateBackgroundStars(rng, exclusions) {
   const palette = ["#e2e8f0", "#cbd5e1", "#93c5fd", "#c4b5fd", "#fef08a"];
   for (let i = 0; i < 155; i++) {
     const x = 18 + rng() * (WIDTH - 36);
-        x1: repo.x - 18 - labelLen,
+    const y = 18 + rng() * (HEIGHT - 36);
         x2: repo.x + 12,
         y1: repo.y - 14,
         y2: repo.y + 14,
