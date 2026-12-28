@@ -202,7 +202,7 @@ export function computeArms(repos, existingArms = []) {
   let totalBytes = 0;
 
   for (const repo of sourceRepos) {
-    arms: computeArms(repos, config.arms),
+    for (const edge of repo.languages?.edges || []) {
     featuredRepos: computeFeaturedRepos(repos, config.featuredRepos),
   };
 }
