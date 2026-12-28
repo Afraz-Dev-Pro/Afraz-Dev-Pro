@@ -174,7 +174,7 @@ export function computeCalendarSummary(weeks) {
     const mIdx = monthIndexMap.has(ym) ? monthIndexMap.get(ym) : 0;
     months[mIdx].count += d.count;
 
-      name: topRepos[i].name,
+    if (d.count > 0) {
       stars: topRepos[i].stargazerCount,
       ...slot,
     };
