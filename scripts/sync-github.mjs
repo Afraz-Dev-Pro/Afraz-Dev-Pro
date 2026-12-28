@@ -79,7 +79,7 @@ query($login: String!, $cursor: String) {
     ) {
       totalCount
       pageInfo {
-
+        hasNextPage
 export function computeLongestStreak(weeks) {
   const days = [];
   for (const week of weeks || []) {
