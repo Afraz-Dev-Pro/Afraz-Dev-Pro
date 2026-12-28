@@ -162,3 +162,4 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
       coreColor: prev.coreColor,
       align: prev.align,
     };
+  });
