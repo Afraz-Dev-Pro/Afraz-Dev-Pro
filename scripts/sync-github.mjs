@@ -251,3 +251,5 @@ async function fetchGitHubUser(login, token) {
     if (payload.errors?.length) {
       throw new Error(`GitHub GraphQL errors: ${JSON.stringify(payload.errors)}`);
     }
+
+    const user = payload.data?.user;
