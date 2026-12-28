@@ -370,6 +370,7 @@ async function fetchGitHubUser(login, token) {
       },
       body: JSON.stringify({
         query: GRAPHQL_QUERY,
+        variables: { login, cursor },
   );
 }
 
