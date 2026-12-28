@@ -10,3 +10,4 @@ const readmePath = path.join(rootDir, "README.md");
 
 const LANGUAGE_PALETTE = {
   TypeScript: "#3b82f6",
+  JavaScript: "#eab308",
