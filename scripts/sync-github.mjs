@@ -136,7 +136,7 @@ export function computeCalendarSummary(weeks) {
     });
   });
 
-      if (runLen >= longest) {
+  flatDays.sort((a, b) => a.date.localeCompare(b.date));
         longest = runLen;
         bestStart = runStart;
         bestEnd = i;
