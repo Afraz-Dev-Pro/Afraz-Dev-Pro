@@ -66,3 +66,4 @@ function inExclusions(x, y, boxes) {
 }
 
 function generateBackgroundStars(rng, exclusions) {
+  const stars = [];
