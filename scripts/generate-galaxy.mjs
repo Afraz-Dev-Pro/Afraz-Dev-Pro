@@ -149,7 +149,7 @@ function renderFeaturedRepos(repos) {
 function renderArmsLegend(arms) {
   const startY = 304;
   const rowPitch = 30;
-      const anchor = isLeft ? "end" : "start";
+  return arms
       const textY = repo.y + 4.5;
 
       return `  <g>
