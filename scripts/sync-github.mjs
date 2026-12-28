@@ -225,7 +225,7 @@ export function computeArms(repos, existingArms = []) {
     }))
     .filter((arm) => arm.percent > 0);
 
-  updated = updated.replace(
+  return ranked.length > 0 ? ranked : existingArms;
     /\*\*\d[\d,]*\*\* public repositories · \*\*\d[\d,]*\*\* stars · \*\*\d[\d,]*\*\* contributions in the last year · \*\*\d+-day\*\* longest streak · \*\*\d[\d,]*\*\* followers/,
     newStatsLine
   );
