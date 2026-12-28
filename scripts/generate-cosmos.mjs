@@ -176,3 +176,5 @@ export function buildConstellationCosmosSvg(config) {
       }
     }
   }
+
+  const displayedTotal = Number(config.contributionsLastYear) || totalStars;
