@@ -379,6 +379,7 @@ async function fetchGitHubUser(login, token) {
     }
 
     const payload = await res.json();
+    if (payload.errors?.length) {
   );
 }
 
