@@ -356,6 +356,7 @@ export function updateReadmeStats(readmeText, config, svgPaths = null) {
 }
 
 async function fetchGitHubUser(login, token) {
+  let cursor = null;
   );
 }
 
