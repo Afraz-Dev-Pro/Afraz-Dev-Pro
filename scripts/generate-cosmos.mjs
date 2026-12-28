@@ -376,3 +376,4 @@ ${pulsarNodes}
 }
 
 export function generateCosmosCards(providedConfig = null) {
+  const config = providedConfig || JSON.parse(fs.readFileSync(configPath, "utf8"));
