@@ -348,3 +348,4 @@ export function buildDeepSpaceGravitySvg(config) {
 
     <circle cx="480" cy="365" r="345" fill="none" stroke="#1e294b" stroke-width="1" opacity="0.68"/>
     <circle cx="480" cy="365" r="295" fill="none" stroke="#eab308" stroke-width="0.7" stroke-dasharray="2 12" opacity="0.36"/>
+    <line x1="60" y1="${centerY}" x2="900" y2="${centerY}" stroke="#1c2542" stroke-width="0.9"/>
