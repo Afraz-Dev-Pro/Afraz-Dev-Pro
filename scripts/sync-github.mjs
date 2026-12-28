@@ -233,7 +233,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
     .sort((a, b) => b.stargazerCount - a.stargazerCount || a.name.localeCompare(b.name))
     .slice(0, GALAXY_SLOTS.length);
 
-  let cursor = null;
+  if (topRepos.length === 0) return existingFeatured;
   let userSummary = null;
   const allNodes = [];
 
