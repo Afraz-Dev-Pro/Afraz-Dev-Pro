@@ -213,7 +213,7 @@ export function computeArms(repos, existingArms = []) {
     }
   }
 
-  let updated = readmeText;
+  if (totalBytes === 0) return existingArms;
   if (svgRelPath) {
     const normalized = svgRelPath.replace(/\\/g, "/").replace(/^\.\//, "");
     updated = updated.replace(
