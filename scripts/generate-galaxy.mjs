@@ -58,7 +58,7 @@ function generateBackgroundStars(rng, exclusions) {
 }
 
 function generateSpiralArms(rng, exclusions, arms) {
-}
+  const particles = [];
 
 function inExclusions(x, y, boxes) {
   if (x < 290 && y > 40 && y < 425) return true;
