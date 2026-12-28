@@ -202,7 +202,7 @@ export function buildGalaxySvg(config) {
     <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
       <stop offset="30%" stop-color="#c7d2fe" stop-opacity="0.55" />
-  <defs>
+      <stop offset="65%" stop-color="#6366f1" stop-opacity="0.16" />
     <clipPath id="cardClip">
       <rect x="0" y="0" width="${WIDTH}" height="${HEIGHT}" rx="18" ry="18" />
     </clipPath>
