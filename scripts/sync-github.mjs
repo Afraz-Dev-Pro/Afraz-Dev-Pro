@@ -137,7 +137,7 @@ export function computeCalendarSummary(weeks) {
       if (runLen === 0) runStart = i;
       runLen += 1;
       if (runLen >= longest) {
-    .slice(0, GALAXY_SLOTS.length);
+        longest = runLen;
 
   if (topRepos.length === 0) return existingFeatured;
 
