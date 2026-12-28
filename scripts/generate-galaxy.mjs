@@ -102,7 +102,7 @@ function generateSpiralArms(rng, exclusions, arms) {
 
 function renderMinorRepos(minorRepos) {
   return minorRepos
-      const haloR = repo.r * 3.4;
+    .map((repo) => {
       return [
         `    <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(haloR)}" fill="${repo.color}" opacity="0.22" />`,
         `    <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(repo.r)}" fill="${repo.color}" opacity="0.92" />`,
