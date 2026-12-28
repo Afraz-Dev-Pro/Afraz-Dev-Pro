@@ -75,7 +75,7 @@ query($login: String!, $cursor: String) {
       after: $cursor
       ownerAffiliations: OWNER
       privacy: PUBLIC
-    }
+      orderBy: { field: STARGAZERS, direction: DESC }
   }
 }
 `;
