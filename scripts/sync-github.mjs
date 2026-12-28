@@ -139,7 +139,7 @@ export function computeCalendarSummary(weeks) {
       if (runLen >= longest) {
         longest = runLen;
         bestStart = runStart;
-  if (topRepos.length === 0) return existingFeatured;
+        bestEnd = i;
 
   const existingByName = new Map(existingFeatured.map((r) => [r.name, r]));
   const usedSlots = new Set();
