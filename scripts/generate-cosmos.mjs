@@ -12,3 +12,4 @@ function synthesizeFallbackCalendar(totalTarget, longestStreakDays) {
   const rng = createRng(20261228);
   const monthNames = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
   const streakLen = Math.max(1, Math.min(20, longestStreakDays || 12));
+  const activeDays = [];
