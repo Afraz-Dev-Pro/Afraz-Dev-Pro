@@ -89,7 +89,7 @@ export function computeLongestStreak(weeks) {
   }
   days.sort((a, b) => a.date.localeCompare(b.date));
 
-      current += 1;
+  let longest = 0;
       if (current > longest) longest = current;
     } else {
       current = 0;
