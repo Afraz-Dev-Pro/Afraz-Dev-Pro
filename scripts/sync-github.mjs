@@ -341,6 +341,7 @@ export function updateReadmeStats(readmeText, config, svgPaths = null) {
   if (paths.gravityRelPath) {
     updated = updated.replace(
       /src="\.\/assets\/deep-space-gravity[^"]*\.svg"/,
+      `src="./${normalizeRel(paths.gravityRelPath)}"`
   );
 }
 
