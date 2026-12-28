@@ -329,6 +329,7 @@ export function updateReadmeStats(readmeText, config, svgPaths = null) {
   if (paths.galaxyRelPath) {
     updated = updated.replace(
       /src="\.\/assets\/repo-galaxy[^"]*\.svg"/,
+      `src="./${normalizeRel(paths.galaxyRelPath)}"`
   );
 }
 
