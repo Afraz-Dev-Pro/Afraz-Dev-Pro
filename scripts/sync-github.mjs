@@ -86,7 +86,7 @@ query($login: String!, $cursor: String) {
         name
         stargazerCount
         isFork
-  }
+        languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
   days.sort((a, b) => a.date.localeCompare(b.date));
 
   let longest = 0;
