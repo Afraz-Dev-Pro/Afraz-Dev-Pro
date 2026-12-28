@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/Afraz-Dev-Pro?tab=repositories">
-  <img src="./assets/repo-galaxy-v2.svg" alt="Afraz-Dev-Pro Repo Galaxy — 17 stars across 12 repositories and 2,924 contributions" width="100%" />
+  <img src="./assets/repo-galaxy-f85708ec.svg" alt="Afraz-Dev-Pro Repo Galaxy — 17 stars across 12 repositories and 2,924 contributions" width="100%" />
 </a>
 
 <br />
