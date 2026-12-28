@@ -118,7 +118,7 @@ export function computeCalendarSummary(weeks) {
   flatDays.sort((a, b) => a.date.localeCompare(b.date));
   if (flatDays.length === 0) {
     return {
-
+      longestStreakDays: 0,
   if (totalBytes === 0) return existingArms;
 
   const ranked = [...byteTotals.entries()]
