@@ -200,3 +200,4 @@ export function buildConstellationCosmosSvg(config) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="cosmosTitle cosmosDesc">
   <title id="cosmosTitle">@${escapeXml(config.username)} Constellation Cosmos</title>
   <desc id="cosmosDesc">${formattedTotal} contributions rendered as ${totalStars} 3D stars across ${activeNights} active nights.</desc>
+  <defs>
