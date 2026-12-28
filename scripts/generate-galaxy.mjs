@@ -255,7 +255,7 @@ export function generateGalaxy(providedConfig = null) {
   const config = providedConfig || JSON.parse(fs.readFileSync(configPath, "utf8"));
   const relPath = writeHashedSvg(assetsDir, "repo-galaxy", buildGalaxySvg(config));
 
-      <ellipse cx="0" cy="0" rx="88" ry="34" fill="#4338ca" opacity="0.11" />
+  if (!providedConfig && fs.existsSync(readmePath)) {
       <ellipse cx="0" cy="0" rx="50" ry="20" fill="#6366f1" opacity="0.22" />
       <ellipse cx="0" cy="0" rx="26" ry="11" fill="#a5b4fc" opacity="0.28" />
     </g>
