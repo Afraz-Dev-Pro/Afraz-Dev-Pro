@@ -41,7 +41,7 @@ function inExclusions(x, y, boxes) {
   return boxes.some((b) => x >= b.x1 && x <= b.x2 && y >= b.y1 && y <= b.y2);
 }
 
-  const stars = [];
+function generateBackgroundStars(rng, exclusions) {
   const palette = ["#e2e8f0", "#cbd5e1", "#93c5fd", "#c4b5fd", "#fef08a"];
   for (let i = 0; i < 155; i++) {
     const x = 18 + rng() * (WIDTH - 36);
