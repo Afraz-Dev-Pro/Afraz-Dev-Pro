@@ -119,7 +119,7 @@ function renderFeaturedRepos(repos) {
       const coreR = 2.6 + starScale * 1.45;
       const midR = coreR * 2.15;
       const outerR = coreR * 4.4;
-      );
+      const gradId = `starHalo${idx}`;
     }
   }
   return particles.join("\n");
