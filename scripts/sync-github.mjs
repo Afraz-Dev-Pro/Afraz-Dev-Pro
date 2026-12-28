@@ -194,7 +194,7 @@ export function computeCalendarSummary(weeks) {
     // Fold any 1-4 leading overlap days from a 53-week rolling window into month slot 0
     const mIdx = monthIndexMap.has(ym) ? monthIndexMap.get(ym) : 0;
     months[mIdx].count += d.count;
-  const nonForks = repos.filter((r) => !r.isFork);
+
   const sourceRepos = nonForks.length > 0 ? nonForks : repos;
 
   const byteTotals = new Map();
