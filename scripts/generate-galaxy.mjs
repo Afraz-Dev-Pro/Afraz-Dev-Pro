@@ -198,3 +198,4 @@ function buildSvg() {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${WIDTH} ${HEIGHT}" width="${WIDTH}" height="${HEIGHT}" role="img" aria-labelledby="galaxyTitle galaxyDesc">
   <title id="galaxyTitle">@${escapeXml(config.username)} Repo Galaxy</title>
   <desc id="galaxyDesc">${config.totalStars} stars across ${config.totalRepos} repositories. Language arms: ${config.arms.map((a) => `${a.name} ${a.percent}%`).join(", ")}.</desc>
+  <defs>
