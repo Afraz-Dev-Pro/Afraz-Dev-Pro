@@ -259,7 +259,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
 
   let nextSlot = 0;
   for (let i = 0; i < topRepos.length; i++) {
-
+    if (result[i]) continue;
     const user = payload.data?.user;
     if (!user) {
       throw new Error(`GitHub user '${login}' not found`);
