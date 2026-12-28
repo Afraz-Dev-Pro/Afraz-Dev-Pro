@@ -36,7 +36,7 @@ function getLabelExclusions(repos) {
   });
 }
 
-  if (x < 290 && y > 40 && y < 425) return true;
+function inExclusions(x, y, boxes) {
   return boxes.some((b) => x >= b.x1 && x <= b.x2 && y >= b.y1 && y <= b.y2);
 }
 
