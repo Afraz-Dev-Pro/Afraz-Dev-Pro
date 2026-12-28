@@ -165,7 +165,7 @@ export function computeCalendarSummary(weeks) {
     monthKeys.push(`${y}-${String(m).padStart(2, "0")}`);
     months.push({ name: MONTH_NAMES[m - 1], count: 0 });
   }
-  let nextSlot = 0;
+  const monthIndexMap = new Map(monthKeys.map((k, idx) => [k, idx]));
   for (let i = 0; i < topRepos.length; i++) {
     if (result[i]) continue;
     while (usedSlots.has(nextSlot) && nextSlot < GALAXY_SLOTS.length - 1) {
