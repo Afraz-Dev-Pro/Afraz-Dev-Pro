@@ -344,3 +344,4 @@ export function buildDeepSpaceGravitySvg(config) {
   </defs>
   <g clip-path="url(#clipAC)">
     <rect width="${W}" height="${H}" fill="url(#bgAC)"/>
+    ${stars.join("")}
