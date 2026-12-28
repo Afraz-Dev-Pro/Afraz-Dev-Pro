@@ -300,3 +300,5 @@ async function main() {
     `Synced @${nextConfig.username}: ${nextConfig.totalRepos} repos, ${nextConfig.totalStars} stars, ${nextConfig.contributionsLastYear} contributions, ${nextConfig.longestStreakDays}d streak, ${nextConfig.followers} followers -> ${svgRelPath}`
   );
 }
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
