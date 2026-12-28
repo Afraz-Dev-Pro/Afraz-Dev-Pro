@@ -56,7 +56,7 @@ function generateBackgroundStars(rng, exclusions) {
   }
   return stars.join("\n");
 }
-    };
+
   });
 }
 
