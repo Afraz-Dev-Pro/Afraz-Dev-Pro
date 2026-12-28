@@ -153,7 +153,7 @@ export function computeCalendarSummary(weeks) {
     }
   }
 
-    result[i] = {
+  // Build 12 chronological month slots ending at the latest calendar date
       name: repo.name,
       stars: repo.stargazerCount,
       x: prev.x,
