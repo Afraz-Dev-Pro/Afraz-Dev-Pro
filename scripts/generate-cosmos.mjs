@@ -77,3 +77,4 @@ export function buildConstellationCosmosSvg(config) {
   const anchors = activeDays.map((day, idx) => {
     const nx = Math.max(0, Math.min(1, (day.week ?? idx) / 52));
     const ny = ((day.day ?? idx % 7) - 3) / 3.5;
+    const wave = Math.sin(nx * Math.PI * 2.1 + 0.4) * 48 + Math.cos(nx * Math.PI * 4.2) * 16;
