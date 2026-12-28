@@ -91,3 +91,5 @@ function generateSpiralArms(rng, exclusions) {
     { baseAngle: 1.25, color: "#a855f7", count: 78, maxR: 255, turns: 1.16 }, // Kotlin (purple sweep)
     { baseAngle: 4.35, color: "#4c8cb5", count: 52, maxR: 245, turns: 1.10 }, // PLpgSQL / outer dust
   ];
+
+  const tilt = (-15 * Math.PI) / 180;
