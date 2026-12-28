@@ -393,6 +393,7 @@ async function fetchGitHubUser(login, token) {
     }
     allNodes.push(...(user.repositories?.nodes || []));
 
+    if (!user.repositories?.pageInfo?.hasNextPage) break;
   );
 }
 
