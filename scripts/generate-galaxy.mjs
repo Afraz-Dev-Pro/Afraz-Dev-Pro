@@ -287,7 +287,6 @@ ${armsLegend}
 </svg>
 `;
 }
-
   return relPath;
 }
 
