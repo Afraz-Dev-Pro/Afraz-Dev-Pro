@@ -174,7 +174,7 @@ export function computeCalendarSummary(weeks) {
     }
   }
 
-    if (d.count > 0) {
+  // Build 12 chronological month slots ending at the latest calendar date
       activeDays.push({
         week: d.week,
         day: d.day,
