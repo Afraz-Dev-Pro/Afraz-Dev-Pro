@@ -221,3 +221,4 @@ export function updateReadmeStats(readmeText, config) {
     /\*\*\d[\d,]*\*\* public repositories · \*\*\d[\d,]*\*\* stars · \*\*\d[\d,]*\*\* contributions in the last year · \*\*\d+-day\*\* longest streak · \*\*\d[\d,]*\*\* followers/,
     newStatsLine
   );
+  return updated;
