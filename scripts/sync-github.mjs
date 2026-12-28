@@ -31,3 +31,4 @@ const GRAPHQL_QUERY = `
 query($login: String!, $cursor: String) {
   user(login: $login) {
     login
+    followers {
