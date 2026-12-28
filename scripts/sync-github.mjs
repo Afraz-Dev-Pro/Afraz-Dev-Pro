@@ -360,6 +360,7 @@ async function fetchGitHubUser(login, token) {
   let userSummary = null;
   const allNodes = [];
 
+  while (true) {
   );
 }
 
