@@ -273,7 +273,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
   }
 
   return result;
-
+}
   return {
     ...userSummary,
     repositories: {
