@@ -265,3 +265,5 @@ ${minorRepos}
 
     <!-- Featured starred repository stars -->
 ${featuredRepos}
+
+    <!-- Left column header -->
