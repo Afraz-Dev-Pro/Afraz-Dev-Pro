@@ -50,7 +50,7 @@ const OVERFLOW_MINOR_SLOTS = [
   { x: 786, y: 260, color: "#f43f5e", r: 2.2 },
   { x: 686, y: 344, color: "#a855f7", r: 2.1 },
 ];
-      first: 100
+
       after: $cursor
       ownerAffiliations: OWNER
       privacy: PUBLIC
