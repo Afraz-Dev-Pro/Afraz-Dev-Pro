@@ -52,3 +52,4 @@ export function writeHashedSvg(assetsDir, prefix, svgContent) {
   for (const entry of fs.readdirSync(assetsDir)) {
     if (pattern.test(entry) && entry !== filename) {
       fs.unlinkSync(path.join(assetsDir, entry));
+    }
