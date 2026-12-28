@@ -163,3 +163,5 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
       align: prev.align,
     };
   });
+
+  // Assign remaining galaxy slots to any newly featured repos
