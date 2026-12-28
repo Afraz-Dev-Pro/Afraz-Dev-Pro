@@ -322,6 +322,7 @@ export function updateReadmeStats(readmeText, config, svgPaths = null) {
 
   let updated = readmeText;
   const paths =
+    typeof svgPaths === "string"
   );
 }
 
