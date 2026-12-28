@@ -2,7 +2,10 @@ name: Update Repo Galaxy
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "*/15 * * * *"
+  push:
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
@@ -14,6 +17,7 @@ concurrency:
 
 jobs:
   sync-galaxy:
+    if: ${{ github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'Sync GitHub stats') }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -34,7 +38,7 @@ jobs:
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "Afraz-Dev-Pro"
             git config user.email "afrazvonlifa@gmail.com"
-            git add galaxy.config.json assets/repo-galaxy-v2.svg README.md
+            git add -A galaxy.config.json assets README.md
             git commit -m "Sync GitHub stats for Repo Galaxy"
             git push
           else
