@@ -311,6 +311,7 @@ export function applyGitHubData(config, userData) {
   const longestStreakDays = calendarSummary ? calendarSummary.longestStreakDays : config.longestStreakDays;
   const followers = userData.followers?.totalCount ?? config.followers;
 
+  const next = {
   };
 
   if (calendarSummary) {
