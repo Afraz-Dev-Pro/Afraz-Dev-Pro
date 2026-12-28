@@ -94,3 +94,4 @@ export function buildConstellationCosmosSvg(config) {
   for (let i = 0; i < regularAnchors.length - 1; i++) {
     const a = regularAnchors[i];
     const b = regularAnchors[i + 1];
+    if (Math.hypot(b.x - a.x, b.y - a.y) < 135) {
