@@ -265,3 +265,5 @@ async function fetchGitHubUser(login, token) {
     if (!user.repositories?.pageInfo?.hasNextPage) break;
     cursor = user.repositories.pageInfo.endCursor;
   }
+
+  return {
