@@ -128,3 +128,4 @@ function renderMinorRepos(minorRepos) {
     .map((repo) => {
       const haloR = repo.r * 3.4;
       return [
+        `    <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(haloR)}" fill="${repo.color}" opacity="0.22" />`,
