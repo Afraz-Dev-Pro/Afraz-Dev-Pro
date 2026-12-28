@@ -210,7 +210,7 @@ export function computeArms(repos, existingArms = []) {
         githubColors.set(name, edge.node.color);
       }
       totalBytes += edge.size;
-  const newStatsLine =
+    }
     `**${config.totalRepos}** public repositories · **${config.totalStars}** stars · **${formattedContribs}** contributions in the last year · **${config.longestStreakDays}-day** longest streak · **${config.followers}** followers`;
 
   let updated = readmeText;
