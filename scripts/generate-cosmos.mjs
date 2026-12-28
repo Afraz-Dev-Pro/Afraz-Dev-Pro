@@ -343,3 +343,4 @@ export function buildDeepSpaceGravitySvg(config) {
     </linearGradient>
   </defs>
   <g clip-path="url(#clipAC)">
+    <rect width="${W}" height="${H}" fill="url(#bgAC)"/>
