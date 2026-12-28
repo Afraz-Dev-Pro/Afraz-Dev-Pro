@@ -93,7 +93,7 @@ export function computeLongestStreak(weeks) {
   let current = 0;
   for (const day of days) {
     if (day.contributionCount > 0) {
-    }
+      current += 1;
   }
   return longest;
 }
