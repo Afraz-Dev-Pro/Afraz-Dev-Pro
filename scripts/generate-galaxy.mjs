@@ -310,7 +310,6 @@ export function generateGalaxy() {
       /src="\.\/assets\/repo-galaxy[^"]*\.svg"/,
       `src="./${relPath}"`
     );
-    if (nextReadme !== readmeText) {
   return relPath;
 }
 
