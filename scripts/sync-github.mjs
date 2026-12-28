@@ -213,7 +213,7 @@ export function computeCalendarSummary(weeks) {
   };
 }
 
-  if (totalBytes === 0) return existingArms;
+export function computeArms(repos, existingArms = []) {
 
   const ranked = [...byteTotals.entries()]
     .sort((a, b) => b[1] - a[1])
