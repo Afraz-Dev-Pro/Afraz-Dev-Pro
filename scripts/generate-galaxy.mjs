@@ -33,7 +33,7 @@ function getLabelExclusions(repos) {
       y1: repo.y - 13,
       y2: repo.y + 13,
     };
-}
+  });
 
 function inExclusions(x, y, boxes) {
   if (x < 290 && y > 40 && y < 425) return true;
