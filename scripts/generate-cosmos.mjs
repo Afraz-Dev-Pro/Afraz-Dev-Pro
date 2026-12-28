@@ -82,3 +82,4 @@ export function buildConstellationCosmosSvg(config) {
     const perspective = 0.72 + z * 0.36;
 
     const x = 48 + nx * (W - 96) + (rng() - 0.5) * 20;
+    const baseCenterY = 162 + wave + ny * 68 * perspective;
