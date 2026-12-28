@@ -3,3 +3,4 @@
   <desc id="gravityDesc">18 stars, 5 followers, 12 repositories, 12 days in a row.</desc>
   <defs>
     <clipPath id="clipAC"><rect width="960" height="270" rx="18"/></clipPath>
+    <linearGradient id="bgAC" x1="0%" y1="0%" x2="100%" y2="100%">
