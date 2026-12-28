@@ -126,3 +126,4 @@ export function buildConstellationCosmosSvg(config) {
   const midColors = ["#f8fafc", "#93c5fd", "#c4b5fd", "#e0e7ff", "#fef9c3"];
 
   for (const anchor of anchors) {
+    const dayStars = Math.max(0, Number(anchor.count) || 0);
