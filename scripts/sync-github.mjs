@@ -71,7 +71,7 @@ query($login: String!, $cursor: String) {
       }
     }
     repositories(
-            }
+      first: 100
           }
         }
       }
