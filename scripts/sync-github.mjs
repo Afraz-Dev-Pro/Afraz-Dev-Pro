@@ -199,3 +199,4 @@ export function applyGitHubData(config, userData) {
     username: userData.login || config.username,
     totalStars,
     totalRepos,
+    contributionsLastYear,
