@@ -201,7 +201,7 @@ export function buildGalaxySvg(config) {
     </radialGradient>
     <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
-  <desc id="galaxyDesc">${config.totalStars} stars across ${config.totalRepos} repositories and ${formattedContributions} contributions. Language arms: ${config.arms.map((a) => `${a.name} ${a.percent}%`).join(", ")}.</desc>
+      <stop offset="30%" stop-color="#c7d2fe" stop-opacity="0.55" />
   <defs>
     <clipPath id="cardClip">
       <rect x="0" y="0" width="${WIDTH}" height="${HEIGHT}" rx="18" ry="18" />
