@@ -65,7 +65,7 @@ query($login: String!, $cursor: String) {
         name
         stargazerCount
         isFork
-              name
+        languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
               color
             }
           }
