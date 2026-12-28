@@ -59,7 +59,7 @@ query($login: String!, $cursor: String) {
       totalCount
     }
     contributionsCollection {
-        endCursor
+      contributionCalendar {
       }
       nodes {
         name
