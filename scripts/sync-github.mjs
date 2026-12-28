@@ -246,7 +246,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
     if (slotIdx !== -1 && !usedSlots.has(slotIdx)) {
       usedSlots.add(slotIdx);
     }
-        query: GRAPHQL_QUERY,
+    result[i] = {
         variables: { login, cursor },
       }),
     });
