@@ -278,7 +278,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
 export function applyGitHubData(config, userData) {
   const repos = userData.repositories?.nodes || [];
   const totalStars = repos.reduce((sum, repo) => sum + (repo.stargazerCount || 0), 0);
-      nodes: allNodes,
+  const totalRepos = userData.repositories?.totalCount ?? repos.length;
     },
   };
 }
