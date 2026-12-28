@@ -258,7 +258,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
   });
 
   let nextSlot = 0;
-    }
+  for (let i = 0; i < topRepos.length; i++) {
 
     const user = payload.data?.user;
     if (!user) {
