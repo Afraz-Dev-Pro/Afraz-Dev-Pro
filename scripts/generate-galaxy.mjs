@@ -100,7 +100,7 @@ function generateSpiralArms(rng, exclusions, arms) {
   return particles.join("\n");
 }
 
-  return minorRepos
+function renderMinorRepos(minorRepos) {
     .map((repo) => {
       const haloR = repo.r * 3.4;
       return [
