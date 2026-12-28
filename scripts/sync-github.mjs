@@ -269,7 +269,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
     usedSlots.add(slotIdx);
     result[i] = {
       name: repo.name,
-    };
+      stars: repo.stargazerCount,
   }
 
   return result;
