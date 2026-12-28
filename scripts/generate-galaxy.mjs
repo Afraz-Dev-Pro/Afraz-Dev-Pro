@@ -67,7 +67,7 @@ function generateSpiralArms(rng, exclusions, arms) {
     { baseAngle: 1.25, color: colors[2] || defaultColors[2], count: 78, maxR: 255, turns: 1.16 },
     { baseAngle: 4.35, color: colors[3] || defaultColors[3], count: 52, maxR: 245, turns: 1.10 },
   ];
-  const palette = ["#e2e8f0", "#cbd5e1", "#93c5fd", "#c4b5fd", "#fef08a"];
+
   for (let i = 0; i < 155; i++) {
     const x = 18 + rng() * (WIDTH - 36);
     const y = 18 + rng() * (HEIGHT - 36);
