@@ -152,3 +152,4 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
     const slotIdx = GALAXY_SLOTS.findIndex((s) => s.x === prev.x && s.y === prev.y);
     if (slotIdx !== -1 && !usedSlots.has(slotIdx)) {
       usedSlots.add(slotIdx);
+    }
