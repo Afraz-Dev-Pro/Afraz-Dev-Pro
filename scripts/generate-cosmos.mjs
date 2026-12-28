@@ -286,3 +286,4 @@ export function buildDeepSpaceGravitySvg(config) {
       (p, idx) => `    <g>
       <defs>
         <radialGradient id="pg${idx}" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="${p.core}"/>
