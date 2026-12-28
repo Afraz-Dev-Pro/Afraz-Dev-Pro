@@ -108,7 +108,7 @@ export function computeCalendarSummary(weeks) {
     (week.contributionDays || []).forEach((day, idx) => {
       flatDays.push({
         date: day.date,
-    for (const edge of repo.languages?.edges || []) {
+        count: day.contributionCount || 0,
       const name = edge.node?.name;
       if (!name || !edge.size) continue;
       byteTotals.set(name, (byteTotals.get(name) || 0) + edge.size);
