@@ -301,3 +301,4 @@ export function buildDeepSpaceGravitySvg(config) {
       <circle cx="${p.x}" cy="${p.y}" r="32" fill="none" stroke="${p.color}" stroke-width="0.9" opacity="0.34"/>
       <circle cx="${p.x}" cy="${p.y}" r="38" fill="none" stroke="#eab308" stroke-width="0.65" stroke-dasharray="1 6" opacity="0.3"/>
       <g transform="translate(${p.x} ${p.y}) rotate(${p.tilt})">
+        <rect x="-1.4" y="-44" width="2.8" height="88" rx="1.4" fill="url(#jet${idx})"/>
