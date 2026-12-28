@@ -286,7 +286,7 @@ export function applyGitHubData(config, userData) {
   const followers = userData.followers?.totalCount ?? config.followers;
 
   const next = {
-    throw new Error("Missing GITHUB_TOKEN or GH_STATS_TOKEN environment variable.");
+    ...config,
   }
 
   const currentConfig = JSON.parse(fs.readFileSync(configPath, "utf8"));
