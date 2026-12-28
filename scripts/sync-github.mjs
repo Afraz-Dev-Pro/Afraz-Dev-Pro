@@ -80,7 +80,7 @@ query($login: String!, $cursor: String) {
 }
 `;
 
-      days.push(day);
+export function computeLongestStreak(weeks) {
     }
   }
   days.sort((a, b) => a.date.localeCompare(b.date));
