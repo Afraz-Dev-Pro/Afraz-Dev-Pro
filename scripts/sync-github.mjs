@@ -135,7 +135,7 @@ export function computeCalendarSummary(weeks) {
       });
     });
   });
-      runLen += 1;
+
       if (runLen >= longest) {
         longest = runLen;
         bestStart = runStart;
