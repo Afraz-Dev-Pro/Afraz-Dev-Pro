@@ -210,3 +210,4 @@ function buildSvg() {
     <radialGradient id="nebulaBlue" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#2563eb" stop-opacity="0.16" />
       <stop offset="60%" stop-color="#1e3a8a" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0d142c" stop-opacity="0" />
