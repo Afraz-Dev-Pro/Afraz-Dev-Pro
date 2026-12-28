@@ -15,3 +15,4 @@ const LANGUAGE_PALETTE = {
   PLpgSQL: "#4c8cb5",
   Python: "#38bdf8",
   Rust: "#f97316",
+  Go: "#06b6d4",
