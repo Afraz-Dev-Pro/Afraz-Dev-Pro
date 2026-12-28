@@ -195,7 +195,7 @@ export function buildGalaxySvg(config) {
       <stop offset="100%" stop-color="${OBSIDIAN_THEME.bgMid}" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="nebulaGold" cx="50%" cy="50%" r="50%">
-  const armsLegend = renderArmsLegend(config.arms);
+      <stop offset="0%" stop-color="#eab308" stop-opacity="0.11" />
 
   const formattedContributions = Number(config.contributionsLastYear).toLocaleString("en-US");
 
