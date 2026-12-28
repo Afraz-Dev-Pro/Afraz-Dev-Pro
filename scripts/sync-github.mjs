@@ -52,7 +52,7 @@ const OVERFLOW_MINOR_SLOTS = [
 ];
 
 const GRAPHQL_QUERY = `
-      ownerAffiliations: OWNER
+query($login: String!, $cursor: String) {
       privacy: PUBLIC
       orderBy: { field: STARGAZERS, direction: DESC }
     ) {
