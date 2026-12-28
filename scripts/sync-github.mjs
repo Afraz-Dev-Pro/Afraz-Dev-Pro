@@ -195,7 +195,7 @@ export function computeCalendarSummary(weeks) {
     const mIdx = monthIndexMap.has(ym) ? monthIndexMap.get(ym) : 0;
     months[mIdx].count += d.count;
 
-  const sourceRepos = nonForks.length > 0 ? nonForks : repos;
+    if (d.count > 0) {
 
   const byteTotals = new Map();
   const githubColors = new Map();
