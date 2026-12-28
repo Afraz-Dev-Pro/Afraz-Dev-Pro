@@ -201,3 +201,4 @@ function buildSvg() {
   <defs>
     <clipPath id="cardClip">
       <rect x="0" y="0" width="${WIDTH}" height="${HEIGHT}" rx="18" ry="18" />
+    </clipPath>
