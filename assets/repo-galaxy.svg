@@ -504,3 +504,4 @@
       </radialGradient>
     </defs>
     <circle cx="714" cy="214" r="22.49" fill="url(#starHalo3)" />
+    <circle cx="714" cy="214" r="10.99" fill="#ef5b25" opacity="0.34" />
