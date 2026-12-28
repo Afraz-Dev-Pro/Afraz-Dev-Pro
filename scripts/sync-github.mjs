@@ -141,7 +141,7 @@ export function computeCalendarSummary(weeks) {
         bestStart = runStart;
         bestEnd = i;
       }
-  const existingByName = new Map(existingFeatured.map((r) => [r.name, r]));
+    } else {
   const usedSlots = new Set();
   const result = new Array(topRepos.length);
 
