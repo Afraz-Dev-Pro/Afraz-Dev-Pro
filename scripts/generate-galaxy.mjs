@@ -196,7 +196,7 @@ export function buildGalaxySvg(config) {
     </radialGradient>
     <radialGradient id="nebulaGold" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#eab308" stop-opacity="0.11" />
-
+      <stop offset="60%" stop-color="#854d0e" stop-opacity="0.03" />
   const formattedContributions = Number(config.contributionsLastYear).toLocaleString("en-US");
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${WIDTH} ${HEIGHT}" width="${WIDTH}" height="${HEIGHT}" role="img" aria-labelledby="galaxyTitle galaxyDesc">
