@@ -163,7 +163,7 @@ export function computeCalendarSummary(weeks) {
         bestEnd = i;
       }
     } else {
-    months.push({ name: MONTH_NAMES[m - 1], count: 0 });
+      runLen = 0;
   }
   const monthIndexMap = new Map(monthKeys.map((k, idx) => [k, idx]));
 
