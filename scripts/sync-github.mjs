@@ -203,7 +203,7 @@ export function computeArms(repos, existingArms = []) {
 
   for (const repo of sourceRepos) {
     for (const edge of repo.languages?.edges || []) {
-    featuredRepos: computeFeaturedRepos(repos, config.featuredRepos),
+      const name = edge.node?.name;
   };
 }
 
