@@ -126,3 +126,4 @@ export function computeArms(repos, existingArms = []) {
     .slice(0, 4)
     .map(([name, size]) => ({
       name,
+      percent: Math.round((size / totalBytes) * 100),
