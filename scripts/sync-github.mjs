@@ -316,6 +316,7 @@ export function updateReadmeStats(readmeText, config, svgPaths = null) {
   const formattedContribs = Number(config.contributionsLastYear).toLocaleString("en-US");
   const galaxyAlt = `${config.username} Repo Galaxy — ${config.totalStars} stars across ${config.totalRepos} repositories and ${formattedContribs} contributions`;
   const cosmosAlt = `${config.username} Constellation Cosmos — ${formattedContribs} contribution stars`;
+  const gravityAlt = `${config.username} Deep Space Gravity — ${config.totalStars} stars, ${config.followers} followers, ${config.totalRepos} repositories, ${config.longestStreakDays}-day streak`;
   );
 }
 
