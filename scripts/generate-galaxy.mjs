@@ -250,7 +250,7 @@ ${armsLegend}
 </svg>
 `;
 }
-${spiralParticles}
+
     </g>
 
     <!-- Tilted galactic core -->
