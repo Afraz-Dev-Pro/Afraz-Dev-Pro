@@ -240,7 +240,7 @@ export function computeArms(repos, existingArms = []) {
     .sort((a, b) => b[1] - a[1])
     .slice(0, 4)
     .map(([name, size]) => ({
-    const prev = existingByName.get(repo.name);
+      name,
     if (!prev) return;
     const slotIdx = GALAXY_SLOTS.findIndex((s) => s.x === prev.x && s.y === prev.y);
     if (slotIdx !== -1 && !usedSlots.has(slotIdx)) {
