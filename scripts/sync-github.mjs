@@ -261,7 +261,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
   const usedSlots = new Set();
   const result = new Array(labeledRepos.length);
 
-      nextSlot += 1;
+  labeledRepos.forEach((repo, i) => {
     }
     usedSlots.add(nextSlot);
     const slot = GALAXY_SLOTS[nextSlot % GALAXY_SLOTS.length];
