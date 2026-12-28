@@ -177,7 +177,7 @@ export function buildGalaxySvg(config) {
   <desc id="galaxyDesc">${config.totalStars} stars across ${config.totalRepos} repositories and ${formattedContributions} contributions. Language arms: ${config.arms.map((a) => `${a.name} ${a.percent}%`).join(", ")}.</desc>
   <defs>
     <clipPath id="cardClip">
-      const y = startY + idx * rowPitch;
+      <rect x="0" y="0" width="${WIDTH}" height="${HEIGHT}" rx="18" ry="18" />
       return `  <g>
     <circle cx="58" cy="${y - 4}" r="8.5" fill="${arm.color}" opacity="0.18" />
     <circle cx="58" cy="${y - 4}" r="4.6" fill="${arm.color}" />
