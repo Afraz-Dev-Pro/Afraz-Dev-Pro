@@ -210,7 +210,7 @@ export function buildGalaxySvg(config) {
   <g clip-path="url(#cardClip)">
     <rect x="0" y="0" width="${WIDTH}" height="${HEIGHT}" fill="url(#bgGrad)" />
 
-    </linearGradient>
+    <circle cx="${GALAXY_CX - 10}" cy="${GALAXY_CY - 8}" r="260" fill="url(#nebulaBlue)" />
     <radialGradient id="nebulaBlue" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#2563eb" stop-opacity="0.16" />
       <stop offset="60%" stop-color="#1e3a8a" stop-opacity="0.06" />
