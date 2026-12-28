@@ -264,3 +264,4 @@ ${minorRepos}
     </g>
 
     <!-- Featured starred repository stars -->
+${featuredRepos}
