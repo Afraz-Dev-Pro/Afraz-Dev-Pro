@@ -124,7 +124,7 @@ function renderFeaturedRepos(repos) {
       const gradId = `starHalo${idx}`;
 
       const isLeft = repo.align === "left";
-      const textY = repo.y + 4.5;
+      const gap = hasStars ? 14 : 10;
 
       return `  <g>
     <defs>
