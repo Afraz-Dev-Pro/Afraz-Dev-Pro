@@ -33,3 +33,5 @@ export function escapeXml(value) {
 export function fmt(num) {
   return Number(num).toFixed(2);
 }
+
+/** 4-point Hubble diffraction flare path centered at (cx, cy). */
