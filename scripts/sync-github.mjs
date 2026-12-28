@@ -9,3 +9,4 @@ const configPath = path.join(rootDir, "galaxy.config.json");
 const readmePath = path.join(rootDir, "README.md");
 
 const LANGUAGE_PALETTE = {
+  TypeScript: "#3b82f6",
