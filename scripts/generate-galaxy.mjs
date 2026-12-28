@@ -116,7 +116,7 @@ function renderFeaturedRepos(repos) {
   return repos
     .map((repo, idx) => {
       const starScale = Math.sqrt(Math.max(1, repo.stars));
-      const opacity = 0.25 + (1 - progress * 0.4) * (0.2 + rng() * 0.48);
+      const coreR = 2.6 + starScale * 1.45;
       particles.push(
         `    <circle cx="${fmt(x)}" cy="${fmt(y)}" r="${fmt(r)}" fill="${arm.color}" opacity="${fmt(opacity)}" />`
       );
