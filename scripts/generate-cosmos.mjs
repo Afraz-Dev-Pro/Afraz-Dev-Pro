@@ -135,3 +135,4 @@ export function buildConstellationCosmosSvg(config) {
       let sx;
       let sy;
       if (isAnchorStar) {
+        sx = anchor.x;
