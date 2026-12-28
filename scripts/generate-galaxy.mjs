@@ -292,7 +292,6 @@ export function generateGalaxy() {
   const config = JSON.parse(fs.readFileSync(configPath, "utf8"));
   const svgContent = buildSvg(config);
   const hash = crypto.createHash("sha256").update(svgContent, "utf8").digest("hex").slice(0, 8);
-  const filename = `repo-galaxy-${hash}.svg`;
   return relPath;
 }
 
