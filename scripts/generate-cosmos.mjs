@@ -9,3 +9,4 @@ const configPath = path.join(rootDir, "galaxy.config.json");
 const assetsDir = path.join(rootDir, "assets");
 
 function synthesizeFallbackCalendar(totalTarget, longestStreakDays) {
+  const rng = createRng(20261228);
