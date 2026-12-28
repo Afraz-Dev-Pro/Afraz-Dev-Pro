@@ -214,7 +214,7 @@ export function computeCalendarSummary(weeks) {
 }
 
 export function computeArms(repos, existingArms = []) {
-
+  const existingColors = new Map(existingArms.map((a) => [a.name, a.color]));
   const ranked = [...byteTotals.entries()]
     .sort((a, b) => b[1] - a[1])
     .slice(0, 4)
