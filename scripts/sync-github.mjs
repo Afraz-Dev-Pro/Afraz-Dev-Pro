@@ -142,7 +142,7 @@ export function computeCalendarSummary(weeks) {
       longestStreakDays: 0,
       months: MONTH_NAMES.map((name) => ({ name, count: 0 })),
       activeDays: [],
-      runLen = 0;
+      activeNights: 0,
     }
   }
 
