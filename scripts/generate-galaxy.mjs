@@ -307,7 +307,6 @@ export function generateGalaxy() {
   if (fs.existsSync(readmePath)) {
     const readmeText = fs.readFileSync(readmePath, "utf8");
     const nextReadme = readmeText.replace(
-      /src="\.\/assets\/repo-galaxy[^"]*\.svg"/,
   return relPath;
 }
 
