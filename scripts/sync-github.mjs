@@ -53,7 +53,7 @@ const OVERFLOW_MINOR_SLOTS = [
 
 const GRAPHQL_QUERY = `
 query($login: String!, $cursor: String) {
-      privacy: PUBLIC
+  user(login: $login) {
       orderBy: { field: STARGAZERS, direction: DESC }
     ) {
       totalCount
