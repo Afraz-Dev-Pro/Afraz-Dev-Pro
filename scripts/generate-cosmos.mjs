@@ -365,3 +365,4 @@ export function buildDeepSpaceGravitySvg(config) {
     <circle cx="114" cy="${centerY + 8}" r="27" fill="#020306" stroke="#fde047" stroke-width="1.6"/>
     <g transform="translate(114 ${centerY + 8}) rotate(-14)">
       <path d="M -76 0 A 76 16 0 0 0 76 0" fill="none" stroke="url(#diskGrad)" stroke-width="7" opacity="0.88"/>
+      <path d="M -58 0 A 58 12 0 0 0 58 0" fill="none" stroke="#fefce8" stroke-width="2.6" opacity="0.95"/>
