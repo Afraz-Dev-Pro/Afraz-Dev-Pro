@@ -279,3 +279,4 @@ export function buildDeepSpaceGravitySvg(config) {
     { x: 482, y: centerY, val: String(config.followers), label: "followers", color: "#f472b6", core: "#fdf2f8", tilt: 28 },
     { x: 664, y: centerY, val: String(config.totalRepos), label: "repositories", color: "#fb923c", core: "#fff7ed", tilt: -24 },
     { x: 846, y: centerY, val: String(config.longestStreakDays), label: "days in a row", color: "#38bdf8", core: "#f0f9ff", tilt: 34 },
+  ];
