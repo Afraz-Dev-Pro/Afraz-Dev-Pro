@@ -191,7 +191,7 @@ export function buildGalaxySvg(config) {
     </radialGradient>
     <radialGradient id="nebulaPurple" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.15" />
-  const backgroundStars = generateBackgroundStars(rng, exclusions);
+      <stop offset="60%" stop-color="#4c1d95" stop-opacity="0.05" />
   const spiralParticles = generateSpiralArms(rng, exclusions, config.arms);
   const minorRepos = renderMinorRepos(config.minorRepos || []);
   const featuredRepos = renderFeaturedRepos(config.featuredRepos);
