@@ -524,3 +524,4 @@
     <circle cx="706" cy="278" r="5.50" fill="#a855f7" />
     <circle cx="706" cy="278" r="2.64" fill="#f3e8ff" />
     <text x="725.50" y="282.50" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="-0.15">
+      <tspan fill="#f1f5f9">Afraz-CampusOS</tspan><tspan fill="#7c8eb6" font-weight="500">  &#9733; 4</tspan>
