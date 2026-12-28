@@ -225,3 +225,4 @@ export function updateReadmeStats(readmeText, config) {
 }
 
 async function fetchGitHubUser(login, token) {
+  let cursor = null;
