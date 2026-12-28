@@ -165,3 +165,4 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
   });
 
   // Assign remaining galaxy slots to any newly featured repos
+  let nextSlot = 0;
