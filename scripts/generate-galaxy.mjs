@@ -60,7 +60,7 @@ function generateBackgroundStars(rng, exclusions) {
 function generateSpiralArms(rng, exclusions, arms) {
   const particles = [];
   const defaultColors = ["#3b82f6", "#eab308", "#a855f7", "#4c8cb5"];
-function inExclusions(x, y, boxes) {
+  const colors = arms.map((a, idx) => a.color || defaultColors[idx % defaultColors.length]);
   if (x < 290 && y > 40 && y < 425) return true;
   return boxes.some((b) => x >= b.x1 && x <= b.x2 && y >= b.y1 && y <= b.y2);
 }
