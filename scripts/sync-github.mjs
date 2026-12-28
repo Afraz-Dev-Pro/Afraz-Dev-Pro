@@ -310,6 +310,7 @@ export function applyGitHubData(config, userData) {
   const calendarSummary = calendar?.weeks ? computeCalendarSummary(calendar.weeks) : null;
   const longestStreakDays = calendarSummary ? calendarSummary.longestStreakDays : config.longestStreakDays;
   const followers = userData.followers?.totalCount ?? config.followers;
+
   };
 
   if (calendarSummary) {
