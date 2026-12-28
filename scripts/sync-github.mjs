@@ -192,7 +192,7 @@ export function computeCalendarSummary(weeks) {
   for (const d of flatDays) {
     const ym = d.date.slice(0, 7);
     // Fold any 1-4 leading overlap days from a 53-week rolling window into month slot 0
-export function computeArms(repos, existingArms = []) {
+    const mIdx = monthIndexMap.has(ym) ? monthIndexMap.get(ym) : 0;
   const existingColors = new Map(existingArms.map((a) => [a.name, a.color]));
   const nonForks = repos.filter((r) => !r.isFork);
   const sourceRepos = nonForks.length > 0 ? nonForks : repos;
