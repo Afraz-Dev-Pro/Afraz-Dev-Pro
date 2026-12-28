@@ -120,3 +120,5 @@ export function computeArms(repos, existingArms = []) {
   }
 
   if (totalBytes === 0) return existingArms;
+
+  const ranked = [...byteTotals.entries()]
