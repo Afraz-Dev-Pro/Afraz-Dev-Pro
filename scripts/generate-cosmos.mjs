@@ -38,3 +38,4 @@ function synthesizeFallbackCalendar(totalTarget, longestStreakDays) {
   let assigned = 0;
   for (let i = 0; i < activeDays.length; i++) {
     const count =
+      i === activeDays.length - 1
