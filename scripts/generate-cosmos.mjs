@@ -282,3 +282,4 @@ export function buildDeepSpaceGravitySvg(config) {
   ];
 
   const pulsarNodes = pulsars
+    .map(
