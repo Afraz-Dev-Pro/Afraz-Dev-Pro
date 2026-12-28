@@ -94,7 +94,7 @@ function generateSpiralArms(rng, exclusions, arms) {
       particles.push(
         `    <circle cx="${fmt(x)}" cy="${fmt(y)}" r="${fmt(r)}" fill="${arm.color}" opacity="${fmt(opacity)}" />`
       );
-  const tilt = (-15 * Math.PI) / 180;
+    }
   const cosT = Math.cos(tilt);
   const sinT = Math.sin(tilt);
 
