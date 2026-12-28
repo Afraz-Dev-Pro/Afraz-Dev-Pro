@@ -48,3 +48,4 @@ function getLabelExclusions(repos) {
         x1: repo.x - 18 - labelLen,
         x2: repo.x + 12,
         y1: repo.y - 14,
+        y2: repo.y + 14,
