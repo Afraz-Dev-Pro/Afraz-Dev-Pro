@@ -251,3 +251,4 @@ ${monthCols}
     <text x="52" y="384" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="2.3" fill="#7c8eb6">CONSTELLATION COSMOS &#183; 1 STAR = 1 CONTRIBUTION</text>
     <text x="52" y="424" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.8" fill="#f8fafc">${formattedTotal}</text>
     <text x="160" y="424" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="500" fill="#93c5fd">stars in the sky &#183; ${activeNights} active nights</text>
+    <text x="908" y="424" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500" fill="#7c8eb6">@${escapeXml(config.username)}</text>
