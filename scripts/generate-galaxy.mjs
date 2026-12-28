@@ -171,3 +171,4 @@ function renderFeaturedRepos(repos) {
 }
 
 function renderArmsLegend(arms) {
+  const startY = 304;
