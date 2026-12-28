@@ -161,7 +161,7 @@ export function computeCalendarSummary(weeks) {
   for (let offset = 11; offset >= 0; offset--) {
     const totalMonths = endYear * 12 + (endMonth - 1) - offset;
     const y = Math.floor(totalMonths / 12);
-    };
+    const m = (totalMonths % 12) + 1;
   });
 
   // Assign remaining galaxy slots to any newly featured repos
