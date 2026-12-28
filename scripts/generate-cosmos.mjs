@@ -129,3 +129,4 @@ export function buildConstellationCosmosSvg(config) {
     const dayStars = Math.max(0, Number(anchor.count) || 0);
     for (let s = 0; s < dayStars; s++) {
       totalStars++;
+      const isAnchorStar = s === 0;
