@@ -104,7 +104,7 @@ export function computeLongestStreak(weeks) {
 
 export function computeCalendarSummary(weeks) {
   const flatDays = [];
-  const githubColors = new Map();
+  (weeks || []).forEach((week, weekIdx) => {
   let totalBytes = 0;
 
   for (const repo of sourceRepos) {
