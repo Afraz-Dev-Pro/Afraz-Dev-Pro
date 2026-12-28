@@ -430,6 +430,7 @@ async function main() {
     });
     if (nextReadme !== readmeText) {
       fs.writeFileSync(readmePath, nextReadme, "utf8");
+    }
   );
 }
 
