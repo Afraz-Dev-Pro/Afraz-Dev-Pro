@@ -98,7 +98,7 @@ function generateSpiralArms(rng, exclusions, arms) {
     }
   }
   return particles.join("\n");
-
+}
 function renderMinorRepos(minorRepos) {
   return minorRepos
     .map((repo) => {
