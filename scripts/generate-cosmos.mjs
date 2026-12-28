@@ -183,3 +183,4 @@ export function buildConstellationCosmosSvg(config) {
 
   const monthCols = months
     .map((m, idx) => {
+      const x = 62 + (idx / 11) * (W - 124);
