@@ -118,3 +118,5 @@ export function computeArms(repos, existingArms = []) {
       totalBytes += edge.size;
     }
   }
+
+  if (totalBytes === 0) return existingArms;
