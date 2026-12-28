@@ -331,3 +331,4 @@ export function buildDeepSpaceGravitySvg(config) {
     <linearGradient id="diskGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.2"/>
       <stop offset="30%" stop-color="#f59e0b" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#fef9c3" stop-opacity="0.98"/>
