@@ -282,3 +282,4 @@ async function main() {
   }
 
   const currentConfig = JSON.parse(fs.readFileSync(configPath, "utf8"));
+  const userData = await fetchGitHubUser(currentConfig.username, token);
