@@ -261,3 +261,5 @@ async function fetchGitHubUser(login, token) {
       userSummary = user;
     }
     allNodes.push(...(user.repositories?.nodes || []));
+
+    if (!user.repositories?.pageInfo?.hasNextPage) break;
