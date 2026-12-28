@@ -172,7 +172,7 @@ export function buildGalaxySvg(config) {
   const armsLegend = renderArmsLegend(config.arms);
   const formattedContributions = Number(config.contributionsLastYear).toLocaleString("en-US");
 
-function renderArmsLegend(arms) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${WIDTH} ${HEIGHT}" width="${WIDTH}" height="${HEIGHT}" role="img" aria-labelledby="galaxyTitle galaxyDesc">
   const startY = 304;
   const rowPitch = 30;
   return arms
