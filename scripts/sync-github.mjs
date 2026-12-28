@@ -343,6 +343,7 @@ export function updateReadmeStats(readmeText, config, svgPaths = null) {
       /src="\.\/assets\/deep-space-gravity[^"]*\.svg"/,
       `src="./${normalizeRel(paths.gravityRelPath)}"`
     );
+  }
   );
 }
 
