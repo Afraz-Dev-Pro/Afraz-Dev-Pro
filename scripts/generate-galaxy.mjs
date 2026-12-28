@@ -78,3 +78,4 @@ function generateBackgroundStars(rng, exclusions) {
     stars.push(
       `    <circle cx="${fmt(x)}" cy="${fmt(y)}" r="${fmt(r)}" fill="${color}" opacity="${fmt(opacity)}" />`
     );
+  }
