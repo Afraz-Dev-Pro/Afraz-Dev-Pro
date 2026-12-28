@@ -223,7 +223,7 @@ export function computeArms(repos, existingArms = []) {
       percent: Math.round((size / totalBytes) * 100),
       color: existingColors.get(name) || LANGUAGE_PALETTE[name] || githubColors.get(name) || "#60a5fa",
     }))
-    `alt="${newAlt}"`
+    .filter((arm) => arm.percent > 0);
   );
   updated = updated.replace(
     /\*\*\d[\d,]*\*\* public repositories · \*\*\d[\d,]*\*\* stars · \*\*\d[\d,]*\*\* contributions in the last year · \*\*\d+-day\*\* longest streak · \*\*\d[\d,]*\*\* followers/,
