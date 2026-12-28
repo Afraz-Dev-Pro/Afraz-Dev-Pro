@@ -392,6 +392,7 @@ async function fetchGitHubUser(login, token) {
       userSummary = user;
     }
     allNodes.push(...(user.repositories?.nodes || []));
+
   );
 }
 
