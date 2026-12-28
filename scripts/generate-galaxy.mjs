@@ -34,3 +34,5 @@ function escapeXml(value) {
     .replaceAll('"', "&quot;")
     .replaceAll("'", "&apos;");
 }
+
+function fmt(num) {
