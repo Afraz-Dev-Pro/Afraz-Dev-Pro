@@ -202,3 +202,4 @@ function buildSvg() {
     <clipPath id="cardClip">
       <rect x="0" y="0" width="${WIDTH}" height="${HEIGHT}" rx="18" ry="18" />
     </clipPath>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
