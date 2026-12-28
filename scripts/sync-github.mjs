@@ -135,3 +135,4 @@ export function computeArms(repos, existingArms = []) {
 }
 
 export function computeFeaturedRepos(repos, existingFeatured = []) {
+  const topRepos = [...repos]
