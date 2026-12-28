@@ -176,3 +176,4 @@ function renderArmsLegend(arms) {
   return arms
     .map((arm, idx) => {
       const y = startY + idx * rowPitch;
+      return `  <g>
