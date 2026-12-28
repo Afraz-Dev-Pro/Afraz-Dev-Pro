@@ -133,3 +133,5 @@ export function computeArms(repos, existingArms = []) {
 
   return ranked.length > 0 ? ranked : existingArms;
 }
+
+export function computeFeaturedRepos(repos, existingFeatured = []) {
