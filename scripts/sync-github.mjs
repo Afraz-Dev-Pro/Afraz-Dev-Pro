@@ -108,7 +108,7 @@ export function computeLongestStreak(weeks) {
       days.push(day);
     }
   }
-        count: day.contributionCount || 0,
+  days.sort((a, b) => a.date.localeCompare(b.date));
         week: weekIdx,
         day: day.weekday ?? idx,
       });
