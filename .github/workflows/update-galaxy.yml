@@ -13,3 +13,4 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  sync-galaxy:
