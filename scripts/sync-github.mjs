@@ -54,7 +54,7 @@ query($login: String!, $cursor: String) {
       after: $cursor
       ownerAffiliations: OWNER
       privacy: PUBLIC
-        hasNextPage
+      orderBy: { field: STARGAZERS, direction: DESC }
         endCursor
       }
       nodes {
