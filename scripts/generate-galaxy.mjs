@@ -168,3 +168,4 @@ function renderFeaturedRepos(repos) {
   </g>`;
     })
     .join("\n");
+}
