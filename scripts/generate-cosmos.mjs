@@ -381,3 +381,5 @@ export function generateCosmosCards(providedConfig = null) {
   const gravityRelPath = writeHashedSvg(assetsDir, "deep-space-gravity", buildDeepSpaceGravitySvg(config));
   return { cosmosRelPath, gravityRelPath };
 }
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
