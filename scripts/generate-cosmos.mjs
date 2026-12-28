@@ -138,3 +138,4 @@ export function buildConstellationCosmosSvg(config) {
         sx = anchor.x;
         sy = anchor.y;
       } else if (rng() < 0.62) {
+        const angle = rng() * Math.PI * 2;
