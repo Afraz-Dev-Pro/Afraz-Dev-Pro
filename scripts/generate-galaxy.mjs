@@ -246,7 +246,7 @@ ${featuredRepos}
 ${armsLegend}
   </g>
 
-    </g>
+  <rect x="0.75" y="0.75" width="${WIDTH - 1.5}" height="${HEIGHT - 1.5}" rx="17.25" ry="17.25" fill="none" stroke="${OBSIDIAN_THEME.border}" stroke-width="1.2" />
 
     <!-- Spiral galaxy dust arms -->
     <g>
