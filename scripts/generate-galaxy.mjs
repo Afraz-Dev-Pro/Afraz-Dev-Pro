@@ -179,3 +179,4 @@ function renderArmsLegend(arms) {
       return `  <g>
     <circle cx="58" cy="${y - 4}" r="8.5" fill="${arm.color}" opacity="0.18" />
     <circle cx="58" cy="${y - 4}" r="4.6" fill="${arm.color}" />
+    <text x="76" y="${y}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0">${escapeXml(arm.name)}</text>
