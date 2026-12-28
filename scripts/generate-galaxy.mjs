@@ -95,7 +95,7 @@ function generateSpiralArms(rng, exclusions, arms) {
         `    <circle cx="${fmt(x)}" cy="${fmt(y)}" r="${fmt(r)}" fill="${arm.color}" opacity="${fmt(opacity)}" />`
       );
     }
-  const cosT = Math.cos(tilt);
+  }
   const sinT = Math.sin(tilt);
 
   for (const arm of armSpecs) {
