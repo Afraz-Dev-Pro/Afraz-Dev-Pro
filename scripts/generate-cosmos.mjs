@@ -90,3 +90,5 @@ export function buildConstellationCosmosSvg(config) {
   const constellationLines = [];
   const streakAnchors = anchors.filter((a) => a.inStreak);
   const regularAnchors = anchors.filter((a) => !a.inStreak);
+
+  for (let i = 0; i < regularAnchors.length - 1; i++) {
