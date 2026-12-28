@@ -216,7 +216,7 @@ export function computeArms(repos, existingArms = []) {
   if (totalBytes === 0) return existingArms;
 
   const ranked = [...byteTotals.entries()]
-    updated = updated.replace(
+    .sort((a, b) => b[1] - a[1])
       /src="\.\/assets\/repo-galaxy[^"]*\.svg"/,
       `src="./${normalized}"`
     );
