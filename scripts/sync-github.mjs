@@ -169,7 +169,7 @@ export function computeCalendarSummary(weeks) {
 
   const activeDays = [];
   for (const d of flatDays) {
-      nextSlot += 1;
+    const ym = d.date.slice(0, 7);
     }
     usedSlots.add(nextSlot);
     const slot = GALAXY_SLOTS[nextSlot % GALAXY_SLOTS.length];
