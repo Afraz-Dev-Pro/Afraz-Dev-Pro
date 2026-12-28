@@ -1,9 +1,6 @@
 <div align="center">
 
-# afraz-dev-pro
-
-Frontend &amp; Full-Stack Engineer · TypeScript · JavaScript · Kotlin
-
+# Afraz-Dev-Pro
 <hr />
 
 <a href="https://github.com/afraz-dev-pro?tab=repositories">
@@ -43,29 +40,3 @@ Frontend &amp; Full-Stack Engineer · TypeScript · JavaScript · Kotlin
 <br />
 <br />
 
-## Galaxy Arms
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-36%25-3B82F6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 36%" />
-  <img src="https://img.shields.io/badge/JavaScript-31%25-EAB308?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript 31%" />
-  <img src="https://img.shields.io/badge/Kotlin-23%25-A855F7?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin 23%" />
-  <img src="https://img.shields.io/badge/PLpgSQL-3%25-4C8CB5?style=for-the-badge&logo=postgresql&logoColor=white" alt="PLpgSQL 3%" />
-</p>
-
-<br />
-
-## Connect
-
-<p>
-  <a href="https://github.com/afraz-dev-pro">
-    <img src="https://img.shields.io/badge/GitHub-afraz--dev--pro-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <!-- Uncomment and fill in your links:
-  <a href="https://linkedin.com/in/YOUR-HANDLE">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:YOUR-EMAIL">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  -->
-</p>
