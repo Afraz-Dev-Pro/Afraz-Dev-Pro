@@ -3,3 +3,4 @@
   <desc id="galaxyDesc">14 stars across 10 repositories. Language arms: TypeScript 36%, JavaScript 31%, Kotlin 23%, PLpgSQL 3%.</desc>
   <defs>
     <clipPath id="cardClip">
+      <rect x="0" y="0" width="960" height="480" rx="18" ry="18" />
