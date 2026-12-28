@@ -114,7 +114,7 @@ function renderMinorRepos(minorRepos) {
 
 function renderFeaturedRepos(repos) {
   return repos
-
+    .map((repo, idx) => {
       const r = 0.75 + (1 - progress * 0.45) * (0.7 + rng() * 1.15);
       const opacity = 0.25 + (1 - progress * 0.4) * (0.2 + rng() * 0.48);
       particles.push(
