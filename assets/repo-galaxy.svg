@@ -537,3 +537,4 @@
     <!-- Language arms breakdown -->
     <text x="52" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="2.2" fill="#6f81a8">ARMS</text>
   <g>
+    <circle cx="58" cy="300" r="8.5" fill="#3b82f6" opacity="0.18" />
