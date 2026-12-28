@@ -115,7 +115,7 @@ export function computeCalendarSummary(weeks) {
     });
   });
 
-      totalBytes += edge.size;
+  flatDays.sort((a, b) => a.date.localeCompare(b.date));
     }
   }
 
