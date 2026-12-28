@@ -216,7 +216,7 @@ export function computeCalendarSummary(weeks) {
 export function computeArms(repos, existingArms = []) {
   const existingColors = new Map(existingArms.map((a) => [a.name, a.color]));
   const nonForks = repos.filter((r) => !r.isFork);
-    .sort((a, b) => b[1] - a[1])
+  const sourceRepos = nonForks.length > 0 ? nonForks : repos;
     .slice(0, 4)
     .map(([name, size]) => ({
       name,
