@@ -158,3 +158,4 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
       stars: repo.stargazerCount,
       x: prev.x,
       y: prev.y,
+      color: prev.color,
