@@ -293,7 +293,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
     };
   }
 
-    arms: computeArms(repos, config.arms),
+  return result;
     featuredRepos: computeFeaturedRepos(repos, config.featuredRepos),
   };
 
