@@ -150,7 +150,7 @@ export function computeCalendarSummary(weeks) {
   let longest = 0;
   let bestStart = -1;
   let bestEnd = -1;
-    }
+  let runStart = -1;
   }
 
   // Build 12 chronological month slots ending at the latest calendar date
