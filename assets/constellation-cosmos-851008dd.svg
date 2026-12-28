@@ -33,3 +33,4 @@
   </defs>
   <g clip-path="url(#clipCosmos)">
     <rect width="960" height="460" fill="url(#obsidianBg)"/>
+    <rect width="960" height="460" fill="url(#nebulaA)"/>
