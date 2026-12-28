@@ -47,7 +47,7 @@ query($login: String!, $cursor: String) {
             weekday
           }
         }
-      after: $cursor
+      }
       ownerAffiliations: OWNER
       privacy: PUBLIC
       orderBy: { field: STARGAZERS, direction: DESC }
