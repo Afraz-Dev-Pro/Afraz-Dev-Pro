@@ -516,3 +516,4 @@
       <radialGradient id="starHalo4" cx="50%" cy="50%" r="50%">
         <stop offset="0%" stop-color="#a855f7" stop-opacity="0.72" />
         <stop offset="45%" stop-color="#a855f7" stop-opacity="0.24" />
+        <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
