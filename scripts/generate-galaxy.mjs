@@ -240,3 +240,4 @@ function buildSvg() {
     <circle cx="${GALAXY_CX - 65}" cy="${GALAXY_CY - 48}" r="185" fill="url(#nebulaGold)" />
 
     <!-- Distant background starfield -->
+    <g>
