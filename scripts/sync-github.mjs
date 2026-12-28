@@ -319,6 +319,7 @@ export function applyGitHubData(config, userData) {
     contributionsLastYear,
     longestStreakDays,
     followers,
+    arms: computeArms(repos, config.arms),
   };
 
   if (calendarSummary) {
