@@ -146,3 +146,4 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
   const result = new Array(topRepos.length);
 
   // Preserve visual positions for repos already placed in the galaxy
+  topRepos.forEach((repo, i) => {
