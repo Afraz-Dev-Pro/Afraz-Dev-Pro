@@ -43,3 +43,4 @@ query($login: String!, $cursor: String) {
             date
           }
         }
+      }
