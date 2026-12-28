@@ -298,3 +298,4 @@ export function buildDeepSpaceGravitySvg(config) {
           <stop offset="100%" stop-color="${p.color}" stop-opacity="0"/>
         </linearGradient>
       </defs>
+      <circle cx="${p.x}" cy="${p.y}" r="32" fill="none" stroke="${p.color}" stroke-width="0.9" opacity="0.34"/>
