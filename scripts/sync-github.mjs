@@ -73,7 +73,7 @@ query($login: String!, $cursor: String) {
               color
             }
           }
-}
+        }
 `;
 
 export function computeLongestStreak(weeks) {
