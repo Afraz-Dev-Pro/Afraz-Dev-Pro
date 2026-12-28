@@ -160,3 +160,4 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
       y: prev.y,
       color: prev.color,
       coreColor: prev.coreColor,
+      align: prev.align,
