@@ -84,7 +84,7 @@ query($login: String!, $cursor: String) {
       }
       nodes {
         name
-      days.push(day);
+        stargazerCount
     }
   }
   days.sort((a, b) => a.date.localeCompare(b.date));
