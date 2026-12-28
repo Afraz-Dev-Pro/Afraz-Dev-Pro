@@ -261,3 +261,4 @@ ${spiralParticles}
     <!-- Secondary public repositories -->
     <g>
 ${minorRepos}
+    </g>
