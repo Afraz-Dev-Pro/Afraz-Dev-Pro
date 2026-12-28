@@ -60,7 +60,7 @@ query($login: String!, $cursor: String) {
     }
     contributionsCollection {
       contributionCalendar {
-      }
+        totalContributions
       nodes {
         name
         stargazerCount
