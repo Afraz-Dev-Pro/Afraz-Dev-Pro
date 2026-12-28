@@ -260,3 +260,4 @@ ${monthCols}
 
 export function buildDeepSpaceGravitySvg(config) {
   const rng = createRng(9101);
+  const W = 960;
