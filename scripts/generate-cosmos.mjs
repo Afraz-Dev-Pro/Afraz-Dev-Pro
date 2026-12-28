@@ -67,3 +67,5 @@ function resolveCalendarData(config) {
     Number(config.longestStreakDays) || 12
   );
 }
+
+export function buildConstellationCosmosSvg(config) {
