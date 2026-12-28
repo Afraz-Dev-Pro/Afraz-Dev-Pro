@@ -214,7 +214,7 @@ export function buildGalaxySvg(config) {
     <circle cx="${GALAXY_CX + 55}" cy="${GALAXY_CY + 34}" r="210" fill="url(#nebulaPurple)" />
     <circle cx="${GALAXY_CX - 65}" cy="${GALAXY_CY - 48}" r="185" fill="url(#nebulaGold)" />
 
-      <stop offset="100%" stop-color="#0d142c" stop-opacity="0" />
+    <g>
     </radialGradient>
     <radialGradient id="nebulaPurple" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.15" />
