@@ -214,3 +214,4 @@ export function updateReadmeStats(readmeText, config) {
     `**${config.totalRepos}** public repositories · **${config.totalStars}** stars · **${formattedContribs}** contributions in the last year · **${config.longestStreakDays}-day** longest streak · **${config.followers}** followers`;
 
   let updated = readmeText.replace(
+    /alt="[^"]*Repo Galaxy[^"]*"/,
