@@ -262,3 +262,5 @@ ${spiralParticles}
     <g>
 ${minorRepos}
     </g>
+
+    <!-- Featured starred repository stars -->
