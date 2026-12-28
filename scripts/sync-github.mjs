@@ -43,7 +43,7 @@ const GALAXY_SLOTS = [
   { x: 664, y: 134, color: "#c084fc", coreColor: "#f5f3ff", align: "left" },
 ];
 
-            date
+const OVERFLOW_MINOR_SLOTS = [
             weekday
           }
         }
