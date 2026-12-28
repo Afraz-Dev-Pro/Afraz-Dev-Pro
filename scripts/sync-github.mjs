@@ -292,7 +292,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
       ...slot,
     };
   }
-    followers,
+
     arms: computeArms(repos, config.arms),
     featuredRepos: computeFeaturedRepos(repos, config.featuredRepos),
   };
