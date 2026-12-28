@@ -242,7 +242,7 @@ export function computeArms(repos, existingArms = []) {
     .map(([name, size]) => ({
       name,
       percent: Math.round((size / totalBytes) * 100),
-    const slotIdx = GALAXY_SLOTS.findIndex((s) => s.x === prev.x && s.y === prev.y);
+      color: existingColors.get(name) || LANGUAGE_PALETTE[name] || githubColors.get(name) || "#60a5fa",
     if (slotIdx !== -1 && !usedSlots.has(slotIdx)) {
       usedSlots.add(slotIdx);
     }
