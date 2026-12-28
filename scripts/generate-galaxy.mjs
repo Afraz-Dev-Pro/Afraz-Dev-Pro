@@ -109,7 +109,7 @@ function renderMinorRepos(minorRepos) {
         `    <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(repo.r * 0.45)}" fill="#ffffff" opacity="0.85" />`,
       ].join("\n");
     })
-      const x = GALAXY_CX + (lx * cosT - ly * sinT);
+    .join("\n");
       const y = GALAXY_CY + (lx * sinT + ly * cosT);
 
       if (x < 260 || x > WIDTH - 16 || y < 16 || y > HEIGHT - 16) continue;
