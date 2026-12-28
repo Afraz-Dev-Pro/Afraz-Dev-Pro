@@ -257,3 +257,5 @@ ${spiralParticles}
     </g>
     <circle cx="${GALAXY_CX}" cy="${GALAXY_CY}" r="24" fill="url(#coreGlow)" />
     <circle cx="${GALAXY_CX}" cy="${GALAXY_CY}" r="3.8" fill="#ffffff" />
+
+    <!-- Secondary public repositories -->
