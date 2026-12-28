@@ -9,7 +9,7 @@ const rootDir = path.resolve(__dirname, "..");
 const configPath = path.join(rootDir, "galaxy.config.json");
 const readmePath = path.join(rootDir, "README.md");
 
-  TypeScript: "#3b82f6",
+const MONTH_NAMES = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
   JavaScript: "#eab308",
   Kotlin: "#a855f7",
   PLpgSQL: "#4c8cb5",
