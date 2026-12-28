@@ -44,3 +44,4 @@ function getLabelExclusions(repos) {
   return repos.map((repo) => {
     const labelLen = repo.name.length * 7.6 + 34;
     if (repo.align === "left") {
+      return {
