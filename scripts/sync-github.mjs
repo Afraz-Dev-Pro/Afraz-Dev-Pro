@@ -184,7 +184,7 @@ export function computeCalendarSummary(weeks) {
     const y = Math.floor(totalMonths / 12);
     const m = (totalMonths % 12) + 1;
     monthKeys.push(`${y}-${String(m).padStart(2, "0")}`);
-  return {
+    months.push({ name: MONTH_NAMES[m - 1], count: 0 });
     longestStreakDays: longest,
     months,
     activeDays,
