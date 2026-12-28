@@ -120,7 +120,7 @@ export function computeCalendarSummary(weeks) {
     return {
       longestStreakDays: 0,
       months: MONTH_NAMES.map((name) => ({ name, count: 0 })),
-
+      activeDays: [],
   const ranked = [...byteTotals.entries()]
     .sort((a, b) => b[1] - a[1])
     .slice(0, 4)
