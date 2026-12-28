@@ -197,7 +197,7 @@ export function computeCalendarSummary(weeks) {
 
     if (d.count > 0) {
       activeDays.push({
-  const byteTotals = new Map();
+        week: d.week,
   const githubColors = new Map();
   let totalBytes = 0;
 
