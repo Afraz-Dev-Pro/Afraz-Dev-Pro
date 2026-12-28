@@ -44,3 +44,5 @@ Frontend &amp; Full-Stack Engineer · TypeScript · JavaScript · Kotlin
 <br />
 
 ## Galaxy Arms
+
+<p>
