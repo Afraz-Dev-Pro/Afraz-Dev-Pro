@@ -137,3 +137,4 @@ export function buildConstellationCosmosSvg(config) {
       if (isAnchorStar) {
         sx = anchor.x;
         sy = anchor.y;
+      } else if (rng() < 0.62) {
