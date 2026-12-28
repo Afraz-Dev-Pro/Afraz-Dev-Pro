@@ -208,3 +208,4 @@ export function applyGitHubData(config, userData) {
 }
 
 export function updateReadmeStats(readmeText, config) {
+  const formattedContribs = Number(config.contributionsLastYear).toLocaleString("en-US");
