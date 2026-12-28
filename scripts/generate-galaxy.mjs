@@ -51,7 +51,7 @@ function generateBackgroundStars(rng, exclusions) {
     const opacity = 0.14 + rng() * 0.45;
     const color = palette[Math.floor(rng() * palette.length)];
     stars.push(
-    return {
+      `    <circle cx="${fmt(x)}" cy="${fmt(y)}" r="${fmt(r)}" fill="${color}" opacity="${fmt(opacity)}" />`
       x1: repo.x - 12,
       x2: repo.x + 18 + labelLen,
       y1: repo.y - 14,
