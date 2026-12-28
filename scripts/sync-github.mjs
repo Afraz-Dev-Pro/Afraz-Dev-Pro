@@ -12,7 +12,7 @@ const readmePath = path.join(rootDir, "README.md");
 const MONTH_NAMES = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
 
 const LANGUAGE_PALETTE = {
-  PLpgSQL: "#4c8cb5",
+  TypeScript: "#3b82f6",
   Python: "#38bdf8",
   Rust: "#f97316",
   Go: "#06b6d4",
