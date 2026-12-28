@@ -247,3 +247,5 @@ ${constellationLines.join("\n")}
 
     <line x1="52" y1="312" x2="908" y2="312" stroke="url(#monthLineGrad)" stroke-width="1"/>
 ${monthCols}
+
+    <text x="52" y="384" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="2.3" fill="#7c8eb6">CONSTELLATION COSMOS &#183; 1 STAR = 1 CONTRIBUTION</text>
