@@ -75,7 +75,7 @@ function generateSpiralArms(rng, exclusions, arms) {
 
   for (const arm of armSpecs) {
     for (let i = 0; i < arm.count; i++) {
-      const radius = 26 + progress * arm.maxR;
+      const progress = Math.pow(rng(), 0.78);
       const theta = arm.baseAngle + progress * Math.PI * arm.turns;
       const spread = (rng() - 0.5) * (14 + progress * 30);
       const radialJitter = (rng() - 0.5) * 14;
