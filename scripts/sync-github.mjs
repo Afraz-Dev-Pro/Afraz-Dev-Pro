@@ -4,3 +4,4 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { generateGalaxy } from "./generate-galaxy.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const rootDir = path.resolve(__dirname, "..");
