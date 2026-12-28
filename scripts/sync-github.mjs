@@ -52,7 +52,7 @@ query($login: String!, $cursor: String) {
     repositories(
       first: 100
       after: $cursor
-      totalCount
+      ownerAffiliations: OWNER
       pageInfo {
         hasNextPage
         endCursor
