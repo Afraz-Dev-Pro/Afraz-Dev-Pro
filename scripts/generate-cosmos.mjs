@@ -201,3 +201,4 @@ export function buildConstellationCosmosSvg(config) {
   <title id="cosmosTitle">@${escapeXml(config.username)} Constellation Cosmos</title>
   <desc id="cosmosDesc">${formattedTotal} contributions rendered as ${totalStars} 3D stars across ${activeNights} active nights.</desc>
   <defs>
+    <clipPath id="clipCosmos"><rect width="${W}" height="${H}" rx="18"/></clipPath>
