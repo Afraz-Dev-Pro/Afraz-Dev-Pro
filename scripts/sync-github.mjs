@@ -121,7 +121,7 @@ export function computeLongestStreak(weeks) {
     }
   }
   return longest;
-      activeNights: 0,
+}
     };
   }
 
