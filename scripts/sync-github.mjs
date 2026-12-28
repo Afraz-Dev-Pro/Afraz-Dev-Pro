@@ -230,3 +230,4 @@ async function fetchGitHubUser(login, token) {
   const allNodes = [];
 
   while (true) {
+    const res = await fetch("https://api.github.com/graphql", {
