@@ -303,7 +303,7 @@ export function applyGitHubData(config, userData) {
       activeDays: calendarSummary.activeDays,
       activeNights: calendarSummary.activeNights,
     };
-
+  }
   console.log(
     `Synced @${nextConfig.username}: ${nextConfig.totalRepos} repos, ${nextConfig.totalStars} stars, ${nextConfig.contributionsLastYear} contributions, ${nextConfig.longestStreakDays}d streak, ${nextConfig.followers} followers -> ${svgRelPath}`
   );
