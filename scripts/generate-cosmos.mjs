@@ -318,3 +318,4 @@ export function buildDeepSpaceGravitySvg(config) {
   <desc id="gravityDesc">${config.totalStars} stars, ${config.followers} followers, ${config.totalRepos} repositories, ${config.longestStreakDays} days in a row.</desc>
   <defs>
     <clipPath id="clipAC"><rect width="${W}" height="${H}" rx="18"/></clipPath>
+    <linearGradient id="bgAC" x1="0%" y1="0%" x2="100%" y2="100%">
