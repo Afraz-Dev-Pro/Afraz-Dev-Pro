@@ -16,3 +16,4 @@ const LANGUAGE_PALETTE = {
   Python: "#38bdf8",
   Rust: "#f97316",
   Go: "#06b6d4",
+  Java: "#f43f5e",
