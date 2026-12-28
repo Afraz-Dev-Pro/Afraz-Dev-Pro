@@ -294,7 +294,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
   }
 
   return result;
-    featuredRepos: computeFeaturedRepos(repos, config.featuredRepos),
+}
   };
 
   if (calendarSummary) {
