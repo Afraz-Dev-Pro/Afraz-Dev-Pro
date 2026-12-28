@@ -232,7 +232,7 @@ ${spiralParticles}
 
     <g>
 ${minorRepos}
-  </defs>
+    </g>
 
   <g clip-path="url(#cardClip)">
     <!-- Deep space card background -->
