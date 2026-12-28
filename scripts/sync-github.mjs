@@ -338,6 +338,7 @@ export function updateReadmeStats(readmeText, config, svgPaths = null) {
       `src="./${normalizeRel(paths.cosmosRelPath)}"`
     );
   }
+  if (paths.gravityRelPath) {
   );
 }
 
