@@ -169,3 +169,5 @@ function renderFeaturedRepos(repos) {
     })
     .join("\n");
 }
+
+function renderArmsLegend(arms) {
