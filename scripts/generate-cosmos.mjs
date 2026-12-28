@@ -143,3 +143,4 @@ export function buildConstellationCosmosSvg(config) {
         sx = anchor.x + Math.cos(angle) * radius * 1.4;
         sy = anchor.y + Math.sin(angle) * radius * 0.88;
       } else {
+        sx = 14 + rng() * (W - 28);
