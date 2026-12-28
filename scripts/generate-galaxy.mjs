@@ -40,7 +40,7 @@ function inExclusions(x, y, boxes) {
   return boxes.some((b) => x >= b.x1 && x <= b.x2 && y >= b.y1 && y <= b.y2);
 }
 
-function getLabelExclusions(repos) {
+function generateBackgroundStars(rng, exclusions) {
   return repos.map((repo) => {
     const labelLen = repo.name.length * 7.6 + 34;
     if (repo.align === "left") {
