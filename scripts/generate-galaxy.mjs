@@ -69,7 +69,7 @@ function generateSpiralArms(rng, exclusions, arms) {
   ];
 
   const tilt = (-15 * Math.PI) / 180;
-    const x = 18 + rng() * (WIDTH - 36);
+  const cosT = Math.cos(tilt);
     const y = 18 + rng() * (HEIGHT - 36);
     if (inExclusions(x, y, exclusions)) continue;
     const r = 0.55 + rng() * 1.15;
