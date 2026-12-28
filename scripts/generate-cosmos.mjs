@@ -354,3 +354,5 @@ export function buildDeepSpaceGravitySvg(config) {
     <path d="M 0 236 Q 240 206 480 230 T 960 222 L 960 270 L 0 270 Z" fill="url(#auroraFloor)"/>
 
     <text x="52" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.4" fill="#7c8eb6">DEEP SPACE GRAVITY</text>
+
+    <circle cx="114" cy="${centerY + 8}" r="88" fill="url(#bhHalo)"/>
