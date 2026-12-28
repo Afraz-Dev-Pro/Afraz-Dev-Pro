@@ -162,7 +162,7 @@ export function computeCalendarSummary(weeks) {
         bestStart = runStart;
         bestEnd = i;
       }
-    monthKeys.push(`${y}-${String(m).padStart(2, "0")}`);
+    } else {
     months.push({ name: MONTH_NAMES[m - 1], count: 0 });
   }
   const monthIndexMap = new Map(monthKeys.map((k, idx) => [k, idx]));
