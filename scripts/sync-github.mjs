@@ -123,7 +123,7 @@ export function computeCalendarSummary(weeks) {
       activeDays: [],
       activeNights: 0,
     };
-    .slice(0, 4)
+  }
     .map(([name, size]) => ({
       name,
       percent: Math.round((size / totalBytes) * 100),
