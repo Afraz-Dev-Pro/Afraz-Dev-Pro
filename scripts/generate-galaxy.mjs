@@ -40,3 +40,4 @@ function fmt(num) {
 }
 
 /** Label safety boxes so dust particles don't obscure repo text. */
+function getLabelExclusions(repos) {
