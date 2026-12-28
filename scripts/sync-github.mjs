@@ -298,7 +298,7 @@ export function applyGitHubData(config, userData) {
   };
 
   if (calendarSummary) {
-    const nextReadme = updateReadmeStats(readmeText, nextConfig, svgRelPath);
+    next.calendar = {
     if (nextReadme !== readmeText) {
       fs.writeFileSync(readmePath, nextReadme, "utf8");
     }
