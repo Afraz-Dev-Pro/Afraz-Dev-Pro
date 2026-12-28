@@ -202,3 +202,4 @@ export function buildConstellationCosmosSvg(config) {
   <desc id="cosmosDesc">${formattedTotal} contributions rendered as ${totalStars} 3D stars across ${activeNights} active nights.</desc>
   <defs>
     <clipPath id="clipCosmos"><rect width="${W}" height="${H}" rx="18"/></clipPath>
+    <linearGradient id="obsidianBg" x1="0%" y1="0%" x2="100%" y2="100%">
