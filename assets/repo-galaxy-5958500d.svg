@@ -36,7 +36,7 @@
   <g clip-path="url(#cardClip)">
     <rect x="0" y="0" width="960" height="480" fill="url(#bgGrad)" />
 
-
+    <circle cx="638" cy="236" r="260" fill="url(#nebulaBlue)" />
     <!-- Soft cosmic nebula clouds -->
     <circle cx="638" cy="236" r="260" fill="url(#nebulaBlue)" />
     <circle cx="703" cy="278" r="210" fill="url(#nebulaPurple)" />
