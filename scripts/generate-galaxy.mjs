@@ -57,7 +57,7 @@ function generateBackgroundStars(rng, exclusions) {
   }
   return stars.join("\n");
 }
-function generateSpiralArms(rng, exclusions, arms) {
+
   const particles = [];
   const defaultColors = ["#3b82f6", "#eab308", "#a855f7", "#4c8cb5"];
   const colors = arms.map((a, idx) => a.color || defaultColors[idx % defaultColors.length]);
