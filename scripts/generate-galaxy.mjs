@@ -18,3 +18,4 @@ const GALAXY_CY = 244;
 function createRng(seed) {
   let a = seed >>> 0;
   return () => {
+    a |= 0;
