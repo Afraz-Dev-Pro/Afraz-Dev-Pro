@@ -218,3 +218,4 @@ export function updateReadmeStats(readmeText, config) {
     `alt="${newAlt}"`
   );
   updated = updated.replace(
+    /\*\*\d[\d,]*\*\* public repositories · \*\*\d[\d,]*\*\* stars · \*\*\d[\d,]*\*\* contributions in the last year · \*\*\d+-day\*\* longest streak · \*\*\d[\d,]*\*\* followers/,
