@@ -201,3 +201,4 @@ export function applyGitHubData(config, userData) {
     totalRepos,
     contributionsLastYear,
     longestStreakDays,
+    followers,
