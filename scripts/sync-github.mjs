@@ -312,6 +312,7 @@ function normalizeRel(p) {
   return p.replace(/\\/g, "/").replace(/^\.\//, "");
 }
 
+export function updateReadmeStats(readmeText, config, svgPaths = null) {
   );
 }
 
