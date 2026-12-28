@@ -350,6 +350,7 @@ export function updateReadmeStats(readmeText, config, svgPaths = null) {
   updated = updated.replace(/alt="[^"]*Deep Space Gravity[^"]*"/, `alt="${gravityAlt}"`);
   updated = updated.replace(
     /\*\*\d[\d,]*\*\* public repositories · \*\*\d[\d,]*\*\* stars · \*\*\d[\d,]*\*\* contributions in the last year · \*\*\d+-day\*\* longest streak · \*\*\d[\d,]*\*\* followers/,
+    newStatsLine
   );
 }
 
