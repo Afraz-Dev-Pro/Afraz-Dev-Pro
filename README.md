@@ -47,3 +47,4 @@ Frontend &amp; Full-Stack Engineer · TypeScript · JavaScript · Kotlin
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-36%25-3B82F6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 36%" />
+  <img src="https://img.shields.io/badge/JavaScript-31%25-EAB308?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript 31%" />
