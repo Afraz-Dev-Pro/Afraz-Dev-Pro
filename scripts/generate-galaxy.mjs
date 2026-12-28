@@ -314,7 +314,6 @@ export function generateGalaxy() {
       fs.writeFileSync(readmePath, nextReadme, "utf8");
     }
   }
-
   return relPath;
 }
 
