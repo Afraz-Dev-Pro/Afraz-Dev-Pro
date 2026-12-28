@@ -185,7 +185,7 @@ export function computeCalendarSummary(weeks) {
   }
 
   return {
-  const totalStars = repos.reduce((sum, repo) => sum + (repo.stargazerCount || 0), 0);
+    longestStreakDays: longest,
   const totalRepos = userData.repositories?.totalCount ?? repos.length;
   const calendar = userData.contributionsCollection?.contributionCalendar;
   const contributionsLastYear = calendar?.totalContributions ?? config.contributionsLastYear;
