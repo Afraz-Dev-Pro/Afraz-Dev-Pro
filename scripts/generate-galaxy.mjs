@@ -133,3 +133,4 @@ function renderMinorRepos(minorRepos) {
         `    <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(repo.r * 0.45)}" fill="#ffffff" opacity="0.85" />`,
       ].join("\n");
     })
+    .join("\n");
