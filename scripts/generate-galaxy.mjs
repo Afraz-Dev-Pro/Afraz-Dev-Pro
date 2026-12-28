@@ -141,6 +141,7 @@ function renderFeaturedRepos(repos) {
         : `<tspan fill="#cbd5e1" font-weight="500">${escapeXml(displayName)}</tspan>`;
 
       return `  <g>
+    <defs>
     </text>
   </g>`;
     })
