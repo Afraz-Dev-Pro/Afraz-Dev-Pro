@@ -17,7 +17,7 @@ const GALAXY_CY = 244;
 /** Label safety boxes so dust particles don't obscure repo text. */
 function getLabelExclusions(repos) {
   return repos.map((repo) => {
-    const labelLen = repo.name.length * 7.6 + 34;
+    const starExtra = repo.stars > 0 ? 32 : 8;
     if (repo.align === "left") {
       return {
         x1: repo.x - 18 - labelLen,
