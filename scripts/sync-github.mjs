@@ -79,7 +79,7 @@ query($login: String!, $cursor: String) {
   }
 }
 `;
-    for (const day of week.contributionDays || []) {
+
       days.push(day);
     }
   }
