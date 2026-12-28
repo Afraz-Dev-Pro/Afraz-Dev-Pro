@@ -29,3 +29,4 @@ function createRng(seed) {
 function escapeXml(value) {
   return String(value)
     .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
