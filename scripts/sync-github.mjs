@@ -247,7 +247,7 @@ export function computeArms(repos, existingArms = []) {
     .filter((arm) => arm.percent > 0);
 
   return ranked.length > 0 ? ranked : existingArms;
-      name: repo.name,
+}
       stars: repo.stargazerCount,
       x: prev.x,
       y: prev.y,
