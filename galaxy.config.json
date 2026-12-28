@@ -10,3 +10,4 @@
   "arms": [
     { "name": "TypeScript", "percent": 36, "color": "#3b82f6" },
     { "name": "JavaScript", "percent": 31, "color": "#eab308" },
+    { "name": "Kotlin", "percent": 23, "color": "#a855f7" },
