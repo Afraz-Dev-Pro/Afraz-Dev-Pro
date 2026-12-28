@@ -183,7 +183,7 @@ export function computeCalendarSummary(weeks) {
     const totalMonths = endYear * 12 + (endMonth - 1) - offset;
     const y = Math.floor(totalMonths / 12);
     const m = (totalMonths % 12) + 1;
-
+    monthKeys.push(`${y}-${String(m).padStart(2, "0")}`);
   return {
     longestStreakDays: longest,
     months,
