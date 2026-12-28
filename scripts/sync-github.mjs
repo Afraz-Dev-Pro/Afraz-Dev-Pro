@@ -5,7 +5,7 @@ import { generateCosmosCards } from "./generate-cosmos.mjs";
 import { generateGalaxy } from "./generate-galaxy.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const configPath = path.join(rootDir, "galaxy.config.json");
+const rootDir = path.resolve(__dirname, "..");
 const readmePath = path.join(rootDir, "README.md");
 
 const LANGUAGE_PALETTE = {
