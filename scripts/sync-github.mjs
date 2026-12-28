@@ -253,7 +253,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
       y: prev.y,
       color: prev.color,
       coreColor: prev.coreColor,
-    }
+      align: prev.align,
 
     const payload = await res.json();
     if (payload.errors?.length) {
