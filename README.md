@@ -57,3 +57,4 @@ Frontend &amp; Full-Stack Engineer · TypeScript · JavaScript · Kotlin
 ## Connect
 
 <p>
+  <a href="https://github.com/afraz-dev-pro">
