@@ -236,7 +236,7 @@ ${minorRepos}
 
 ${featuredRepos}
 
-    <rect x="0" y="0" width="${WIDTH}" height="${HEIGHT}" fill="url(#bgGrad)" />
+    <text x="52" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.4" fill="#7c8eb6">${escapeXml(config.title)}</text>
 
     <!-- Soft cosmic nebula clouds -->
     <circle cx="${GALAXY_CX - 10}" cy="${GALAXY_CY - 8}" r="260" fill="url(#nebulaBlue)" />
