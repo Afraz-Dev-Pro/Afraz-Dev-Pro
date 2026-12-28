@@ -129,3 +129,4 @@
         <ellipse cx="0" cy="0" rx="22" ry="7" fill="none" stroke="#fb923c" stroke-width="0.9" opacity="0.32"/>
       </g>
       <circle cx="664" cy="112" r="30" fill="url(#pg2)"/>
+      <circle cx="664" cy="112" r="5.5" fill="#fff7ed"/>
