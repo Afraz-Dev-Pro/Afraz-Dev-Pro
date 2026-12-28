@@ -426,3 +426,5 @@
     </g>
     <circle cx="648" cy="244" r="24" fill="url(#coreGlow)" />
     <circle cx="648" cy="244" r="3.8" fill="#ffffff" />
+
+    <!-- Secondary public repositories -->
