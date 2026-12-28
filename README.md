@@ -31,6 +31,8 @@ Frontend &amp; Full-Stack Engineer · TypeScript · JavaScript · Kotlin
 
 <br />
 
+## Project Metro Map
+
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=afraz-dev-pro&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/metro-map?username=afraz-dev-pro&mode=dark&v=2026-11-11" width="100%" alt="afraz-dev-pro's repositories as a metro map, one line per language" />
