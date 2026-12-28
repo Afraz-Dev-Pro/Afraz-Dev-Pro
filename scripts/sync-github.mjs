@@ -100,7 +100,7 @@ export function computeLongestStreak(weeks) {
     }
   }
   return longest;
-  const nonForks = repos.filter((r) => !r.isFork);
+}
   const sourceRepos = nonForks.length > 0 ? nonForks : repos;
 
   const byteTotals = new Map();
