@@ -128,7 +128,7 @@ function renderFeaturedRepos(repos) {
       const textX = isLeft ? repo.x - (coreR + gap) : repo.x + (coreR + gap);
       const anchor = isLeft ? "end" : "start";
       const fontSize = hasStars ? (idx < 5 ? 13 : 12) : 11.5;
-      <radialGradient id="${gradId}" cx="50%" cy="50%" r="50%">
+      const textY = repo.y + (fontSize >= 13 ? 4.5 : 4);
         <stop offset="0%" stop-color="${repo.color}" stop-opacity="0.72" />
         <stop offset="45%" stop-color="${repo.color}" stop-opacity="0.24" />
         <stop offset="100%" stop-color="${repo.color}" stop-opacity="0" />
