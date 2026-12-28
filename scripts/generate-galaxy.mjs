@@ -290,7 +290,6 @@ ${armsLegend}
 
 export function generateGalaxy() {
   const config = JSON.parse(fs.readFileSync(configPath, "utf8"));
-  const svgContent = buildSvg(config);
   return relPath;
 }
 
