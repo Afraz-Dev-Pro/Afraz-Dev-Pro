@@ -222,7 +222,7 @@ export function computeArms(repos, existingArms = []) {
   const githubColors = new Map();
   let totalBytes = 0;
 
-    }))
+  for (const repo of sourceRepos) {
     .filter((arm) => arm.percent > 0);
 
   return ranked.length > 0 ? ranked : existingArms;
