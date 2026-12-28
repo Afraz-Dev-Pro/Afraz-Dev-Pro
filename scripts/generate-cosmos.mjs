@@ -242,3 +242,5 @@ ${constellationLines.join("\n")}
     </g>
     <g>${midStars.join("")}</g>
     <g>${nearStars.join("")}</g>
+
+    <rect x="0" y="294" width="${W}" height="166" fill="url(#textScrim)"/>
