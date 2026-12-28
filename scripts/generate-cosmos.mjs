@@ -367,3 +367,5 @@ export function buildDeepSpaceGravitySvg(config) {
       <path d="M -76 0 A 76 16 0 0 0 76 0" fill="none" stroke="url(#diskGrad)" stroke-width="7" opacity="0.88"/>
       <path d="M -58 0 A 58 12 0 0 0 58 0" fill="none" stroke="#fefce8" stroke-width="2.6" opacity="0.95"/>
     </g>
+
+${pulsarNodes}
