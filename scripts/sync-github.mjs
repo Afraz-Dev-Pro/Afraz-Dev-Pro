@@ -428,6 +428,7 @@ async function main() {
       cosmosRelPath,
       gravityRelPath,
     });
+    if (nextReadme !== readmeText) {
   );
 }
 
