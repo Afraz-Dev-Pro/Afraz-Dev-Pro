@@ -102,7 +102,7 @@ function generateSpiralArms(rng, exclusions, arms) {
 function renderMinorRepos(minorRepos) {
   return minorRepos
     .map((repo) => {
-      const theta = arm.baseAngle + progress * Math.PI * arm.turns;
+      const haloR = repo.r * 3.4;
       const spread = (rng() - 0.5) * (14 + progress * 30);
       const radialJitter = (rng() - 0.5) * 14;
 
