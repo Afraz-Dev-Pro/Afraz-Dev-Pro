@@ -13,3 +13,4 @@ const LANGUAGE_PALETTE = {
   JavaScript: "#eab308",
   Kotlin: "#a855f7",
   PLpgSQL: "#4c8cb5",
+  Python: "#38bdf8",
