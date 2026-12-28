@@ -171,7 +171,7 @@ export function computeCalendarSummary(weeks) {
   for (const d of flatDays) {
     const ym = d.date.slice(0, 7);
     // Fold any 1-4 leading overlap days from a 53-week rolling window into month slot 0
-    usedSlots.add(nextSlot);
+    const mIdx = monthIndexMap.has(ym) ? monthIndexMap.get(ym) : 0;
     const slot = GALAXY_SLOTS[nextSlot % GALAXY_SLOTS.length];
     result[i] = {
       name: topRepos[i].name,
