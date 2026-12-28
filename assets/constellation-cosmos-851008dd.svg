@@ -58,3 +58,4 @@
     <line x1="405.99" y1="118.60" x2="447.25" y2="184.59" stroke="#60a5fa" stroke-width="0.85" opacity="0.34" />
     <line x1="447.25" y1="184.59" x2="523.75" y2="195.70" stroke="#60a5fa" stroke-width="0.85" opacity="0.34" />
     <line x1="447.25" y1="184.59" x2="478.51" y2="167.14" stroke="#a78bfa" stroke-width="0.7" opacity="0.24" />
+    <line x1="523.75" y1="195.70" x2="478.51" y2="167.14" stroke="#60a5fa" stroke-width="0.85" opacity="0.34" />
