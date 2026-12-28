@@ -130,7 +130,7 @@ export function computeCalendarSummary(weeks) {
   let bestStart = -1;
   let bestEnd = -1;
   let runStart = -1;
-
+  let runLen = 0;
   return ranked.length > 0 ? ranked : existingArms;
 }
 
