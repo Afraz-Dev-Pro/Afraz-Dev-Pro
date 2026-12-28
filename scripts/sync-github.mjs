@@ -196,7 +196,7 @@ export function computeCalendarSummary(weeks) {
     months[mIdx].count += d.count;
 
     if (d.count > 0) {
-
+      activeDays.push({
   const byteTotals = new Map();
   const githubColors = new Map();
   let totalBytes = 0;
