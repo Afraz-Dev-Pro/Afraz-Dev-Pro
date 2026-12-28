@@ -108,3 +108,4 @@ function generateSpiralArms(rng, exclusions) {
       const ly = ((radius + radialJitter) * Math.sin(theta) + spread * Math.sin(theta + Math.PI / 2)) * 0.62;
 
       const x = GALAXY_CX + (lx * cosT - ly * sinT);
+      const y = GALAXY_CY + (lx * sinT + ly * cosT);
