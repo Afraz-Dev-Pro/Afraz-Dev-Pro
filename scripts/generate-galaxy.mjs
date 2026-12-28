@@ -206,7 +206,7 @@ export function buildGalaxySvg(config) {
       <stop offset="100%" stop-color="#312e81" stop-opacity="0" />
     </radialGradient>
   </defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+
       <stop offset="0%" stop-color="#080c1b" />
       <stop offset="50%" stop-color="#0d142c" />
       <stop offset="100%" stop-color="#080d1e" />
