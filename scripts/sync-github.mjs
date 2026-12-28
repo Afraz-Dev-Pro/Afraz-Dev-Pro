@@ -97,7 +97,7 @@ export function computeLongestStreak(weeks) {
       if (current > longest) longest = current;
     } else {
       current = 0;
-
+    }
 export function computeArms(repos, existingArms = []) {
   const existingColors = new Map(existingArms.map((a) => [a.name, a.color]));
   const nonForks = repos.filter((r) => !r.isFork);
