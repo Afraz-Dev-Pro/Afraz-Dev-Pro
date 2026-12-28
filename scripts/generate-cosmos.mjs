@@ -263,3 +263,4 @@ export function buildDeepSpaceGravitySvg(config) {
   const W = 960;
   const H = 270;
   const centerY = 112;
+  const palette = ["#f8fafc", "#cbd5e1", "#93c5fd", "#c4b5fd", "#fef9c3", "#99f6e4"];
