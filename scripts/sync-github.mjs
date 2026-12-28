@@ -199,7 +199,7 @@ export function computeCalendarSummary(weeks) {
       activeDays.push({
         week: d.week,
         day: d.day,
-  let totalBytes = 0;
+        count: d.count,
 
   for (const repo of sourceRepos) {
     for (const edge of repo.languages?.edges || []) {
