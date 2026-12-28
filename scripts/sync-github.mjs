@@ -122,7 +122,7 @@ export function computeLongestStreak(weeks) {
   }
   return longest;
 }
-    };
+
   }
 
   // Locate longest streak range so those days render as the highlighted gold constellation
