@@ -26,3 +26,4 @@ jobs:
 
       - name: Sync GitHub stats and regenerate SVG
         env:
+          GITHUB_TOKEN: ${{ secrets.GH_STATS_TOKEN || github.token }}
