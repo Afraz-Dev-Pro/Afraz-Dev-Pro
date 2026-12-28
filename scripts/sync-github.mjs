@@ -284,7 +284,7 @@ export function applyGitHubData(config, userData) {
   const calendarSummary = calendar?.weeks ? computeCalendarSummary(calendar.weeks) : null;
   const longestStreakDays = calendarSummary ? calendarSummary.longestStreakDays : config.longestStreakDays;
   const followers = userData.followers?.totalCount ?? config.followers;
-  const token = process.env.GH_STATS_TOKEN || process.env.GITHUB_TOKEN;
+
   if (!token) {
     throw new Error("Missing GITHUB_TOKEN or GH_STATS_TOKEN environment variable.");
   }
