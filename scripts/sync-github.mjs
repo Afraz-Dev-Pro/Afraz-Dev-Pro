@@ -188,7 +188,7 @@ export function computeCalendarSummary(weeks) {
   }
   const monthIndexMap = new Map(monthKeys.map((k, idx) => [k, idx]));
 
-    activeNights: activeDays.length,
+  const activeDays = [];
   };
 }
 
