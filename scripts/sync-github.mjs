@@ -226,7 +226,7 @@ export function computeArms(repos, existingArms = []) {
     for (const edge of repo.languages?.edges || []) {
       const name = edge.node?.name;
       if (!name || !edge.size) continue;
-}
+      byteTotals.set(name, (byteTotals.get(name) || 0) + edge.size);
 
 export function computeFeaturedRepos(repos, existingFeatured = []) {
   const topRepos = [...repos]
