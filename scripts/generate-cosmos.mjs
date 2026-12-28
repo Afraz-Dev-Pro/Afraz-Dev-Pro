@@ -106,3 +106,4 @@ export function buildConstellationCosmosSvg(config) {
           `    <line x1="${fmt(a.x)}" y1="${fmt(a.y)}" x2="${fmt(c.x)}" y2="${fmt(c.y)}" stroke="#a78bfa" stroke-width="0.7" opacity="0.24" />`
         );
       }
+    }
