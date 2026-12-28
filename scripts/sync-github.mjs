@@ -339,6 +339,7 @@ export function updateReadmeStats(readmeText, config, svgPaths = null) {
     );
   }
   if (paths.gravityRelPath) {
+    updated = updated.replace(
   );
 }
 
