@@ -131,3 +131,5 @@ export function buildConstellationCosmosSvg(config) {
       totalStars++;
       const isAnchorStar = s === 0;
       const layerRoll = isAnchorStar ? 0.98 : rng();
+
+      let sx;
