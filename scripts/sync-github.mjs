@@ -242,7 +242,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
   topRepos.forEach((repo, i) => {
     const prev = existingByName.get(repo.name);
     if (!prev) return;
-        "Content-Type": "application/json",
+    const slotIdx = GALAXY_SLOTS.findIndex((s) => s.x === prev.x && s.y === prev.y);
         "User-Agent": `${login}-readme-sync`,
       },
       body: JSON.stringify({
