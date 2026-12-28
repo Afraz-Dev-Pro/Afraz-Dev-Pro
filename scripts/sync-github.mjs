@@ -294,7 +294,7 @@ export function applyGitHubData(config, userData) {
     longestStreakDays,
     followers,
     arms: computeArms(repos, config.arms),
-  const svgRelPath = generateGalaxy();
+    featuredRepos: computeFeaturedRepos(repos, config.featuredRepos),
 
   if (fs.existsSync(readmePath)) {
     const readmeText = fs.readFileSync(readmePath, "utf8");
