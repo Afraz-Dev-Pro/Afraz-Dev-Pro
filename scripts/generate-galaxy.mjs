@@ -86,7 +86,7 @@ function generateSpiralArms(rng, exclusions, arms) {
   const colors = arms.map((a, idx) => a.color || defaultColors[idx % defaultColors.length]);
   // Four tilted spiral arms matching the language arm colors
   const armSpecs = [
-    { baseAngle: 2.85, color: "#3b82f6", count: 95, maxR: 270, turns: 1.15 }, // TypeScript (blue sweep)
+    { baseAngle: 2.85, color: colors[0] || defaultColors[0], count: 95, maxR: 270, turns: 1.15 },
     { baseAngle: -0.35, color: "#eab308", count: 85, maxR: 260, turns: 1.18 }, // JavaScript (yellow upper arc)
     { baseAngle: 1.25, color: "#a855f7", count: 78, maxR: 255, turns: 1.16 }, // Kotlin (purple sweep)
     { baseAngle: 4.35, color: "#4c8cb5", count: 52, maxR: 245, turns: 1.10 }, // PLpgSQL / outer dust
