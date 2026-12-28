@@ -25,3 +25,4 @@ function synthesizeFallbackCalendar(totalTarget, longestStreakDays) {
     });
   }
   for (let i = 0; i < streakLen; i++) {
+    activeDays.push({
