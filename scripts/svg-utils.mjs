@@ -6,3 +6,4 @@ export const OBSIDIAN_THEME = {
   bgStart: "#05060a",
   bgMid: "#080a12",
   bgEnd: "#06070d",
+  border: "#22283a",
