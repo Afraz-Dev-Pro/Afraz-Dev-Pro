@@ -1,4 +1,11 @@
 ## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=afraz-dev-pro&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=afraz-dev-pro&mode=dark&v=2026-11-11" width="100%" alt="afraz-dev-pro's repositories as a metro map, one line per language" />
+</picture>
+
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
+
 
 <!--
 **Afraz-Dev-Pro/Afraz-Dev-Pro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
