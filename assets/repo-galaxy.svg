@@ -519,3 +519,4 @@
         <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
       </radialGradient>
     </defs>
+    <circle cx="706" cy="278" r="24.20" fill="url(#starHalo4)" />
