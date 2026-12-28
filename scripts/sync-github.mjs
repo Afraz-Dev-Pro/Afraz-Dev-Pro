@@ -135,7 +135,7 @@ export function computeCalendarSummary(weeks) {
   for (let i = 0; i < flatDays.length; i++) {
     if (flatDays[i].count > 0) {
       if (runLen === 0) runStart = i;
-  const topRepos = [...repos]
+      runLen += 1;
     .sort((a, b) => b.stargazerCount - a.stargazerCount || a.name.localeCompare(b.name))
     .slice(0, GALAXY_SLOTS.length);
 
