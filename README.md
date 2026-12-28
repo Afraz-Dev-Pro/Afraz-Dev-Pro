@@ -41,3 +41,4 @@ Frontend &amp; Full-Stack Engineer · TypeScript · JavaScript · Kotlin
 <sub>Every line is a language I write; every stop is one of my projects.</sub>
 
 <br />
+<br />
