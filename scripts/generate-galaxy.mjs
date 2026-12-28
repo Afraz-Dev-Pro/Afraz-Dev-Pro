@@ -199,3 +199,4 @@ function buildSvg() {
   <title id="galaxyTitle">@${escapeXml(config.username)} Repo Galaxy</title>
   <desc id="galaxyDesc">${config.totalStars} stars across ${config.totalRepos} repositories. Language arms: ${config.arms.map((a) => `${a.name} ${a.percent}%`).join(", ")}.</desc>
   <defs>
+    <clipPath id="cardClip">
