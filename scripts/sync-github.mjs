@@ -197,3 +197,4 @@ export function applyGitHubData(config, userData) {
   return {
     ...config,
     username: userData.login || config.username,
+    totalStars,
