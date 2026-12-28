@@ -31,7 +31,7 @@ const GALAXY_SLOTS = [
 ];
 
 const GRAPHQL_QUERY = `
-    followers {
+query($login: String!, $cursor: String) {
       totalCount
     }
     contributionsCollection {
