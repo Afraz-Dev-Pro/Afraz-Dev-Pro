@@ -17,3 +17,4 @@ const GALAXY_CY = 244;
 /** Deterministic PRNG (Mulberry32) so regenerated SVGs stay stable across runs. */
 function createRng(seed) {
   let a = seed >>> 0;
+  return () => {
