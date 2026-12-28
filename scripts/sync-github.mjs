@@ -167,7 +167,7 @@ export function computeCalendarSummary(weeks) {
   }
   const monthIndexMap = new Map(monthKeys.map((k, idx) => [k, idx]));
 
-    if (result[i]) continue;
+  const activeDays = [];
     while (usedSlots.has(nextSlot) && nextSlot < GALAXY_SLOTS.length - 1) {
       nextSlot += 1;
     }
