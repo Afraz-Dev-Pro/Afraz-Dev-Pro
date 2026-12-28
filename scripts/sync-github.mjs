@@ -154,3 +154,4 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
       usedSlots.add(slotIdx);
     }
     result[i] = {
+      name: repo.name,
