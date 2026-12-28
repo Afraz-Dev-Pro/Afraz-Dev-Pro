@@ -148,7 +148,7 @@ export function computeCalendarSummary(weeks) {
 
   // Locate longest streak range so those days render as the highlighted gold constellation
   let longest = 0;
-    for (let i = bestStart; i <= bestEnd; i++) {
+  let bestStart = -1;
       streakDates.add(flatDays[i].date);
     }
   }
