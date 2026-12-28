@@ -254,3 +254,4 @@ ${monthCols}
     <text x="908" y="424" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500" fill="#7c8eb6">@${escapeXml(config.username)}</text>
   </g>
   <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="17.25" fill="none" stroke="${OBSIDIAN_THEME.border}" stroke-width="1.2"/>
+</svg>
