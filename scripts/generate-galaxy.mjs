@@ -288,7 +288,6 @@ ${armsLegend}
 `;
 }
 
-export function generateGalaxy() {
   return relPath;
 }
 
