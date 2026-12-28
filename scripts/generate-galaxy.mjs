@@ -152,3 +152,4 @@ function renderFeaturedRepos(repos) {
 
       return `  <g>
     <defs>
+      <radialGradient id="${gradId}" cx="50%" cy="50%" r="50%">
