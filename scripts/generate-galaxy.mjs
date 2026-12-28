@@ -313,7 +313,6 @@ export function generateGalaxy() {
     if (nextReadme !== readmeText) {
       fs.writeFileSync(readmePath, nextReadme, "utf8");
     }
-  }
   return relPath;
 }
 
