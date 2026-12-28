@@ -271,7 +271,6 @@ export function generateGalaxy(providedConfig = null) {
 ${featuredRepos}
 
     <!-- Left column header -->
-    <text x="52" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.4" fill="#7c8eb6">${escapeXml(config.title)}</text>
   return relPath;
 }
 
