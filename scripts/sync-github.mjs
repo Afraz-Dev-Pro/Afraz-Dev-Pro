@@ -327,6 +327,7 @@ export function updateReadmeStats(readmeText, config, svgPaths = null) {
       : svgPaths || {};
 
   if (paths.galaxyRelPath) {
+    updated = updated.replace(
   );
 }
 
