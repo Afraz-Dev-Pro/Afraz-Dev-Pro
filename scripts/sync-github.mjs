@@ -402,6 +402,7 @@ async function fetchGitHubUser(login, token) {
     repositories: {
       totalCount: userSummary.repositories.totalCount,
       nodes: allNodes,
+    },
   );
 }
 
