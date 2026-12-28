@@ -28,7 +28,7 @@ function getLabelExclusions(repos) {
     }
     return {
       x1: repo.x - 12,
-    .replaceAll("&", "&amp;")
+      x2: repo.x + 18 + labelLen,
     .replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;")
