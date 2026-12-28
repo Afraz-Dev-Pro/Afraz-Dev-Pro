@@ -82,7 +82,7 @@ query($login: String!, $cursor: String) {
         hasNextPage
         endCursor
       }
-  for (const week of weeks || []) {
+      nodes {
     for (const day of week.contributionDays || []) {
       days.push(day);
     }
