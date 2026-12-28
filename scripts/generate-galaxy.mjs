@@ -112,7 +112,7 @@ function renderMinorRepos(minorRepos) {
     })
     .join("\n");
 }
-function renderFeaturedRepos(repos) {
+
   return repos
     .map((repo, idx) => {
       const starScale = Math.sqrt(Math.max(1, repo.stars));
