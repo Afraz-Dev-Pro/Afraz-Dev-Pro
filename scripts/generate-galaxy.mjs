@@ -264,7 +264,7 @@ export function generateGalaxy(providedConfig = null) {
     if (nextReadme !== readmeText) {
       fs.writeFileSync(readmePath, nextReadme, "utf8");
     }
-${minorRepos}
+  }
     </g>
 
     <!-- Featured starred repository stars -->
