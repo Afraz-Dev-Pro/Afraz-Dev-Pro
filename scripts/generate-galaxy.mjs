@@ -227,7 +227,7 @@ ${spiralParticles}
       <ellipse cx="0" cy="0" rx="50" ry="20" fill="#6366f1" opacity="0.22" />
       <ellipse cx="0" cy="0" rx="26" ry="11" fill="#a5b4fc" opacity="0.28" />
     </g>
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+    <circle cx="${GALAXY_CX}" cy="${GALAXY_CY}" r="24" fill="url(#coreGlow)" />
       <stop offset="30%" stop-color="#c7d2fe" stop-opacity="0.55" />
       <stop offset="65%" stop-color="#6366f1" stop-opacity="0.16" />
       <stop offset="100%" stop-color="#312e81" stop-opacity="0" />
