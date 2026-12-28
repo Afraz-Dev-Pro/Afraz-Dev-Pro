@@ -44,7 +44,7 @@ const GALAXY_SLOTS = [
 ];
 
 const OVERFLOW_MINOR_SLOTS = [
-            weekday
+  { x: 516, y: 150, color: "#60a5fa", r: 2.4 },
           }
         }
       }
