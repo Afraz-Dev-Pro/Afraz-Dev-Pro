@@ -164,7 +164,7 @@ function renderArmsLegend(arms) {
 
 export function buildGalaxySvg(config) {
   const rng = createRng(20261228);
-    <text x="${fmt(textX)}" y="${fmt(textY)}" text-anchor="${anchor}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="-0.15">
+  const exclusions = getLabelExclusions(config.featuredRepos);
       <tspan fill="#f1f5f9">${escapeXml(repo.name)}</tspan><tspan fill="#7c8eb6" font-weight="500">  &#9733; ${repo.stars}</tspan>
     </text>
   </g>`;
