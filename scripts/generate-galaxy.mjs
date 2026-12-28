@@ -81,3 +81,5 @@ function generateBackgroundStars(rng, exclusions) {
   }
   return stars.join("\n");
 }
+
+function generateSpiralArms(rng, exclusions) {
