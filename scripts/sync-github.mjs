@@ -248,7 +248,7 @@ export function computeArms(repos, existingArms = []) {
 
   return ranked.length > 0 ? ranked : existingArms;
 }
-      stars: repo.stargazerCount,
+
       x: prev.x,
       y: prev.y,
       color: prev.color,
