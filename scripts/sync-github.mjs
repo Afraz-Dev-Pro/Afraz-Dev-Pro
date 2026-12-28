@@ -130,3 +130,5 @@ export function computeArms(repos, existingArms = []) {
       color: existingColors.get(name) || LANGUAGE_PALETTE[name] || githubColors.get(name) || "#60a5fa",
     }))
     .filter((arm) => arm.percent > 0);
+
+  return ranked.length > 0 ? ranked : existingArms;
