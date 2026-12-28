@@ -64,7 +64,7 @@ query($login: String!, $cursor: String) {
         weeks {
           contributionDays {
             contributionCount
-        isFork
+            date
         languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
           edges {
             size
