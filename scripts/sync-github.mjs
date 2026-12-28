@@ -299,7 +299,7 @@ export function applyGitHubData(config, userData) {
 
   if (calendarSummary) {
     next.calendar = {
-    if (nextReadme !== readmeText) {
+      months: calendarSummary.months,
       fs.writeFileSync(readmePath, nextReadme, "utf8");
     }
   }
