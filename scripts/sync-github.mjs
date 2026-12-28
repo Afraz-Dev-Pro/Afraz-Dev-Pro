@@ -56,3 +56,4 @@ query($login: String!, $cursor: String) {
       pageInfo {
         hasNextPage
         endCursor
+      }
