@@ -304,7 +304,6 @@ export function generateGalaxy() {
   fs.writeFileSync(targetPath, svgContent, "utf8");
 
   const relPath = `assets/${filename}`;
-  if (fs.existsSync(readmePath)) {
   return relPath;
 }
 
