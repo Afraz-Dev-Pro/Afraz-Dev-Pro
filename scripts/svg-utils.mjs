@@ -40,3 +40,5 @@ export function flarePath(cx, cy, size) {
   const i = s * 0.18;
   return `M ${fmt(cx)} ${fmt(cy - s)} Q ${fmt(cx + i)} ${fmt(cy - i)} ${fmt(cx + s)} ${fmt(cy)} Q ${fmt(cx + i)} ${fmt(cy + i)} ${fmt(cx)} ${fmt(cy + s)} Q ${fmt(cx - i)} ${fmt(cy + i)} ${fmt(cx - s)} ${fmt(cy)} Q ${fmt(cx - i)} ${fmt(cy - i)} ${fmt(cx)} ${fmt(cy - s)} Z`;
 }
+
+/** Write SVG under a content-hashed filename and prune prior versions with the same prefix. */
