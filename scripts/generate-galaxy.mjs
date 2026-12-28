@@ -229,3 +229,5 @@ function buildSvg() {
       <stop offset="100%" stop-color="#312e81" stop-opacity="0" />
     </radialGradient>
   </defs>
+
+  <g clip-path="url(#cardClip)">
