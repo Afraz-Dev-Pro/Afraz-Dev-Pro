@@ -235,3 +235,4 @@ function buildSvg() {
     <rect x="0" y="0" width="${WIDTH}" height="${HEIGHT}" fill="url(#bgGrad)" />
 
     <!-- Soft cosmic nebula clouds -->
+    <circle cx="${GALAXY_CX - 10}" cy="${GALAXY_CY - 8}" r="260" fill="url(#nebulaBlue)" />
