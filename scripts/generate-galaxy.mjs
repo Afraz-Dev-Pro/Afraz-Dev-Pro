@@ -207,7 +207,7 @@ export function buildGalaxySvg(config) {
     </radialGradient>
   </defs>
 
-      <stop offset="0%" stop-color="#080c1b" />
+  <g clip-path="url(#cardClip)">
       <stop offset="50%" stop-color="#0d142c" />
       <stop offset="100%" stop-color="#080d1e" />
     </linearGradient>
