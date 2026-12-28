@@ -347,3 +347,4 @@ export function buildDeepSpaceGravitySvg(config) {
     ${stars.join("")}
 
     <circle cx="480" cy="365" r="345" fill="none" stroke="#1e294b" stroke-width="1" opacity="0.68"/>
+    <circle cx="480" cy="365" r="295" fill="none" stroke="#eab308" stroke-width="0.7" stroke-dasharray="2 12" opacity="0.36"/>
