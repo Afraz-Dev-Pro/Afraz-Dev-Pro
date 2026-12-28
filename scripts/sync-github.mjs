@@ -68,7 +68,7 @@ query($login: String!, $cursor: String) {
         languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
           edges {
             size
-          }
+            node {
         }
       }
     }
