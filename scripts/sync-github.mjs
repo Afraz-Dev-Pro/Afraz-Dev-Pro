@@ -199,7 +199,7 @@ export function computeArms(repos, existingArms = []) {
 
   const byteTotals = new Map();
   const githubColors = new Map();
-    contributionsLastYear,
+  let totalBytes = 0;
     longestStreakDays,
     followers,
     arms: computeArms(repos, config.arms),
