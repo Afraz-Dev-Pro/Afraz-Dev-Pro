@@ -16,7 +16,7 @@ const LANGUAGE_PALETTE = {
   JavaScript: "#eab308",
   Kotlin: "#a855f7",
   PLpgSQL: "#4c8cb5",
-  Java: "#f43f5e",
+  Python: "#38bdf8",
 };
 
 const GALAXY_SLOTS = [
