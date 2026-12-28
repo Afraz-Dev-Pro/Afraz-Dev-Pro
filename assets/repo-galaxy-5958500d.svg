@@ -499,7 +499,7 @@
     <circle cx="588" cy="206" r="22.49" fill="url(#starHalo3)" />
     <circle cx="588" cy="206" r="10.99" fill="#facc15" opacity="0.34" />
     <circle cx="588" cy="206" r="5.11" fill="#facc15" />
-        <stop offset="45%" stop-color="#facc15" stop-opacity="0.24" />
+    <circle cx="588" cy="206" r="2.45" fill="#fefce8" />
         <stop offset="100%" stop-color="#facc15" stop-opacity="0" />
       </radialGradient>
     </defs>
