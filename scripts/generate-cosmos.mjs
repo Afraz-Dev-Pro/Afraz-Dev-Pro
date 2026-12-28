@@ -164,3 +164,4 @@ export function buildConstellationCosmosSvg(config) {
           midStars.push(`<circle cx="${fmt(sx)}" cy="${fmt(sy)}" r="${fmt(r * 2.6)}" fill="${col}" opacity="0.16"/>`);
         }
       } else {
+        const r = isAnchorStar ? 1.7 + anchor.z * 0.75 : 1.25 + rng() * 0.5;
