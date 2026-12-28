@@ -134,7 +134,7 @@ export function computeCalendarSummary(weeks) {
         day: day.weekday ?? idx,
       });
     });
-      if (runLen === 0) runStart = i;
+  });
       runLen += 1;
       if (runLen >= longest) {
         longest = runLen;
