@@ -104,3 +104,4 @@ export function buildConstellationCosmosSvg(config) {
       if (Math.hypot(c.x - a.x, c.y - a.y) < 105 && rng() > 0.45) {
         constellationLines.push(
           `    <line x1="${fmt(a.x)}" y1="${fmt(a.y)}" x2="${fmt(c.x)}" y2="${fmt(c.y)}" stroke="#a78bfa" stroke-width="0.7" opacity="0.24" />`
+        );
