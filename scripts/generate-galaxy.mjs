@@ -14,7 +14,7 @@ const HEIGHT = 480;
 const GALAXY_CX = 648;
 const GALAXY_CY = 244;
 
-/** Deterministic PRNG (Mulberry32) so regenerated SVGs stay stable across runs. */
+/** Label safety boxes so dust particles don't obscure repo text. */
 function createRng(seed) {
   let a = seed >>> 0;
   return () => {
