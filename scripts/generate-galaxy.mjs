@@ -42,7 +42,7 @@ function inExclusions(x, y, boxes) {
 
 function generateBackgroundStars(rng, exclusions) {
   const stars = [];
-    const labelLen = repo.name.length * 7.6 + 34;
+  const palette = ["#e2e8f0", "#cbd5e1", "#93c5fd", "#c4b5fd", "#fef08a"];
     if (repo.align === "left") {
       return {
         x1: repo.x - 18 - labelLen,
