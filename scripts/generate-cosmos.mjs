@@ -280,3 +280,5 @@ export function buildDeepSpaceGravitySvg(config) {
     { x: 664, y: centerY, val: String(config.totalRepos), label: "repositories", color: "#fb923c", core: "#fff7ed", tilt: -24 },
     { x: 846, y: centerY, val: String(config.longestStreakDays), label: "days in a row", color: "#38bdf8", core: "#f0f9ff", tilt: 34 },
   ];
+
+  const pulsarNodes = pulsars
