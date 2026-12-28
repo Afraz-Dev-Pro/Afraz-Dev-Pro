@@ -137,3 +137,4 @@ export function computeArms(repos, existingArms = []) {
 export function computeFeaturedRepos(repos, existingFeatured = []) {
   const topRepos = [...repos]
     .sort((a, b) => b.stargazerCount - a.stargazerCount || a.name.localeCompare(b.name))
+    .slice(0, GALAXY_SLOTS.length);
