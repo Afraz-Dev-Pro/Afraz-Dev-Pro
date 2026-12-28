@@ -137,3 +137,4 @@ function renderMinorRepos(minorRepos) {
 }
 
 function renderFeaturedRepos(repos) {
+  return repos
