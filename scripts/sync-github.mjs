@@ -93,3 +93,4 @@ export function computeLongestStreak(weeks) {
       if (current > longest) longest = current;
     } else {
       current = 0;
+    }
