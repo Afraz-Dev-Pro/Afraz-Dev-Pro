@@ -69,3 +69,4 @@ function resolveCalendarData(config) {
 }
 
 export function buildConstellationCosmosSvg(config) {
+  const rng = createRng(7741);
