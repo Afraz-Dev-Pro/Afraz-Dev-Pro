@@ -132,7 +132,7 @@ export function computeCalendarSummary(weeks) {
   let runStart = -1;
   let runLen = 0;
 
-}
+  for (let i = 0; i < flatDays.length; i++) {
 
 export function computeFeaturedRepos(repos, existingFeatured = []) {
   const topRepos = [...repos]
