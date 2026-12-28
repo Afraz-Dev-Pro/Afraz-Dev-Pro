@@ -49,3 +49,5 @@ function synthesizeFallbackCalendar(totalTarget, longestStreakDays) {
     name,
     count: activeDays.filter((d) => d.month === idx).reduce((s, d) => s + d.count, 0),
   }));
+
+  return { activeDays, months, activeNights: activeDays.length };
