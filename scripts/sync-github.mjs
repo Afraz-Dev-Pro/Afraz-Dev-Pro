@@ -232,7 +232,7 @@ export function computeArms(repos, existingArms = []) {
       }
       totalBytes += edge.size;
     }
-
+  }
   if (topRepos.length === 0) return existingFeatured;
 
   const existingByName = new Map(existingFeatured.map((r) => [r.name, r]));
