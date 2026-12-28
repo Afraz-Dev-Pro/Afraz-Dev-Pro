@@ -57,7 +57,7 @@ query($login: String!, $cursor: String) {
       orderBy: { field: STARGAZERS, direction: DESC }
     ) {
       totalCount
-      nodes {
+      pageInfo {
         name
         stargazerCount
         isFork
