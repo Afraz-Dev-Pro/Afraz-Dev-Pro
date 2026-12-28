@@ -41,7 +41,7 @@ const GALAXY_SLOTS = [
   { x: 474, y: 424, color: "#4c8cb5", coreColor: "#e0f2fe", align: "left" },
   { x: 728, y: 434, color: "#fde047", coreColor: "#fefce8", align: "right" },
   { x: 664, y: 134, color: "#c084fc", coreColor: "#f5f3ff", align: "left" },
-          contributionDays {
+];
             contributionCount
             date
             weekday
