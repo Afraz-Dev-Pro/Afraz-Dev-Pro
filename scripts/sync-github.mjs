@@ -214,7 +214,7 @@ export function computeArms(repos, existingArms = []) {
   }
 
   if (totalBytes === 0) return existingArms;
-  if (svgRelPath) {
+
     const normalized = svgRelPath.replace(/\\/g, "/").replace(/^\.\//, "");
     updated = updated.replace(
       /src="\.\/assets\/repo-galaxy[^"]*\.svg"/,
