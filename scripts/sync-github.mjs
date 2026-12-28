@@ -139,7 +139,7 @@ export function computeCalendarSummary(weeks) {
   flatDays.sort((a, b) => a.date.localeCompare(b.date));
   if (flatDays.length === 0) {
     return {
-        bestEnd = i;
+      longestStreakDays: 0,
       }
     } else {
       runLen = 0;
