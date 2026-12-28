@@ -21,7 +21,7 @@ function getLabelExclusions(repos) {
     const labelLen = repo.name.length * 7.2 + starExtra;
     if (repo.align === "left") {
       return {
-        x2: repo.x + 12,
+        x1: repo.x - 16 - labelLen,
         y1: repo.y - 14,
         y2: repo.y + 14,
       };
