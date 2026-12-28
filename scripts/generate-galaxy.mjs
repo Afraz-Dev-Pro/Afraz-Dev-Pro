@@ -258,7 +258,7 @@ export function generateGalaxy(providedConfig = null) {
   if (!providedConfig && fs.existsSync(readmePath)) {
     const readmeText = fs.readFileSync(readmePath, "utf8");
     const nextReadme = readmeText.replace(
-    </g>
+      /src="\.\/assets\/repo-galaxy[^"]*\.svg"/,
     <circle cx="${GALAXY_CX}" cy="${GALAXY_CY}" r="24" fill="url(#coreGlow)" />
     <circle cx="${GALAXY_CX}" cy="${GALAXY_CY}" r="3.8" fill="#ffffff" />
 
