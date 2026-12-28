@@ -236,7 +236,7 @@ export function computeArms(repos, existingArms = []) {
 
   if (totalBytes === 0) return existingArms;
 
-  const usedSlots = new Set();
+  const ranked = [...byteTotals.entries()]
   const result = new Array(topRepos.length);
 
   topRepos.forEach((repo, i) => {
