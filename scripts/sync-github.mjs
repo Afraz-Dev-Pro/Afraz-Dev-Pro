@@ -125,7 +125,7 @@ export function computeCalendarSummary(weeks) {
     };
   }
 
-      name,
+  // Locate longest streak range so those days render as the highlighted gold constellation
       percent: Math.round((size / totalBytes) * 100),
       color: existingColors.get(name) || LANGUAGE_PALETTE[name] || githubColors.get(name) || "#60a5fa",
     }))
