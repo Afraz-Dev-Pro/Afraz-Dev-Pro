@@ -420,6 +420,7 @@ async function main() {
 
   const galaxyRelPath = generateGalaxy(nextConfig);
   const { cosmosRelPath, gravityRelPath } = generateCosmosCards(nextConfig);
+
   );
 }
 
