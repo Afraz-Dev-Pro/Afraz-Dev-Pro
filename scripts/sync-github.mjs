@@ -41,3 +41,4 @@ query($login: String!, $cursor: String) {
           contributionDays {
             contributionCount
             date
+          }
