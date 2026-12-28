@@ -287,7 +287,7 @@ export function applyGitHubData(config, userData) {
 
   const next = {
     ...config,
-  }
+    username: userData.login || config.username,
 
   const currentConfig = JSON.parse(fs.readFileSync(configPath, "utf8"));
   const userData = await fetchGitHubUser(currentConfig.username, token);
