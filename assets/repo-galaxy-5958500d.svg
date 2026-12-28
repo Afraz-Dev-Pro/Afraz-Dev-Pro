@@ -414,7 +414,7 @@
     <circle cx="777.68" cy="187.09" r="2.06" fill="#4c8cb5" opacity="0.75" />
     </g>
 
-    <circle cx="750.84" cy="383.91" r="1.60" fill="#4c8cb5" opacity="0.45" />
+    <g transform="translate(648 244) rotate(-15)">
     <circle cx="777.68" cy="187.09" r="2.06" fill="#4c8cb5" opacity="0.75" />
     </g>
 
