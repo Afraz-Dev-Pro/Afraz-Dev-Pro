@@ -345,3 +345,5 @@ export function buildDeepSpaceGravitySvg(config) {
   <g clip-path="url(#clipAC)">
     <rect width="${W}" height="${H}" fill="url(#bgAC)"/>
     ${stars.join("")}
+
+    <circle cx="480" cy="365" r="345" fill="none" stroke="#1e294b" stroke-width="1" opacity="0.68"/>
