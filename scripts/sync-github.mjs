@@ -270,7 +270,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
       stars: topRepos[i].stargazerCount,
       ...slot,
     };
-    if (!user.repositories?.pageInfo?.hasNextPage) break;
+  }
     cursor = user.repositories.pageInfo.endCursor;
   }
 
