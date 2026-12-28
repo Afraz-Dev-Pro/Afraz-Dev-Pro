@@ -183,7 +183,7 @@ export function buildGalaxySvg(config) {
       <stop offset="0%" stop-color="${OBSIDIAN_THEME.bgStart}" />
       <stop offset="50%" stop-color="${OBSIDIAN_THEME.bgMid}" />
       <stop offset="100%" stop-color="${OBSIDIAN_THEME.bgEnd}" />
-  </g>`;
+    </linearGradient>
     })
     .join("\n");
 }
