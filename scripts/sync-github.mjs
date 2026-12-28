@@ -180,7 +180,7 @@ export function computeCalendarSummary(weeks) {
   const monthKeys = [];
   const months = [];
   for (let offset = 11; offset >= 0; offset--) {
-      });
+    const totalMonths = endYear * 12 + (endMonth - 1) - offset;
     }
   }
 
