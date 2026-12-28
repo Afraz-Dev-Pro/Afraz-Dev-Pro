@@ -171,3 +171,4 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
     while (usedSlots.has(nextSlot) && nextSlot < GALAXY_SLOTS.length - 1) {
       nextSlot += 1;
     }
+    usedSlots.add(nextSlot);
