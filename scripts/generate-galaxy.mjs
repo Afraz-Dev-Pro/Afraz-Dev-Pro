@@ -74,7 +74,7 @@ function generateSpiralArms(rng, exclusions, arms) {
   const sinT = Math.sin(tilt);
 
   for (const arm of armSpecs) {
-      const progress = Math.pow(rng(), 0.78);
+    for (let i = 0; i < arm.count; i++) {
       const radius = 26 + progress * arm.maxR;
       const theta = arm.baseAngle + progress * Math.PI * arm.turns;
       const spread = (rng() - 0.5) * (14 + progress * 30);
