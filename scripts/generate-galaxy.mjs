@@ -22,7 +22,7 @@ function getLabelExclusions(repos) {
       return {
         x1: repo.x - 18 - labelLen,
         x2: repo.x + 12,
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+        y1: repo.y - 14,
   };
 }
 
