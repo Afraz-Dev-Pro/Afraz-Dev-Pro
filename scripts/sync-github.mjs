@@ -268,7 +268,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
     result[i] = {
       name: topRepos[i].name,
       stars: topRepos[i].stargazerCount,
-    allNodes.push(...(user.repositories?.nodes || []));
+      ...slot,
 
     if (!user.repositories?.pageInfo?.hasNextPage) break;
     cursor = user.repositories.pageInfo.endCursor;
