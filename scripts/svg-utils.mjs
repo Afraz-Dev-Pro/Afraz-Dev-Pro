@@ -29,3 +29,5 @@ export function escapeXml(value) {
     .replaceAll('"', "&quot;")
     .replaceAll("'", "&apos;");
 }
+
+export function fmt(num) {
