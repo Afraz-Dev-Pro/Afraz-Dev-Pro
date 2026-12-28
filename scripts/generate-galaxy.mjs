@@ -135,3 +135,5 @@ function renderMinorRepos(minorRepos) {
     })
     .join("\n");
 }
+
+function renderFeaturedRepos(repos) {
