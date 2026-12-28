@@ -200,3 +200,4 @@ function buildSvg() {
   <desc id="galaxyDesc">${config.totalStars} stars across ${config.totalRepos} repositories. Language arms: ${config.arms.map((a) => `${a.name} ${a.percent}%`).join(", ")}.</desc>
   <defs>
     <clipPath id="cardClip">
+      <rect x="0" y="0" width="${WIDTH}" height="${HEIGHT}" rx="18" ry="18" />
