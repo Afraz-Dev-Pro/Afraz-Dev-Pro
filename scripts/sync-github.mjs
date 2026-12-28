@@ -140,3 +140,5 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
     .slice(0, GALAXY_SLOTS.length);
 
   if (topRepos.length === 0) return existingFeatured;
+
+  const existingByName = new Map(existingFeatured.map((r) => [r.name, r]));
