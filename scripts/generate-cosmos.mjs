@@ -189,3 +189,4 @@ export function buildConstellationCosmosSvg(config) {
       const labelColor = isPeak ? "#fde047" : hasActivity ? "#94a3b8" : "#475569";
       const valColor = isPeak ? "#fef08a" : hasActivity ? "#e2e8f0" : "#475569";
       const dotColor = isPeak ? "#facc15" : hasActivity ? "#38bdf8" : "#334155";
+      return `    <g>
