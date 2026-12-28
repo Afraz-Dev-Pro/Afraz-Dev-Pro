@@ -257,3 +257,5 @@ ${monthCols}
 </svg>
 `;
 }
+
+export function buildDeepSpaceGravitySvg(config) {
