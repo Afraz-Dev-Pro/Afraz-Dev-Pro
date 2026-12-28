@@ -196,3 +196,5 @@ export function buildConstellationCosmosSvg(config) {
     </g>`;
     })
     .join("\n");
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="cosmosTitle cosmosDesc">
