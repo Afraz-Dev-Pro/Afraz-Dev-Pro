@@ -113,7 +113,7 @@ export function computeCalendarSummary(weeks) {
         day: day.weekday ?? idx,
       });
     });
-        githubColors.set(name, edge.node.color);
+  });
       }
       totalBytes += edge.size;
     }
