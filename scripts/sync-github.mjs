@@ -295,7 +295,7 @@ export function applyGitHubData(config, userData) {
     followers,
     arms: computeArms(repos, config.arms),
     featuredRepos: computeFeaturedRepos(repos, config.featuredRepos),
-
+  };
   if (fs.existsSync(readmePath)) {
     const readmeText = fs.readFileSync(readmePath, "utf8");
     const nextReadme = updateReadmeStats(readmeText, nextConfig, svgRelPath);
