@@ -165,7 +165,7 @@ function renderArmsLegend(arms) {
 export function buildGalaxySvg(config) {
   const rng = createRng(20261228);
   const exclusions = getLabelExclusions(config.featuredRepos);
-      <tspan fill="#f1f5f9">${escapeXml(repo.name)}</tspan><tspan fill="#7c8eb6" font-weight="500">  &#9733; ${repo.stars}</tspan>
+  const backgroundStars = generateBackgroundStars(rng, exclusions);
     </text>
   </g>`;
     })
