@@ -179,7 +179,7 @@ export function computeCalendarSummary(weeks) {
         week: d.week,
         day: d.day,
         count: d.count,
-
+        inStreak: streakDates.has(d.date),
   return result;
 }
 
