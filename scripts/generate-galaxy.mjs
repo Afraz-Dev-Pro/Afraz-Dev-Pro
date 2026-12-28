@@ -83,3 +83,4 @@ function generateBackgroundStars(rng, exclusions) {
 }
 
 function generateSpiralArms(rng, exclusions) {
+  const particles = [];
