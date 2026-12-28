@@ -238,3 +238,4 @@ export function buildConstellationCosmosSvg(config) {
 
     <g>${farStars.join("")}</g>
     <g>
+${constellationLines.join("\n")}
