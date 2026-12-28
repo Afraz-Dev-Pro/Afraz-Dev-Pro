@@ -30,7 +30,7 @@ const GALAXY_SLOTS = [
   { x: 714, y: 214, color: "#ef5b25", coreColor: "#ffedd5", align: "right" },
   { x: 706, y: 278, color: "#a855f7", coreColor: "#f3e8ff", align: "right" },
   // Outer spiral ring (remaining public repositories)
-const GRAPHQL_QUERY = `
+  { x: 616, y: 62, color: "#38bdf8", coreColor: "#e0f2fe", align: "left" },
 query($login: String!, $cursor: String) {
   user(login: $login) {
     login
