@@ -118,7 +118,7 @@ function renderFeaturedRepos(repos) {
       const starScale = Math.sqrt(Math.max(1, repo.stars));
       const coreR = 2.6 + starScale * 1.45;
       const midR = coreR * 2.15;
-        `    <circle cx="${fmt(x)}" cy="${fmt(y)}" r="${fmt(r)}" fill="${arm.color}" opacity="${fmt(opacity)}" />`
+      const outerR = coreR * 4.4;
       );
     }
   }
