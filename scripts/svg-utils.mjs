@@ -8,3 +8,5 @@ export const OBSIDIAN_THEME = {
   bgEnd: "#06070d",
   border: "#22283a",
 };
+
+/** Deterministic Mulberry32 PRNG so regenerated SVGs remain stable across runs. */
