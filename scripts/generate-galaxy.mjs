@@ -71,7 +71,7 @@ function generateSpiralArms(rng, exclusions, arms) {
   const tilt = (-15 * Math.PI) / 180;
   const cosT = Math.cos(tilt);
   const sinT = Math.sin(tilt);
-    if (inExclusions(x, y, exclusions)) continue;
+
     const r = 0.55 + rng() * 1.15;
     const opacity = 0.14 + rng() * 0.45;
     const color = palette[Math.floor(rng() * palette.length)];
