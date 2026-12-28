@@ -227,3 +227,4 @@ export function buildConstellationCosmosSvg(config) {
     <linearGradient id="monthLineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#1e293b" stop-opacity="0.2"/>
       <stop offset="50%" stop-color="#334155" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#eab308" stop-opacity="0.6"/>
