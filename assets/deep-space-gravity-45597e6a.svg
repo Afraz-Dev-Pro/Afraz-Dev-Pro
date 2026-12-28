@@ -20,3 +20,4 @@
       <stop offset="70%" stop-color="#ea580c" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.2"/>
     </linearGradient>
+    <linearGradient id="auroraFloor" x1="0%" y1="0%" x2="100%" y2="0%">
