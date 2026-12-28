@@ -350,3 +350,5 @@ export function buildDeepSpaceGravitySvg(config) {
     <circle cx="480" cy="365" r="295" fill="none" stroke="#eab308" stroke-width="0.7" stroke-dasharray="2 12" opacity="0.36"/>
     <line x1="60" y1="${centerY}" x2="900" y2="${centerY}" stroke="#1c2542" stroke-width="0.9"/>
     <line x1="188" y1="${centerY}" x2="900" y2="${centerY}" stroke="#334155" stroke-width="0.7" stroke-dasharray="2 8" opacity="0.5"/>
+
+    <path d="M 0 236 Q 240 206 480 230 T 960 222 L 960 270 L 0 270 Z" fill="url(#auroraFloor)"/>
