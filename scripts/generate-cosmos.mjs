@@ -114,3 +114,4 @@ export function buildConstellationCosmosSvg(config) {
     const b = streakAnchors[i + 1];
     constellationLines.push(
       `    <line x1="${fmt(a.x)}" y1="${fmt(a.y)}" x2="${fmt(b.x)}" y2="${fmt(b.y)}" stroke="#fde047" stroke-width="1.35" opacity="0.64" />`
+    );
