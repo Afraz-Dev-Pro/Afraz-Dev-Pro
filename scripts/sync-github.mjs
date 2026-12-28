@@ -265,7 +265,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
     const prev = existingByName.get(repo.name);
     if (!prev) return;
     const slotIdx = GALAXY_SLOTS.findIndex((s) => s.x === prev.x && s.y === prev.y);
-    result[i] = {
+    if (slotIdx === -1 || usedSlots.has(slotIdx)) return;
       name: topRepos[i].name,
       stars: topRepos[i].stargazerCount,
       ...slot,
