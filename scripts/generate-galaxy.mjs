@@ -32,7 +32,7 @@ function getLabelExclusions(repos) {
       y1: repo.y - 14,
       y2: repo.y + 14,
     };
-    .replaceAll("'", "&apos;");
+  });
 }
 
 function fmt(num) {
