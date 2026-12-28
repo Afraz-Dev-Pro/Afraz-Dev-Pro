@@ -143,7 +143,7 @@ function renderFeaturedRepos(repos) {
     </text>
   </g>`;
     })
-      const midR = coreR * 2.15;
+    .join("\n");
       const outerR = coreR * 4.4;
       const gradId = `starHalo${idx}`;
 
