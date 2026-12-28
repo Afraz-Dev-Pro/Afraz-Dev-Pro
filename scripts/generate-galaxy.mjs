@@ -26,7 +26,7 @@ function getLabelExclusions(repos) {
         y2: repo.y + 14,
       };
     }
-function escapeXml(value) {
+    return {
   return String(value)
     .replaceAll("&", "&amp;")
     .replaceAll("<", "&lt;")
