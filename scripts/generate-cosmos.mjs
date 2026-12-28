@@ -162,3 +162,4 @@ export function buildConstellationCosmosSvg(config) {
         midStars.push(`<circle cx="${fmt(sx)}" cy="${fmt(sy)}" r="${fmt(r)}" fill="${col}" opacity="${fmt(op)}"/>`);
         if (rng() > 0.94 && sy < 295) {
           midStars.push(`<circle cx="${fmt(sx)}" cy="${fmt(sy)}" r="${fmt(r * 2.6)}" fill="${col}" opacity="0.16"/>`);
+        }
