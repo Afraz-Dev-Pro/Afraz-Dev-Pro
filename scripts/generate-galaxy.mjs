@@ -97,3 +97,4 @@ function generateSpiralArms(rng, exclusions) {
   const sinT = Math.sin(tilt);
 
   for (const arm of armSpecs) {
+    for (let i = 0; i < arm.count; i++) {
