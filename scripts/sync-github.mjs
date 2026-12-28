@@ -87,7 +87,7 @@ query($login: String!, $cursor: String) {
         stargazerCount
         isFork
         languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
-  days.sort((a, b) => a.date.localeCompare(b.date));
+          edges {
 
   let longest = 0;
   let current = 0;
