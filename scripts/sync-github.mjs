@@ -72,7 +72,7 @@ query($login: String!, $cursor: String) {
               name
               color
             }
-  }
+          }
 }
 `;
 
