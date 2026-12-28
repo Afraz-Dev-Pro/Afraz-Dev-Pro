@@ -187,7 +187,7 @@ export function computeCalendarSummary(weeks) {
   return {
     longestStreakDays: longest,
     months,
-  const calendar = userData.contributionsCollection?.contributionCalendar;
+    activeDays,
   const contributionsLastYear = calendar?.totalContributions ?? config.contributionsLastYear;
   const longestStreakDays = calendar?.weeks
     ? computeLongestStreak(calendar.weeks)
