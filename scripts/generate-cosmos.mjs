@@ -328,3 +328,4 @@ export function buildDeepSpaceGravitySvg(config) {
       <stop offset="55%" stop-color="#7c3aed" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="${OBSIDIAN_THEME.bgStart}" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="diskGrad" x1="0%" y1="0%" x2="100%" y2="0%">
