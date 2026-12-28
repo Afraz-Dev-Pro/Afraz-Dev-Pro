@@ -61,7 +61,7 @@ query($login: String!, $cursor: String) {
     contributionsCollection {
       contributionCalendar {
         totalContributions
-      nodes {
+        weeks {
         name
         stargazerCount
         isFork
