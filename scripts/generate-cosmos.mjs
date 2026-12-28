@@ -357,3 +357,4 @@ export function buildDeepSpaceGravitySvg(config) {
 
     <circle cx="114" cy="${centerY + 8}" r="88" fill="url(#bhHalo)"/>
     <g transform="translate(114 ${centerY + 8}) rotate(-14)">
+      <ellipse cx="0" cy="-10" rx="34" ry="26" fill="none" stroke="#fde68a" stroke-width="3.2" opacity="0.55"/>
