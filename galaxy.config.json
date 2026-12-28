@@ -8,3 +8,4 @@
   "longestStreakDays": 12,
   "followers": 5,
   "arms": [
+    { "name": "TypeScript", "percent": 36, "color": "#3b82f6" },
