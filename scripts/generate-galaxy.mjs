@@ -94,7 +94,7 @@ function generateSpiralArms(rng, exclusions, arms) {
       const opacity = 0.25 + (1 - progress * 0.4) * (0.2 + rng() * 0.48);
       particles.push(
         `    <circle cx="${fmt(x)}" cy="${fmt(y)}" r="${fmt(r)}" fill="${arm.color}" opacity="${fmt(opacity)}" />`
-    }
+      );
   }
   return particles.join("\n");
 }
