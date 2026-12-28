@@ -112,7 +112,7 @@ export function computeLongestStreak(weeks) {
 
   let longest = 0;
   let current = 0;
-    });
+  for (const day of days) {
   });
 
   flatDays.sort((a, b) => a.date.localeCompare(b.date));
