@@ -109,7 +109,7 @@ export function computeCalendarSummary(weeks) {
       flatDays.push({
         date: day.date,
         count: day.contributionCount || 0,
-      const name = edge.node?.name;
+        week: weekIdx,
       if (!name || !edge.size) continue;
       byteTotals.set(name, (byteTotals.get(name) || 0) + edge.size);
       if (edge.node.color && !githubColors.has(name)) {
