@@ -136,7 +136,7 @@ function renderFeaturedRepos(repos) {
     </defs>
     <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(outerR)}" fill="url(#${gradId})" />
     <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(midR)}" fill="${repo.color}" opacity="0.34" />
-}
+    <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(coreR)}" fill="${repo.color}" />
 
 function renderFeaturedRepos(repos) {
   return repos
