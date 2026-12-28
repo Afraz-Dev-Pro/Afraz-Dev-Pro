@@ -86,3 +86,4 @@
           <stop offset="0%" stop-color="#fdf2f8"/>
           <stop offset="28%" stop-color="#f472b6" stop-opacity="0.65"/>
           <stop offset="68%" stop-color="#f472b6" stop-opacity="0.14"/>
+          <stop offset="100%" stop-color="#05060a" stop-opacity="0"/>
