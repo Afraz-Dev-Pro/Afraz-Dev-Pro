@@ -217,3 +217,4 @@ export function buildConstellationCosmosSvg(config) {
     </radialGradient>
     <radialGradient id="nebulaC" cx="86%" cy="34%" r="28%">
       <stop offset="0%" stop-color="#ca8a04" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="${OBSIDIAN_THEME.bgStart}" stop-opacity="0"/>
