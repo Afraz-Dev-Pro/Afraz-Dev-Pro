@@ -302,6 +302,7 @@ export function computeMinorRepos(repos) {
 }
 
 export function applyGitHubData(config, userData) {
+  const repos = userData.repositories?.nodes || [];
   };
 
   if (calendarSummary) {
