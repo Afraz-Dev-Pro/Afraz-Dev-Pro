@@ -30,7 +30,7 @@ const GALAXY_SLOTS = [
   { x: 706, y: 278, color: "#a855f7", coreColor: "#f3e8ff", align: "right" },
 ];
 
-    login
+const GRAPHQL_QUERY = `
     followers {
       totalCount
     }
