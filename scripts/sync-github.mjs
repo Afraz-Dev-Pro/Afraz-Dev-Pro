@@ -60,3 +60,4 @@ query($login: String!, $cursor: String) {
       nodes {
         name
         stargazerCount
+        isFork
