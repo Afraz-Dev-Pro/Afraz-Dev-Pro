@@ -11,7 +11,7 @@ const readmePath = path.join(rootDir, "README.md");
 
 const MONTH_NAMES = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
 
-  Kotlin: "#a855f7",
+const LANGUAGE_PALETTE = {
   PLpgSQL: "#4c8cb5",
   Python: "#38bdf8",
   Rust: "#f97316",
