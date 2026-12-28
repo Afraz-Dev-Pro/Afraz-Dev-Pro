@@ -548,7 +548,7 @@
   </g>
   <g>
     <circle cx="58" cy="390" r="8.5" fill="#4c8cb5" opacity="0.18" />
-  </g>
+    <circle cx="58" cy="390" r="4.6" fill="#4c8cb5" />
   <g>
     <circle cx="58" cy="360" r="8.5" fill="#a855f7" opacity="0.18" />
     <circle cx="58" cy="360" r="4.6" fill="#a855f7" />
