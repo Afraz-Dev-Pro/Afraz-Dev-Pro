@@ -169,7 +169,7 @@ export function buildGalaxySvg(config) {
   const spiralParticles = generateSpiralArms(rng, exclusions, config.arms);
   const minorRepos = renderMinorRepos(config.minorRepos || []);
   const featuredRepos = renderFeaturedRepos(config.featuredRepos);
-    .join("\n");
+  const armsLegend = renderArmsLegend(config.arms);
 }
 
 function renderArmsLegend(arms) {
