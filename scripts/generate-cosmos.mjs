@@ -184,3 +184,4 @@ export function buildConstellationCosmosSvg(config) {
   const monthCols = months
     .map((m, idx) => {
       const x = 62 + (idx / 11) * (W - 124);
+      const isPeak = m.count > 0 && m.count >= maxMonth * 0.75;
