@@ -125,3 +125,4 @@ function generateSpiralArms(rng, exclusions) {
 
 function renderMinorRepos(minorRepos) {
   return minorRepos
+    .map((repo) => {
