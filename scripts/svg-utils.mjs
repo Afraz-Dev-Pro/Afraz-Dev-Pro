@@ -12,3 +12,4 @@ export const OBSIDIAN_THEME = {
 /** Deterministic Mulberry32 PRNG so regenerated SVGs remain stable across runs. */
 export function createRng(seed) {
   let a = seed >>> 0;
+  return () => {
