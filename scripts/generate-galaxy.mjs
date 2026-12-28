@@ -168,7 +168,7 @@ export function buildGalaxySvg(config) {
   const backgroundStars = generateBackgroundStars(rng, exclusions);
   const spiralParticles = generateSpiralArms(rng, exclusions, config.arms);
   const minorRepos = renderMinorRepos(config.minorRepos || []);
-    })
+  const featuredRepos = renderFeaturedRepos(config.featuredRepos);
     .join("\n");
 }
 
