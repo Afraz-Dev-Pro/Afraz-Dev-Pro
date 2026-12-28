@@ -149,6 +149,7 @@ function renderFeaturedRepos(repos) {
       </radialGradient>
     </defs>
     <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(outerR)}" fill="url(#${gradId})" />
+    <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(midR)}" fill="${repo.color}" opacity="${hasStars ? 0.34 : 0.28}" />
     </text>
   </g>`;
     })
