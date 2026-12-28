@@ -424,7 +424,7 @@
 
     <g>
     <circle cx="516" cy="150" r="8.16" fill="#60a5fa" opacity="0.22" />
-    <circle cx="648" cy="244" r="24" fill="url(#coreGlow)" />
+    <circle cx="516" cy="150" r="2.40" fill="#60a5fa" opacity="0.92" />
     <circle cx="648" cy="244" r="3.8" fill="#ffffff" />
 
     <!-- Secondary public repositories -->
