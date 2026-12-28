@@ -218,7 +218,7 @@ export function computeArms(repos, existingArms = []) {
   const nonForks = repos.filter((r) => !r.isFork);
   const sourceRepos = nonForks.length > 0 ? nonForks : repos;
 
-    .map(([name, size]) => ({
+  const byteTotals = new Map();
       name,
       percent: Math.round((size / totalBytes) * 100),
       color: existingColors.get(name) || LANGUAGE_PALETTE[name] || githubColors.get(name) || "#60a5fa",
