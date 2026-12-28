@@ -15,7 +15,7 @@ const LANGUAGE_PALETTE = {
   TypeScript: "#3b82f6",
   JavaScript: "#eab308",
   Kotlin: "#a855f7",
-  Go: "#06b6d4",
+  PLpgSQL: "#4c8cb5",
   Java: "#f43f5e",
 };
 
