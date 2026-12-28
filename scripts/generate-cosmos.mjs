@@ -337,3 +337,4 @@ export function buildDeepSpaceGravitySvg(config) {
     </linearGradient>
     <linearGradient id="auroraFloor" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.16"/>
+      <stop offset="35%" stop-color="#ec4899" stop-opacity="0.14"/>
