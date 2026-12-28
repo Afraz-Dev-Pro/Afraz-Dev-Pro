@@ -210,3 +210,4 @@ export function applyGitHubData(config, userData) {
 export function updateReadmeStats(readmeText, config) {
   const formattedContribs = Number(config.contributionsLastYear).toLocaleString("en-US");
   const newAlt = `${config.username} Repo Galaxy — ${config.totalStars} stars across ${config.totalRepos} repositories and ${formattedContribs} contributions`;
+  const newStatsLine =
