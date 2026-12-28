@@ -301,6 +301,7 @@ export function computeMinorRepos(repos) {
   return OVERFLOW_MINOR_SLOTS.slice(0, overflowCount);
 }
 
+export function applyGitHubData(config, userData) {
   };
 
   if (calendarSummary) {
