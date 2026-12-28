@@ -267,3 +267,4 @@ async function fetchGitHubUser(login, token) {
   }
 
   return {
+    ...userSummary,
