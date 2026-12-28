@@ -11,3 +11,5 @@ permissions:
 concurrency:
   group: update-galaxy
   cancel-in-progress: true
+
+jobs:
