@@ -66,7 +66,7 @@ query($login: String!, $cursor: String) {
             contributionCount
             date
             weekday
-          edges {
+          }
             size
             node {
               name
