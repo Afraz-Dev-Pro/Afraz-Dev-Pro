@@ -240,7 +240,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
   const result = new Array(topRepos.length);
 
   topRepos.forEach((repo, i) => {
-      headers: {
+    const prev = existingByName.get(repo.name);
         Authorization: `Bearer ${token}`,
         "Content-Type": "application/json",
         "User-Agent": `${login}-readme-sync`,
