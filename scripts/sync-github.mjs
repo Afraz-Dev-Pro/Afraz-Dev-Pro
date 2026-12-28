@@ -348,6 +348,7 @@ export function updateReadmeStats(readmeText, config, svgPaths = null) {
   updated = updated.replace(/alt="[^"]*Repo Galaxy[^"]*"/, `alt="${galaxyAlt}"`);
   updated = updated.replace(/alt="[^"]*Constellation Cosmos[^"]*"/, `alt="${cosmosAlt}"`);
   updated = updated.replace(/alt="[^"]*Deep Space Gravity[^"]*"/, `alt="${gravityAlt}"`);
+  updated = updated.replace(
   );
 }
 
