@@ -409,6 +409,7 @@ async function fetchGitHubUser(login, token) {
 async function main() {
   const token = process.env.GH_STATS_TOKEN || process.env.GITHUB_TOKEN;
   if (!token) {
+    throw new Error("Missing GITHUB_TOKEN or GH_STATS_TOKEN environment variable.");
   );
 }
 
