@@ -18,3 +18,4 @@ function synthesizeFallbackCalendar(totalTarget, longestStreakDays) {
     const m = Math.min(10, Math.floor((i / 25) * 11));
     activeDays.push({
       month: m,
+      week: Math.max(0.5, Math.min(46.5, m * 4.33 + rng() * 3.8)),
