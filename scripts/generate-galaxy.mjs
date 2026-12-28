@@ -80,7 +80,7 @@ function generateSpiralArms(rng, exclusions, arms) {
       const spread = (rng() - 0.5) * (14 + progress * 30);
       const radialJitter = (rng() - 0.5) * 14;
 
-}
+      const lx = (radius + radialJitter) * Math.cos(theta) + spread * Math.cos(theta + Math.PI / 2);
 
 function generateSpiralArms(rng, exclusions, arms) {
   const particles = [];
