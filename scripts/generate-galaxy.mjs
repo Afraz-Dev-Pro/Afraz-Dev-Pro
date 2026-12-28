@@ -236,3 +236,4 @@ function buildSvg() {
 
     <!-- Soft cosmic nebula clouds -->
     <circle cx="${GALAXY_CX - 10}" cy="${GALAXY_CY - 8}" r="260" fill="url(#nebulaBlue)" />
+    <circle cx="${GALAXY_CX + 55}" cy="${GALAXY_CY + 34}" r="210" fill="url(#nebulaPurple)" />
