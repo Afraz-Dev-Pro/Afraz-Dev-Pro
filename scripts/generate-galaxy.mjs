@@ -120,7 +120,7 @@ function renderFeaturedRepos(repos) {
       const starScale = hasStars ? Math.sqrt(repo.stars) : 0;
       const coreR = hasStars ? 2.6 + starScale * 1.45 : 2.5;
       const midR = coreR * 2.15;
-
+      const outerR = coreR * (hasStars ? 4.4 : 3.6);
       const isLeft = repo.align === "left";
       const textX = isLeft ? repo.x - (coreR + 14) : repo.x + (coreR + 14);
       const anchor = isLeft ? "end" : "start";
