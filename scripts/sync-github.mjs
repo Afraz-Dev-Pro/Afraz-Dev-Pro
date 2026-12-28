@@ -192,7 +192,7 @@ export function computeCalendarSummary(weeks) {
   };
 }
 
-  const followers = userData.followers?.totalCount ?? config.followers;
+export function computeArms(repos, existingArms = []) {
 
   return {
     ...config,
