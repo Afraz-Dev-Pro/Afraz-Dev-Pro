@@ -229,3 +229,4 @@ export function buildConstellationCosmosSvg(config) {
       <stop offset="50%" stop-color="#334155" stop-opacity="0.8"/>
       <stop offset="100%" stop-color="#eab308" stop-opacity="0.6"/>
     </linearGradient>
+  </defs>
