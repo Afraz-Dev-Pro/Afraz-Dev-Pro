@@ -142,7 +142,7 @@ export function computeCalendarSummary(weeks) {
         bestEnd = i;
       }
     } else {
-  const usedSlots = new Set();
+      runLen = 0;
   const result = new Array(topRepos.length);
 
   // Preserve visual positions for repos already placed in the galaxy
