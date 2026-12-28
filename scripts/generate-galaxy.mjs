@@ -130,7 +130,7 @@ function renderFeaturedRepos(repos) {
       const fontSize = hasStars ? (idx < 5 ? 13 : 12) : 11.5;
       const textY = repo.y + (fontSize >= 13 ? 4.5 : 4);
 
-        <stop offset="45%" stop-color="${repo.color}" stop-opacity="0.24" />
+      const maxChars = isLeft
         <stop offset="100%" stop-color="${repo.color}" stop-opacity="0" />
       </radialGradient>
     </defs>
