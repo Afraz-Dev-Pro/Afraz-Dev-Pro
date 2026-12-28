@@ -228,3 +228,5 @@ async function fetchGitHubUser(login, token) {
   let cursor = null;
   let userSummary = null;
   const allNodes = [];
+
+  while (true) {
