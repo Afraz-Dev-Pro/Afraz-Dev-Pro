@@ -58,7 +58,7 @@ query($login: String!, $cursor: String) {
     followers {
       totalCount
     }
-        hasNextPage
+    contributionsCollection {
         endCursor
       }
       nodes {
