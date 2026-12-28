@@ -111,7 +111,7 @@ function renderMinorRepos(minorRepos) {
       ].join("\n");
     })
     .join("\n");
-
+}
 function renderFeaturedRepos(repos) {
   return repos
     .map((repo, idx) => {
