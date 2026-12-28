@@ -285,3 +285,4 @@ ${armsLegend}
 
 fs.mkdirSync(path.dirname(outPath), { recursive: true });
 fs.writeFileSync(outPath, buildSvg(), "utf8");
+console.log(`Generated ${path.relative(rootDir, outPath)}`);
