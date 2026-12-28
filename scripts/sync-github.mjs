@@ -301,7 +301,7 @@ export function applyGitHubData(config, userData) {
     next.calendar = {
       months: calendarSummary.months,
       activeDays: calendarSummary.activeDays,
-    }
+      activeNights: calendarSummary.activeNights,
   }
 
   console.log(
