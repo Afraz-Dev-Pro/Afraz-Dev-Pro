@@ -250,3 +250,4 @@ ${spiralParticles}
     </g>
 
     <!-- Tilted galactic core -->
+    <g transform="translate(${GALAXY_CX} ${GALAXY_CY}) rotate(-15)">
