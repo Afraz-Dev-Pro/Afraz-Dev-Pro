@@ -175,7 +175,7 @@ export function computeCalendarSummary(weeks) {
     months[mIdx].count += d.count;
 
     if (d.count > 0) {
-      stars: topRepos[i].stargazerCount,
+      activeDays.push({
       ...slot,
     };
   }
