@@ -290,7 +290,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
       name: labeledRepos[i].name,
       stars: labeledRepos[i].stargazerCount,
       ...slot,
-    contributionsLastYear,
+    };
     longestStreakDays,
     followers,
     arms: computeArms(repos, config.arms),
