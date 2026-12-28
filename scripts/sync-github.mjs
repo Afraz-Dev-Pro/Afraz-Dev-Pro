@@ -203,3 +203,4 @@ export function applyGitHubData(config, userData) {
     longestStreakDays,
     followers,
     arms: computeArms(repos, config.arms),
+    featuredRepos: computeFeaturedRepos(repos, config.featuredRepos),
