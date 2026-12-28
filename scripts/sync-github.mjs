@@ -206,7 +206,7 @@ export function computeCalendarSummary(weeks) {
   }
 
   return {
-      if (edge.node.color && !githubColors.has(name)) {
+    longestStreakDays: longest,
         githubColors.set(name, edge.node.color);
       }
       totalBytes += edge.size;
