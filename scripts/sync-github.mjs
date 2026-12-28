@@ -206,7 +206,7 @@ export function computeArms(repos, existingArms = []) {
       const name = edge.node?.name;
       if (!name || !edge.size) continue;
       byteTotals.set(name, (byteTotals.get(name) || 0) + edge.size);
-
+      if (edge.node.color && !githubColors.has(name)) {
 export function updateReadmeStats(readmeText, config, svgRelPath = null) {
   const formattedContribs = Number(config.contributionsLastYear).toLocaleString("en-US");
   const newAlt = `${config.username} Repo Galaxy — ${config.totalStars} stars across ${config.totalRepos} repositories and ${formattedContribs} contributions`;
