@@ -258,7 +258,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
   if (labeledRepos.length === 0) return existingFeatured;
 
   const existingByName = new Map(existingFeatured.map((r) => [r.name, r]));
-  for (let i = 0; i < topRepos.length; i++) {
+  const usedSlots = new Set();
     if (result[i]) continue;
     while (usedSlots.has(nextSlot) && nextSlot < GALAXY_SLOTS.length - 1) {
       nextSlot += 1;
