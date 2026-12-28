@@ -265,7 +265,6 @@ export function generateGalaxy(providedConfig = null) {
       fs.writeFileSync(readmePath, nextReadme, "utf8");
     }
   }
-    </g>
   return relPath;
 }
 
