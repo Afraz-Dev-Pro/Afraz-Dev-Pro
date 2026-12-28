@@ -96,7 +96,7 @@ query($login: String!, $cursor: String) {
           }
         }
       }
-      current = 0;
+    }
     }
   }
   return longest;
