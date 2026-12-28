@@ -95,7 +95,7 @@ query($login: String!, $cursor: String) {
             }
           }
         }
-    } else {
+      }
       current = 0;
     }
   }
