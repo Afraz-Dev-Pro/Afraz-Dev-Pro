@@ -162,3 +162,4 @@ function renderFeaturedRepos(repos) {
     <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(midR)}" fill="${repo.color}" opacity="0.34" />
     <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(coreR)}" fill="${repo.color}" />
     <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(coreR * 0.48)}" fill="${repo.coreColor}" />
+    <text x="${fmt(textX)}" y="${fmt(textY)}" text-anchor="${anchor}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="-0.15">
