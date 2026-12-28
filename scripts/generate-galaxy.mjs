@@ -184,7 +184,7 @@ export function buildGalaxySvg(config) {
       <stop offset="50%" stop-color="${OBSIDIAN_THEME.bgMid}" />
       <stop offset="100%" stop-color="${OBSIDIAN_THEME.bgEnd}" />
     </linearGradient>
-    })
+    <radialGradient id="nebulaBlue" cx="50%" cy="50%" r="50%">
     .join("\n");
 }
 
