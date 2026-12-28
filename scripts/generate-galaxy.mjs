@@ -121,3 +121,4 @@ function generateSpiralArms(rng, exclusions) {
     }
   }
   return particles.join("\n");
+}
