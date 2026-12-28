@@ -119,7 +119,7 @@ export function computeLongestStreak(weeks) {
     } else {
       current = 0;
     }
-      months: MONTH_NAMES.map((name) => ({ name, count: 0 })),
+  }
       activeDays: [],
       activeNights: 0,
     };
