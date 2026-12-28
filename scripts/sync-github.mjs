@@ -168,7 +168,7 @@ export function computeCalendarSummary(weeks) {
   }
 
   const streakDates = new Set();
-  for (const d of flatDays) {
+  if (bestStart !== -1 && bestEnd >= bestStart) {
     const ym = d.date.slice(0, 7);
     // Fold any 1-4 leading overlap days from a 53-week rolling window into month slot 0
     const mIdx = monthIndexMap.has(ym) ? monthIndexMap.get(ym) : 0;
