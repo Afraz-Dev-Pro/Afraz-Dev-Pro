@@ -218,7 +218,7 @@ export function computeArms(repos, existingArms = []) {
   const ranked = [...byteTotals.entries()]
     .sort((a, b) => b[1] - a[1])
     .slice(0, 4)
-      `src="./${normalized}"`
+    .map(([name, size]) => ({
     );
   }
   updated = updated.replace(
