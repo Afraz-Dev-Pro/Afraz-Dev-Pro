@@ -390,6 +390,7 @@ async function fetchGitHubUser(login, token) {
 
     if (!userSummary) {
       userSummary = user;
+    }
   );
 }
 
