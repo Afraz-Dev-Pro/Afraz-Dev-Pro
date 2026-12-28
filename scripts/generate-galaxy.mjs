@@ -8,3 +8,5 @@ const configPath = path.join(rootDir, "galaxy.config.json");
 const outPath = path.join(rootDir, "assets", "repo-galaxy.svg");
 
 const config = JSON.parse(fs.readFileSync(configPath, "utf8"));
+
+const WIDTH = 960;
