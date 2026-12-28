@@ -192,3 +192,4 @@ function buildSvg() {
   const backgroundStars = generateBackgroundStars(rng, exclusions);
   const spiralParticles = generateSpiralArms(rng, exclusions);
   const minorRepos = renderMinorRepos(config.minorRepos || []);
+  const featuredRepos = renderFeaturedRepos(config.featuredRepos);
