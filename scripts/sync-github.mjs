@@ -105,3 +105,4 @@ export function computeArms(repos, existingArms = []) {
 
   const byteTotals = new Map();
   const githubColors = new Map();
+  let totalBytes = 0;
