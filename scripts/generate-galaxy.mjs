@@ -42,7 +42,7 @@ function inExclusions(x, y, boxes) {
 }
 
 function generateBackgroundStars(rng, exclusions) {
-  const palette = ["#e2e8f0", "#cbd5e1", "#93c5fd", "#c4b5fd", "#fef08a"];
+  const stars = [];
   for (let i = 0; i < 155; i++) {
     const x = 18 + rng() * (WIDTH - 36);
     const y = 18 + rng() * (HEIGHT - 36);
