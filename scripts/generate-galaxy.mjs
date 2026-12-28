@@ -126,7 +126,7 @@ function renderFeaturedRepos(repos) {
       const anchor = isLeft ? "end" : "start";
       const textY = repo.y + 4.5;
 
-  return minorRepos
+      return `  <g>
     .map((repo) => {
       const haloR = repo.r * 3.4;
       return [
