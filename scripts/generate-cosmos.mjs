@@ -182,3 +182,4 @@ export function buildConstellationCosmosSvg(config) {
   const maxMonth = Math.max(...months.map((m) => m.count), 1);
 
   const monthCols = months
+    .map((m, idx) => {
