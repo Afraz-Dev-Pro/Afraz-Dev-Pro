@@ -223,7 +223,7 @@ export function computeArms(repos, existingArms = []) {
   let totalBytes = 0;
 
   for (const repo of sourceRepos) {
-    .filter((arm) => arm.percent > 0);
+    for (const edge of repo.languages?.edges || []) {
 
   return ranked.length > 0 ? ranked : existingArms;
 }
