@@ -361,3 +361,4 @@ export function buildDeepSpaceGravitySvg(config) {
       <ellipse cx="0" cy="6" rx="32" ry="22" fill="none" stroke="#c084fc" stroke-width="2.2" opacity="0.35"/>
       <ellipse cx="0" cy="0" rx="76" ry="16" fill="none" stroke="url(#diskGrad)" stroke-width="7" opacity="0.48"/>
       <ellipse cx="0" cy="0" rx="58" ry="12" fill="none" stroke="#fef08a" stroke-width="2.5" opacity="0.65"/>
+    </g>
