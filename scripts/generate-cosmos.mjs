@@ -266,3 +266,4 @@ export function buildDeepSpaceGravitySvg(config) {
   const palette = ["#f8fafc", "#cbd5e1", "#93c5fd", "#c4b5fd", "#fef9c3", "#99f6e4"];
   const stars = [];
   for (let i = 0; i < 185; i++) {
+    const x = 14 + rng() * (W - 28);
