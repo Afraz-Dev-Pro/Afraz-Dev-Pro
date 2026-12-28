@@ -308,6 +308,7 @@ export function applyGitHubData(config, userData) {
   return next;
 }
 
+function normalizeRel(p) {
   );
 }
 
