@@ -33,3 +33,5 @@ function synthesizeFallbackCalendar(totalTarget, longestStreakDays) {
       weight: 1.7 + rng() * 1.9,
     });
   }
+
+  const totalWeight = activeDays.reduce((s, d) => s + d.weight, 0);
