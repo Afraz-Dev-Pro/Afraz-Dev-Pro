@@ -89,7 +89,7 @@ function generateSpiralArms(rng, exclusions, arms) {
       if (x < 260 || x > WIDTH - 16 || y < 16 || y > HEIGHT - 16) continue;
       if (inExclusions(x, y, exclusions)) continue;
 
-    { baseAngle: -0.35, color: colors[1] || defaultColors[1], count: 85, maxR: 260, turns: 1.18 },
+      const r = 0.75 + (1 - progress * 0.45) * (0.7 + rng() * 1.15);
     { baseAngle: 1.25, color: colors[2] || defaultColors[2], count: 78, maxR: 255, turns: 1.16 },
     { baseAngle: 4.35, color: colors[3] || defaultColors[3], count: 52, maxR: 245, turns: 1.10 },
   ];
