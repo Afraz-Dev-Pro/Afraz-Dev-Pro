@@ -249,3 +249,4 @@ ${constellationLines.join("\n")}
 ${monthCols}
 
     <text x="52" y="384" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="2.3" fill="#7c8eb6">CONSTELLATION COSMOS &#183; 1 STAR = 1 CONTRIBUTION</text>
+    <text x="52" y="424" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.8" fill="#f8fafc">${formattedTotal}</text>
