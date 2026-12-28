@@ -55,3 +55,5 @@ Frontend &amp; Full-Stack Engineer · TypeScript · JavaScript · Kotlin
 <br />
 
 ## Connect
+
+<p>
