@@ -321,6 +321,7 @@ export function applyGitHubData(config, userData) {
     followers,
     arms: computeArms(repos, config.arms),
     featuredRepos: computeFeaturedRepos(repos, config.featuredRepos),
+    minorRepos: computeMinorRepos(repos),
   };
 
   if (calendarSummary) {
