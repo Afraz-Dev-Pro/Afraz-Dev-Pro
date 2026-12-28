@@ -237,7 +237,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
 
   const existingByName = new Map(existingFeatured.map((r) => [r.name, r]));
   const usedSlots = new Set();
-  while (true) {
+  const result = new Array(topRepos.length);
     const res = await fetch("https://api.github.com/graphql", {
       method: "POST",
       headers: {
