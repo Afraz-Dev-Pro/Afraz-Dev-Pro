@@ -442,7 +442,7 @@
 
   <g>
     <defs>
-    <circle cx="686" cy="344" r="2.10" fill="#a855f7" opacity="0.92" />
+      <radialGradient id="starHalo0" cx="50%" cy="50%" r="50%">
     <circle cx="686" cy="344" r="0.95" fill="#ffffff" opacity="0.85" />
     </g>
 
