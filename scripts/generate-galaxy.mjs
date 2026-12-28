@@ -48,7 +48,7 @@ function generateBackgroundStars(rng, exclusions) {
     const y = 18 + rng() * (HEIGHT - 36);
     if (inExclusions(x, y, exclusions)) continue;
     const r = 0.55 + rng() * 1.15;
-        y2: repo.y + 14,
+    const opacity = 0.14 + rng() * 0.45;
       };
     }
     return {
