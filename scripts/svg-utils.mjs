@@ -37,3 +37,4 @@ export function fmt(num) {
 /** 4-point Hubble diffraction flare path centered at (cx, cy). */
 export function flarePath(cx, cy, size) {
   const s = size;
+  const i = s * 0.18;
