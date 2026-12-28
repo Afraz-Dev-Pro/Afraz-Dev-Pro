@@ -1,3 +1,4 @@
 name: Update Repo Galaxy
 
 on:
+  schedule:
