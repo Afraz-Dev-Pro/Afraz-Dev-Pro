@@ -38,3 +38,4 @@ export function fmt(num) {
 export function flarePath(cx, cy, size) {
   const s = size;
   const i = s * 0.18;
+  return `M ${fmt(cx)} ${fmt(cy - s)} Q ${fmt(cx + i)} ${fmt(cy - i)} ${fmt(cx + s)} ${fmt(cy)} Q ${fmt(cx + i)} ${fmt(cy + i)} ${fmt(cx)} ${fmt(cy + s)} Q ${fmt(cx - i)} ${fmt(cy + i)} ${fmt(cx - s)} ${fmt(cy)} Q ${fmt(cx - i)} ${fmt(cy - i)} ${fmt(cx)} ${fmt(cy - s)} Z`;
