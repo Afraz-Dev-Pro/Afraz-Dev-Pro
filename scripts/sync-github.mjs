@@ -21,3 +21,4 @@ const LANGUAGE_PALETTE = {
 
 const GALAXY_SLOTS = [
   { x: 588, y: 206, color: "#facc15", coreColor: "#fefce8", align: "left" },
+  { x: 582, y: 268, color: "#3b82f6", coreColor: "#eff6ff", align: "left" },
