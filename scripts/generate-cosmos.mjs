@@ -85,3 +85,4 @@ export function buildConstellationCosmosSvg(config) {
     const baseCenterY = 162 + wave + ny * 68 * perspective;
     const y = Math.max(32, Math.min(286, baseCenterY));
     return { ...day, idx, x, y, z };
+  });
