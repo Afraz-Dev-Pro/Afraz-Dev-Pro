@@ -222,7 +222,7 @@ ${backgroundStars}
 ${spiralParticles}
     </g>
 
-      <stop offset="0%" stop-color="#eab308" stop-opacity="0.11" />
+    <g transform="translate(${GALAXY_CX} ${GALAXY_CY}) rotate(-15)">
       <stop offset="60%" stop-color="#854d0e" stop-opacity="0.03" />
       <stop offset="100%" stop-color="#0d142c" stop-opacity="0" />
     </radialGradient>
