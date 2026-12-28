@@ -171,7 +171,7 @@ export function computeCalendarSummary(weeks) {
   if (bestStart !== -1 && bestEnd >= bestStart) {
     for (let i = bestStart; i <= bestEnd; i++) {
       streakDates.add(flatDays[i].date);
-    const mIdx = monthIndexMap.has(ym) ? monthIndexMap.get(ym) : 0;
+    }
     months[mIdx].count += d.count;
 
     if (d.count > 0) {
