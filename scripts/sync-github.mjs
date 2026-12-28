@@ -260,3 +260,4 @@ async function fetchGitHubUser(login, token) {
     if (!userSummary) {
       userSummary = user;
     }
+    allNodes.push(...(user.repositories?.nodes || []));
