@@ -75,7 +75,7 @@ function generateSpiralArms(rng, exclusions, arms) {
   for (const arm of armSpecs) {
     for (let i = 0; i < arm.count; i++) {
       const progress = Math.pow(rng(), 0.78);
-    stars.push(
+      const radius = 26 + progress * arm.maxR;
       `    <circle cx="${fmt(x)}" cy="${fmt(y)}" r="${fmt(r)}" fill="${color}" opacity="${fmt(opacity)}" />`
     );
   }
