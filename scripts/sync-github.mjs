@@ -408,6 +408,7 @@ async function fetchGitHubUser(login, token) {
 
 async function main() {
   const token = process.env.GH_STATS_TOKEN || process.env.GITHUB_TOKEN;
+  if (!token) {
   );
 }
 
