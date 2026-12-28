@@ -70,7 +70,7 @@ query($login: String!, $cursor: String) {
             size
             node {
               name
-      }
+              color
     }
   }
 }
