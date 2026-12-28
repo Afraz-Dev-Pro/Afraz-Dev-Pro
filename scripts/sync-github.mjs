@@ -149,7 +149,7 @@ export function computeCalendarSummary(weeks) {
   const streakDates = new Set();
   if (bestStart !== -1 && bestEnd >= bestStart) {
     for (let i = bestStart; i <= bestEnd; i++) {
-    const slotIdx = GALAXY_SLOTS.findIndex((s) => s.x === prev.x && s.y === prev.y);
+      streakDates.add(flatDays[i].date);
     if (slotIdx !== -1 && !usedSlots.has(slotIdx)) {
       usedSlots.add(slotIdx);
     }
