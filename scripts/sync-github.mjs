@@ -69,7 +69,7 @@ query($login: String!, $cursor: String) {
           edges {
             size
             node {
-        }
+              name
       }
     }
   }
