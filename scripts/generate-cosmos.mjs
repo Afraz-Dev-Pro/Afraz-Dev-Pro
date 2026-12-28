@@ -110,3 +110,4 @@ export function buildConstellationCosmosSvg(config) {
   }
 
   for (let i = 0; i < streakAnchors.length - 1; i++) {
+    const a = streakAnchors[i];
