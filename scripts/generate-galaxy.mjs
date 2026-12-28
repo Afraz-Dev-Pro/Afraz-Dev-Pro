@@ -193,7 +193,7 @@ export function buildGalaxySvg(config) {
       <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.15" />
       <stop offset="60%" stop-color="#4c1d95" stop-opacity="0.05" />
       <stop offset="100%" stop-color="${OBSIDIAN_THEME.bgMid}" stop-opacity="0" />
-  const minorRepos = renderMinorRepos(config.minorRepos || []);
+    </radialGradient>
   const featuredRepos = renderFeaturedRepos(config.featuredRepos);
   const armsLegend = renderArmsLegend(config.arms);
 
