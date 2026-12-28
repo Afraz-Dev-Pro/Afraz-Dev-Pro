@@ -203,3 +203,4 @@ export function buildConstellationCosmosSvg(config) {
   <defs>
     <clipPath id="clipCosmos"><rect width="${W}" height="${H}" rx="18"/></clipPath>
     <linearGradient id="obsidianBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="${OBSIDIAN_THEME.bgStart}"/>
