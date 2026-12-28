@@ -84,3 +84,4 @@ function generateBackgroundStars(rng, exclusions) {
 
 function generateSpiralArms(rng, exclusions) {
   const particles = [];
+  // Four tilted spiral arms matching the 4 language arm colors
