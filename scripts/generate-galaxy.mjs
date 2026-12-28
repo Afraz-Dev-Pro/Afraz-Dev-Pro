@@ -176,7 +176,7 @@ export function buildGalaxySvg(config) {
   <title id="galaxyTitle">@${escapeXml(config.username)} Repo Galaxy</title>
   <desc id="galaxyDesc">${config.totalStars} stars across ${config.totalRepos} repositories and ${formattedContributions} contributions. Language arms: ${config.arms.map((a) => `${a.name} ${a.percent}%`).join(", ")}.</desc>
   <defs>
-    .map((arm, idx) => {
+    <clipPath id="cardClip">
       const y = startY + idx * rowPitch;
       return `  <g>
     <circle cx="58" cy="${y - 4}" r="8.5" fill="${arm.color}" opacity="0.18" />
