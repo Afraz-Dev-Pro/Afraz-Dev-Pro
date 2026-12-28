@@ -86,3 +86,5 @@ export function buildConstellationCosmosSvg(config) {
     const y = Math.max(32, Math.min(286, baseCenterY));
     return { ...day, idx, x, y, z };
   });
+
+  const constellationLines = [];
