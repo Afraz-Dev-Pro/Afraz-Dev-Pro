@@ -173,3 +173,4 @@ export function buildConstellationCosmosSvg(config) {
           const spikeLen = isAnchorStar ? r * 4.3 : r * 3.1;
           nearStars.push(`<path d="${flarePath(sx, sy, spikeLen)}" fill="${coreColor}" opacity="${isAnchorStar ? 0.9 : 0.72}"/>`);
         }
+      }
