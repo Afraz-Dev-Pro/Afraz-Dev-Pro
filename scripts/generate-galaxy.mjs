@@ -188,3 +188,4 @@ function renderArmsLegend(arms) {
 
 function buildSvg() {
   const rng = createRng(20261228);
+  const exclusions = getLabelExclusions(config.featuredRepos);
