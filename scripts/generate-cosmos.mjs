@@ -171,3 +171,4 @@ export function buildConstellationCosmosSvg(config) {
         nearStars.push(`<circle cx="${fmt(sx)}" cy="${fmt(sy)}" r="${fmt(r)}" fill="${coreColor}" opacity="0.98"/>`);
         if (isAnchorStar || rng() > 0.55) {
           const spikeLen = isAnchorStar ? r * 4.3 : r * 3.1;
+          nearStars.push(`<path d="${flarePath(sx, sy, spikeLen)}" fill="${coreColor}" opacity="${isAnchorStar ? 0.9 : 0.72}"/>`);
