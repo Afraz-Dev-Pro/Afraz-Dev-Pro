@@ -288,7 +288,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
     const slot = GALAXY_SLOTS[nextSlot % GALAXY_SLOTS.length];
     result[i] = {
       name: labeledRepos[i].name,
-    totalStars,
+      stars: labeledRepos[i].stargazerCount,
     totalRepos,
     contributionsLastYear,
     longestStreakDays,
