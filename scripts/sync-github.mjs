@@ -127,7 +127,7 @@ export function computeCalendarSummary(weeks) {
   const flatDays = [];
   (weeks || []).forEach((week, weekIdx) => {
     (week.contributionDays || []).forEach((day, idx) => {
-  let bestStart = -1;
+      flatDays.push({
   let bestEnd = -1;
   let runStart = -1;
   let runLen = 0;
