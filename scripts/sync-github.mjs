@@ -17,7 +17,7 @@ const LANGUAGE_PALETTE = {
   Kotlin: "#a855f7",
   PLpgSQL: "#4c8cb5",
   Python: "#38bdf8",
-};
+  Rust: "#f97316",
 
 const GALAXY_SLOTS = [
   { x: 588, y: 206, color: "#facc15", coreColor: "#fefce8", align: "left" },
