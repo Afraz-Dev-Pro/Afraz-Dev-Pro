@@ -231,7 +231,7 @@ export function computeArms(repos, existingArms = []) {
         githubColors.set(name, edge.node.color);
       }
       totalBytes += edge.size;
-    .slice(0, GALAXY_SLOTS.length);
+    }
 
   if (topRepos.length === 0) return existingFeatured;
 
