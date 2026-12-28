@@ -284,3 +284,5 @@ async function main() {
   const currentConfig = JSON.parse(fs.readFileSync(configPath, "utf8"));
   const userData = await fetchGitHubUser(currentConfig.username, token);
   const nextConfig = applyGitHubData(currentConfig, userData);
+
+  fs.writeFileSync(configPath, `${JSON.stringify(nextConfig, null, 2)}\n`, "utf8");
