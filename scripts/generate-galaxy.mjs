@@ -46,3 +46,4 @@ function getLabelExclusions(repos) {
     if (repo.align === "left") {
       return {
         x1: repo.x - 18 - labelLen,
+        x2: repo.x + 12,
