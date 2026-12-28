@@ -8,7 +8,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, "..");
 const configPath = path.join(rootDir, "galaxy.config.json");
 const readmePath = path.join(rootDir, "README.md");
-const LANGUAGE_PALETTE = {
+
   TypeScript: "#3b82f6",
   JavaScript: "#eab308",
   Kotlin: "#a855f7",
