@@ -271,7 +271,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
       ...slot,
     };
   }
-    cursor = user.repositories.pageInfo.endCursor;
+
   }
 
   return {
