@@ -221,7 +221,7 @@ export function computeArms(repos, existingArms = []) {
     .map(([name, size]) => ({
       name,
       percent: Math.round((size / totalBytes) * 100),
-  updated = updated.replace(
+      color: existingColors.get(name) || LANGUAGE_PALETTE[name] || githubColors.get(name) || "#60a5fa",
     /alt="[^"]*Repo Galaxy[^"]*"/,
     `alt="${newAlt}"`
   );
