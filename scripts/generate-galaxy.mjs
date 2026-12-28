@@ -225,7 +225,7 @@ ${spiralParticles}
     <g transform="translate(${GALAXY_CX} ${GALAXY_CY}) rotate(-15)">
       <ellipse cx="0" cy="0" rx="88" ry="34" fill="#4338ca" opacity="0.11" />
       <ellipse cx="0" cy="0" rx="50" ry="20" fill="#6366f1" opacity="0.22" />
-    </radialGradient>
+      <ellipse cx="0" cy="0" rx="26" ry="11" fill="#a5b4fc" opacity="0.28" />
     <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
       <stop offset="30%" stop-color="#c7d2fe" stop-opacity="0.55" />
