@@ -255,7 +255,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
   );
   const labeledRepos = sortedRepos.slice(0, GALAXY_SLOTS.length);
 
-  });
+  if (labeledRepos.length === 0) return existingFeatured;
 
   let nextSlot = 0;
   for (let i = 0; i < topRepos.length; i++) {
