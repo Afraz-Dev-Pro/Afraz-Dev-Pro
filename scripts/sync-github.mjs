@@ -34,3 +34,4 @@ query($login: String!, $cursor: String) {
     followers {
       totalCount
     }
+    contributionsCollection {
