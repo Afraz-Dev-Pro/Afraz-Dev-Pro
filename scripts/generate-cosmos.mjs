@@ -168,3 +168,4 @@ export function buildConstellationCosmosSvg(config) {
         const glowColor = anchor.inStreak ? "#facc15" : rng() > 0.5 ? "#60a5fa" : "#a855f7";
         const coreColor = anchor.inStreak ? "#fefce8" : "#ffffff";
         nearStars.push(`<circle cx="${fmt(sx)}" cy="${fmt(sy)}" r="${fmt(r * 3.3)}" fill="${glowColor}" opacity="0.22"/>`);
+        nearStars.push(`<circle cx="${fmt(sx)}" cy="${fmt(sy)}" r="${fmt(r)}" fill="${coreColor}" opacity="0.98"/>`);
