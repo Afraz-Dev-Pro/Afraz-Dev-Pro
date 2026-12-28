@@ -293,3 +293,4 @@ async function main() {
     const nextReadme = updateReadmeStats(readmeText, nextConfig);
     if (nextReadme !== readmeText) {
       fs.writeFileSync(readmePath, nextReadme, "utf8");
+    }
