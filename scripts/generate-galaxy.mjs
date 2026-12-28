@@ -46,7 +46,7 @@ function generateBackgroundStars(rng, exclusions) {
   const palette = ["#e2e8f0", "#cbd5e1", "#93c5fd", "#c4b5fd", "#fef08a"];
   for (let i = 0; i < 155; i++) {
     const x = 18 + rng() * (WIDTH - 36);
-    if (inExclusions(x, y, exclusions)) continue;
+    const y = 18 + rng() * (HEIGHT - 36);
     const r = 0.55 + rng() * 1.15;
     const opacity = 0.14 + rng() * 0.45;
     const color = palette[Math.floor(rng() * palette.length)];
