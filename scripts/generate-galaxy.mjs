@@ -98,3 +98,4 @@ function generateSpiralArms(rng, exclusions) {
 
   for (const arm of armSpecs) {
     for (let i = 0; i < arm.count; i++) {
+      const progress = Math.pow(rng(), 0.78); // slightly denser closer to core
