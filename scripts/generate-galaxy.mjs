@@ -243,3 +243,5 @@ function buildSvg() {
     <g>
 ${backgroundStars}
     </g>
+
+    <!-- Spiral galaxy dust arms -->
