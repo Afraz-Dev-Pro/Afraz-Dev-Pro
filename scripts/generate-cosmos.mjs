@@ -65,3 +65,4 @@ function resolveCalendarData(config) {
   return synthesizeFallbackCalendar(
     Math.max(1, Number(config.contributionsLastYear) || 1),
     Number(config.longestStreakDays) || 12
+  );
