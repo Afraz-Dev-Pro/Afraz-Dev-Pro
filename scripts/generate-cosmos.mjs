@@ -270,3 +270,4 @@ export function buildDeepSpaceGravitySvg(config) {
     const y = 12 + rng() * (H - 24);
     const r = 0.4 + rng() * 0.95;
     const op = 0.16 + rng() * 0.55;
+    const c = palette[Math.floor(rng() * palette.length)];
