@@ -25,3 +25,4 @@ const GALAXY_SLOTS = [
   { x: 644, y: 324, color: "#e11d48", coreColor: "#ffe4e6", align: "left" },
   { x: 714, y: 214, color: "#ef5b25", coreColor: "#ffedd5", align: "right" },
   { x: 706, y: 278, color: "#a855f7", coreColor: "#f3e8ff", align: "right" },
+];
