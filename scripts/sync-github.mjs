@@ -230,7 +230,7 @@ export function computeArms(repos, existingArms = []) {
 
 export function computeFeaturedRepos(repos, existingFeatured = []) {
   const topRepos = [...repos]
-}
+    .sort((a, b) => b.stargazerCount - a.stargazerCount || a.name.localeCompare(b.name))
 
 async function fetchGitHubUser(login, token) {
   let cursor = null;
