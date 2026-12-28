@@ -172,7 +172,7 @@ export function computeCalendarSummary(weeks) {
     const ym = d.date.slice(0, 7);
     // Fold any 1-4 leading overlap days from a 53-week rolling window into month slot 0
     const mIdx = monthIndexMap.has(ym) ? monthIndexMap.get(ym) : 0;
-    const slot = GALAXY_SLOTS[nextSlot % GALAXY_SLOTS.length];
+    months[mIdx].count += d.count;
     result[i] = {
       name: topRepos[i].name,
       stars: topRepos[i].stargazerCount,
