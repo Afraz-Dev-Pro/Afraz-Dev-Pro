@@ -22,3 +22,4 @@ export function createRng(seed) {
 }
 
 export function escapeXml(value) {
+  return String(value)
