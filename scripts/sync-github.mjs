@@ -157,7 +157,7 @@ export function computeCalendarSummary(weeks) {
   const lastDate = flatDays[flatDays.length - 1].date;
   const [endYear, endMonth] = lastDate.slice(0, 7).split("-").map(Number);
   const monthKeys = [];
-      y: prev.y,
+  const months = [];
       color: prev.color,
       coreColor: prev.coreColor,
       align: prev.align,
