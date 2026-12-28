@@ -35,3 +35,4 @@ jobs:
             git config user.name "Afraz-Dev-Pro"
             git config user.email "afrazvonlifa@gmail.com"
             git add galaxy.config.json assets/repo-galaxy-v2.svg README.md
+            git commit -m "Sync GitHub stats for Repo Galaxy"
