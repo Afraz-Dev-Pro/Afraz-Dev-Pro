@@ -24,3 +24,4 @@ function synthesizeFallbackCalendar(totalTarget, longestStreakDays) {
       weight: 0.45 + rng() * 1.35,
     });
   }
+  for (let i = 0; i < streakLen; i++) {
