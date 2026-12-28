@@ -192,3 +192,4 @@ export function applyGitHubData(config, userData) {
   const longestStreakDays = calendar?.weeks
     ? computeLongestStreak(calendar.weeks)
     : config.longestStreakDays;
+  const followers = userData.followers?.totalCount ?? config.followers;
