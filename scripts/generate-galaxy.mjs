@@ -123,7 +123,7 @@ function renderFeaturedRepos(repos) {
       const outerR = coreR * (hasStars ? 4.4 : 3.6);
       const gradId = `starHalo${idx}`;
 
-      const anchor = isLeft ? "end" : "start";
+      const isLeft = repo.align === "left";
       const textY = repo.y + 4.5;
 
       return `  <g>
