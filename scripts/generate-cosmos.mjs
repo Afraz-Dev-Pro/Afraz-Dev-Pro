@@ -290,3 +290,4 @@ export function buildDeepSpaceGravitySvg(config) {
           <stop offset="28%" stop-color="${p.color}" stop-opacity="0.65"/>
           <stop offset="68%" stop-color="${p.color}" stop-opacity="0.14"/>
           <stop offset="100%" stop-color="${OBSIDIAN_THEME.bgStart}" stop-opacity="0"/>
+        </radialGradient>
