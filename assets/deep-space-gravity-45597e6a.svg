@@ -28,3 +28,4 @@
     </linearGradient>
   </defs>
   <g clip-path="url(#clipAC)">
+    <rect width="960" height="270" fill="url(#bgAC)"/>
