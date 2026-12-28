@@ -232,3 +232,4 @@ async function fetchGitHubUser(login, token) {
   while (true) {
     const res = await fetch("https://api.github.com/graphql", {
       method: "POST",
+      headers: {
