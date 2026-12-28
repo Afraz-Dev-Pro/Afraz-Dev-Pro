@@ -262,7 +262,7 @@ export function generateGalaxy(providedConfig = null) {
       `src="./${relPath}"`
     );
     if (nextReadme !== readmeText) {
-    <!-- Secondary public repositories -->
+      fs.writeFileSync(readmePath, nextReadme, "utf8");
     <g>
 ${minorRepos}
     </g>
