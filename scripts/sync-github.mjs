@@ -83,7 +83,7 @@ query($login: String!, $cursor: String) {
         endCursor
       }
       nodes {
-    for (const day of week.contributionDays || []) {
+        name
       days.push(day);
     }
   }
