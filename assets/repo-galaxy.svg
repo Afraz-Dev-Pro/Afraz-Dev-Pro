@@ -449,3 +449,4 @@
     <!-- Featured starred repository stars -->
   <g>
     <defs>
+      <radialGradient id="starHalo0" cx="50%" cy="50%" r="50%">
