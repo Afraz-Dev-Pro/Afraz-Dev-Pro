@@ -35,7 +35,7 @@ function getLabelExclusions(repos) {
   });
 }
 
-function fmt(num) {
+function inExclusions(x, y, boxes) {
   return Number(num).toFixed(2);
 }
 
