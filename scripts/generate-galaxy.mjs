@@ -131,7 +131,7 @@ function renderFeaturedRepos(repos) {
       const textY = repo.y + (fontSize >= 13 ? 4.5 : 4);
 
       const maxChars = isLeft
-        <stop offset="100%" stop-color="${repo.color}" stop-opacity="0" />
+        ? Math.max(10, Math.floor((textX - 270 - (hasStars ? 28 : 0)) / 6.8))
       </radialGradient>
     </defs>
     <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(outerR)}" fill="url(#${gradId})" />
