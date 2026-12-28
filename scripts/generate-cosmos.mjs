@@ -157,3 +157,4 @@ export function buildConstellationCosmosSvg(config) {
         farStars.push(`<circle cx="${fmt(sx)}" cy="${fmt(sy)}" r="${fmt(r)}" fill="${col}" opacity="${fmt(op)}"/>`);
       } else if (layerRoll < 0.96) {
         const r = 0.78 + rng() * 0.62;
+        const op = 0.62 + rng() * 0.36;
