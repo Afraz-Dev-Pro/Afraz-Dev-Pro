@@ -216,3 +216,4 @@ export function updateReadmeStats(readmeText, config) {
   let updated = readmeText.replace(
     /alt="[^"]*Repo Galaxy[^"]*"/,
     `alt="${newAlt}"`
+  );
