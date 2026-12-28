@@ -378,6 +378,7 @@ async function fetchGitHubUser(login, token) {
       throw new Error(`GitHub GraphQL HTTP ${res.status}: ${await res.text()}`);
     }
 
+    const payload = await res.json();
   );
 }
 
