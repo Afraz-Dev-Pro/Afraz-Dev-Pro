@@ -178,3 +178,4 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
       stars: topRepos[i].stargazerCount,
       ...slot,
     };
+  }
