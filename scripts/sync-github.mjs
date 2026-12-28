@@ -373,6 +373,7 @@ async function fetchGitHubUser(login, token) {
         variables: { login, cursor },
       }),
     });
+
   );
 }
 
