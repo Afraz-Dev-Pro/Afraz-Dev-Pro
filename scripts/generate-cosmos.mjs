@@ -121,3 +121,5 @@ export function buildConstellationCosmosSvg(config) {
   const midStars = [];
   const nearStars = [];
   let totalStars = 0;
+
+  const farColors = ["#e2e8f0", "#cbd5e1", "#bfdbfe", "#ddd6fe"];
