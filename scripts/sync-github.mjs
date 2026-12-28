@@ -77,7 +77,7 @@ query($login: String!, $cursor: String) {
       privacy: PUBLIC
       orderBy: { field: STARGAZERS, direction: DESC }
     ) {
-}
+      totalCount
 `;
 
 export function computeLongestStreak(weeks) {
