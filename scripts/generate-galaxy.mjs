@@ -302,7 +302,6 @@ export function generateGalaxy() {
     }
   }
   fs.writeFileSync(targetPath, svgContent, "utf8");
-
   return relPath;
 }
 
