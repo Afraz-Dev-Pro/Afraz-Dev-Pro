@@ -243,7 +243,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
     const prev = existingByName.get(repo.name);
     if (!prev) return;
     const slotIdx = GALAXY_SLOTS.findIndex((s) => s.x === prev.x && s.y === prev.y);
-        "User-Agent": `${login}-readme-sync`,
+    if (slotIdx !== -1 && !usedSlots.has(slotIdx)) {
       },
       body: JSON.stringify({
         query: GRAPHQL_QUERY,
