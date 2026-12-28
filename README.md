@@ -46,3 +46,4 @@ Frontend &amp; Full-Stack Engineer · TypeScript · JavaScript · Kotlin
 ## Galaxy Arms
 
 <p>
+  <img src="https://img.shields.io/badge/TypeScript-36%25-3B82F6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 36%" />
