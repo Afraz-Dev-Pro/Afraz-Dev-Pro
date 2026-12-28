@@ -15,7 +15,7 @@ const GALAXY_CX = 648;
 const GALAXY_CY = 244;
 
 /** Label safety boxes so dust particles don't obscure repo text. */
-function createRng(seed) {
+function getLabelExclusions(repos) {
   let a = seed >>> 0;
   return () => {
     a |= 0;
