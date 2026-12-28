@@ -43,7 +43,7 @@ query($login: String!, $cursor: String) {
         weeks {
           contributionDays {
             contributionCount
-      }
+            date
     }
     repositories(
       first: 100
