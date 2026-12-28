@@ -190,3 +190,4 @@ function buildSvg() {
   const rng = createRng(20261228);
   const exclusions = getLabelExclusions(config.featuredRepos);
   const backgroundStars = generateBackgroundStars(rng, exclusions);
+  const spiralParticles = generateSpiralArms(rng, exclusions);
