@@ -132,3 +132,4 @@ export function computeArms(repos, existingArms = []) {
     .filter((arm) => arm.percent > 0);
 
   return ranked.length > 0 ? ranked : existingArms;
+}
