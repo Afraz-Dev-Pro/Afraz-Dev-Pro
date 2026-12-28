@@ -99,7 +99,7 @@ query($login: String!, $cursor: String) {
     }
   }
 }
-  return longest;
+`;
 }
 
 export function computeCalendarSummary(weeks) {
