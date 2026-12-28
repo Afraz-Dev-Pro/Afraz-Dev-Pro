@@ -312,6 +312,7 @@ export function applyGitHubData(config, userData) {
   const followers = userData.followers?.totalCount ?? config.followers;
 
   const next = {
+    ...config,
   };
 
   if (calendarSummary) {
