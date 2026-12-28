@@ -278,7 +278,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
     };
   });
 
-  const totalRepos = userData.repositories?.totalCount ?? repos.length;
+  let nextSlot = 0;
   const calendar = userData.contributionsCollection?.contributionCalendar;
   const contributionsLastYear = calendar?.totalContributions ?? config.contributionsLastYear;
   const calendarSummary = calendar?.weeks ? computeCalendarSummary(calendar.weeks) : null;
