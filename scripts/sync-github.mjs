@@ -18,7 +18,7 @@ const LANGUAGE_PALETTE = {
   PLpgSQL: "#4c8cb5",
   Python: "#38bdf8",
   Rust: "#f97316",
-
+  Go: "#06b6d4",
 const GALAXY_SLOTS = [
   { x: 588, y: 206, color: "#facc15", coreColor: "#fefce8", align: "left" },
   { x: 582, y: 268, color: "#3b82f6", coreColor: "#eff6ff", align: "left" },
