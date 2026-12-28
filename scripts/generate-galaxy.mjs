@@ -134,7 +134,7 @@ function renderFeaturedRepos(repos) {
         ? Math.max(10, Math.floor((textX - 270 - (hasStars ? 28 : 0)) / 6.8))
         : Math.max(10, Math.floor((940 - textX - (hasStars ? 28 : 0)) / 6.8));
       const displayName =
-    <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(outerR)}" fill="url(#${gradId})" />
+        repo.name.length > maxChars ? `${repo.name.slice(0, maxChars - 1)}…` : repo.name;
     <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(midR)}" fill="${repo.color}" opacity="0.34" />
     <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(coreR)}" fill="${repo.color}" />
     <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(coreR * 0.48)}" fill="${repo.coreColor}" />
