@@ -21,3 +21,4 @@ function synthesizeFallbackCalendar(totalTarget, longestStreakDays) {
       week: Math.max(0.5, Math.min(46.5, m * 4.33 + rng() * 3.8)),
       day: Math.floor(rng() * 7),
       inStreak: false,
+      weight: 0.45 + rng() * 1.35,
