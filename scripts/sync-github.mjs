@@ -62,7 +62,7 @@ query($login: String!, $cursor: String) {
       contributionCalendar {
         totalContributions
         weeks {
-        name
+          contributionDays {
         stargazerCount
         isFork
         languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
