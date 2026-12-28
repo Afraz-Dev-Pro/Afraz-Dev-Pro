@@ -254,3 +254,4 @@ async function fetchGitHubUser(login, token) {
 
     const user = payload.data?.user;
     if (!user) {
+      throw new Error(`GitHub user '${login}' not found`);
