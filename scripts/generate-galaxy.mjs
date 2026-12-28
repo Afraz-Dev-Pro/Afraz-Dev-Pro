@@ -208,7 +208,7 @@ export function buildGalaxySvg(config) {
   </defs>
 
   <g clip-path="url(#cardClip)">
-      <stop offset="50%" stop-color="#0d142c" />
+    <rect x="0" y="0" width="${WIDTH}" height="${HEIGHT}" fill="url(#bgGrad)" />
       <stop offset="100%" stop-color="#080d1e" />
     </linearGradient>
     <radialGradient id="nebulaBlue" cx="50%" cy="50%" r="50%">
