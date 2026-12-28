@@ -50,7 +50,7 @@ query($login: String!, $cursor: String) {
       }
     }
     repositories(
-      orderBy: { field: STARGAZERS, direction: DESC }
+      first: 100
     ) {
       totalCount
       pageInfo {
