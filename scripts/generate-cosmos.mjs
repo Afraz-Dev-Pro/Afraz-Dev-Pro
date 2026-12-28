@@ -305,3 +305,4 @@ export function buildDeepSpaceGravitySvg(config) {
         <ellipse cx="0" cy="0" rx="22" ry="7" fill="none" stroke="${p.color}" stroke-width="0.9" opacity="0.32"/>
       </g>
       <circle cx="${p.x}" cy="${p.y}" r="30" fill="url(#pg${idx})"/>
+      <circle cx="${p.x}" cy="${p.y}" r="5.5" fill="${p.core}"/>
