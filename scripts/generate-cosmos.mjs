@@ -273,3 +273,5 @@ export function buildDeepSpaceGravitySvg(config) {
     const c = palette[Math.floor(rng() * palette.length)];
     stars.push(`<circle cx="${fmt(x)}" cy="${fmt(y)}" r="${fmt(r)}" fill="${c}" opacity="${fmt(op)}"/>`);
   }
+
+  const pulsars = [
