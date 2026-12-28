@@ -88,3 +88,4 @@ function generateSpiralArms(rng, exclusions) {
   const armSpecs = [
     { baseAngle: 2.85, color: "#3b82f6", count: 95, maxR: 270, turns: 1.15 }, // TypeScript (blue sweep)
     { baseAngle: -0.35, color: "#eab308", count: 85, maxR: 260, turns: 1.18 }, // JavaScript (yellow upper arc)
+    { baseAngle: 1.25, color: "#a855f7", count: 78, maxR: 255, turns: 1.16 }, // Kotlin (purple sweep)
