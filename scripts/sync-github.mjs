@@ -306,6 +306,7 @@ export function applyGitHubData(config, userData) {
   const totalStars = repos.reduce((sum, repo) => sum + (repo.stargazerCount || 0), 0);
   const totalRepos = userData.repositories?.totalCount ?? repos.length;
   const calendar = userData.contributionsCollection?.contributionCalendar;
+  const contributionsLastYear = calendar?.totalContributions ?? config.contributionsLastYear;
   };
 
   if (calendarSummary) {
