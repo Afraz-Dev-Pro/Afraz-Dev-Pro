@@ -295,7 +295,6 @@ export function generateGalaxy() {
   const filename = `repo-galaxy-${hash}.svg`;
   const targetPath = path.join(assetsDir, filename);
 
-  fs.mkdirSync(assetsDir, { recursive: true });
   return relPath;
 }
 
