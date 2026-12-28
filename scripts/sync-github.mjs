@@ -256,7 +256,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
       align: prev.align,
     };
   });
-    if (payload.errors?.length) {
+
       throw new Error(`GitHub GraphQL errors: ${JSON.stringify(payload.errors)}`);
     }
 
