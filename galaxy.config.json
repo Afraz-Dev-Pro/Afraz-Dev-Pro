@@ -4,7 +4,7 @@
   "tagline": "Frontend or full-stack engineer",
   "totalStars": 18,
   "totalRepos": 12,
-  "contributionsLastYear": 2929,
+  "contributionsLastYear": 3930,
   "longestStreakDays": 12,
   "followers": 5,
   "arms": [
@@ -15,7 +15,7 @@
     },
     {
       "name": "JavaScript",
-      "percent": 32,
+      "percent": 33,
       "color": "#eab308"
     },
     {
@@ -107,5 +107,282 @@
       "color": "#a855f7",
       "r": 2.1
     }
-  ]
+  ],
+  "calendar": {
+    "months": [
+      {
+        "name": "JAN",
+        "count": 0
+      },
+      {
+        "name": "FEB",
+        "count": 0
+      },
+      {
+        "name": "MAR",
+        "count": 0
+      },
+      {
+        "name": "APR",
+        "count": 0
+      },
+      {
+        "name": "MAY",
+        "count": 0
+      },
+      {
+        "name": "JUN",
+        "count": 0
+      },
+      {
+        "name": "JUL",
+        "count": 0
+      },
+      {
+        "name": "AUG",
+        "count": 7
+      },
+      {
+        "name": "SEP",
+        "count": 0
+      },
+      {
+        "name": "OCT",
+        "count": 2
+      },
+      {
+        "name": "NOV",
+        "count": 410
+      },
+      {
+        "name": "DEC",
+        "count": 3511
+      }
+    ],
+    "activeDays": [
+      {
+        "week": 34,
+        "day": 6,
+        "count": 7,
+        "inStreak": false
+      },
+      {
+        "week": 41,
+        "day": 5,
+        "count": 2,
+        "inStreak": false
+      },
+      {
+        "week": 44,
+        "day": 1,
+        "count": 4,
+        "inStreak": false
+      },
+      {
+        "week": 44,
+        "day": 6,
+        "count": 15,
+        "inStreak": false
+      },
+      {
+        "week": 45,
+        "day": 0,
+        "count": 5,
+        "inStreak": false
+      },
+      {
+        "week": 45,
+        "day": 4,
+        "count": 1,
+        "inStreak": false
+      },
+      {
+        "week": 45,
+        "day": 5,
+        "count": 36,
+        "inStreak": false
+      },
+      {
+        "week": 46,
+        "day": 0,
+        "count": 15,
+        "inStreak": false
+      },
+      {
+        "week": 46,
+        "day": 6,
+        "count": 17,
+        "inStreak": false
+      },
+      {
+        "week": 47,
+        "day": 0,
+        "count": 96,
+        "inStreak": false
+      },
+      {
+        "week": 47,
+        "day": 2,
+        "count": 40,
+        "inStreak": true
+      },
+      {
+        "week": 47,
+        "day": 3,
+        "count": 9,
+        "inStreak": true
+      },
+      {
+        "week": 47,
+        "day": 4,
+        "count": 2,
+        "inStreak": true
+      },
+      {
+        "week": 47,
+        "day": 5,
+        "count": 70,
+        "inStreak": true
+      },
+      {
+        "week": 47,
+        "day": 6,
+        "count": 11,
+        "inStreak": true
+      },
+      {
+        "week": 48,
+        "day": 0,
+        "count": 78,
+        "inStreak": true
+      },
+      {
+        "week": 48,
+        "day": 1,
+        "count": 11,
+        "inStreak": true
+      },
+      {
+        "week": 48,
+        "day": 2,
+        "count": 224,
+        "inStreak": true
+      },
+      {
+        "week": 48,
+        "day": 3,
+        "count": 54,
+        "inStreak": true
+      },
+      {
+        "week": 48,
+        "day": 4,
+        "count": 8,
+        "inStreak": true
+      },
+      {
+        "week": 48,
+        "day": 5,
+        "count": 5,
+        "inStreak": true
+      },
+      {
+        "week": 48,
+        "day": 6,
+        "count": 86,
+        "inStreak": true
+      },
+      {
+        "week": 49,
+        "day": 1,
+        "count": 53,
+        "inStreak": false
+      },
+      {
+        "week": 49,
+        "day": 2,
+        "count": 376,
+        "inStreak": false
+      },
+      {
+        "week": 49,
+        "day": 3,
+        "count": 37,
+        "inStreak": false
+      },
+      {
+        "week": 49,
+        "day": 4,
+        "count": 7,
+        "inStreak": false
+      },
+      {
+        "week": 49,
+        "day": 5,
+        "count": 3,
+        "inStreak": false
+      },
+      {
+        "week": 49,
+        "day": 6,
+        "count": 4,
+        "inStreak": false
+      },
+      {
+        "week": 50,
+        "day": 0,
+        "count": 5,
+        "inStreak": false
+      },
+      {
+        "week": 50,
+        "day": 1,
+        "count": 5,
+        "inStreak": false
+      },
+      {
+        "week": 50,
+        "day": 2,
+        "count": 3,
+        "inStreak": false
+      },
+      {
+        "week": 50,
+        "day": 6,
+        "count": 2,
+        "inStreak": false
+      },
+      {
+        "week": 51,
+        "day": 0,
+        "count": 2,
+        "inStreak": false
+      },
+      {
+        "week": 51,
+        "day": 5,
+        "count": 85,
+        "inStreak": false
+      },
+      {
+        "week": 51,
+        "day": 6,
+        "count": 15,
+        "inStreak": false
+      },
+      {
+        "week": 52,
+        "day": 0,
+        "count": 257,
+        "inStreak": false
+      },
+      {
+        "week": 52,
+        "day": 1,
+        "count": 2280,
+        "inStreak": false
+      }
+    ],
+    "activeNights": 37
+  }
 }
