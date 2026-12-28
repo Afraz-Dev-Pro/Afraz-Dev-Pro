@@ -117,7 +117,7 @@ function renderFeaturedRepos(repos) {
   return repos
     .map((repo, idx) => {
       const hasStars = (repo.stars || 0) > 0;
-      const midR = coreR * 2.15;
+      const starScale = hasStars ? Math.sqrt(repo.stars) : 0;
       const outerR = coreR * 4.4;
       const gradId = `starHalo${idx}`;
 
