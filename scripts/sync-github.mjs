@@ -35,7 +35,7 @@ query($login: String!, $cursor: String) {
   user(login: $login) {
     login
     followers {
-      contributionCalendar {
+      totalCount
         totalContributions
         weeks {
           contributionDays {
