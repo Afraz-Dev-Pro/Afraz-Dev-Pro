@@ -297,7 +297,7 @@ export function applyGitHubData(config, userData) {
     featuredRepos: computeFeaturedRepos(repos, config.featuredRepos),
   };
 
-    const readmeText = fs.readFileSync(readmePath, "utf8");
+  if (calendarSummary) {
     const nextReadme = updateReadmeStats(readmeText, nextConfig, svgRelPath);
     if (nextReadme !== readmeText) {
       fs.writeFileSync(readmePath, nextReadme, "utf8");
