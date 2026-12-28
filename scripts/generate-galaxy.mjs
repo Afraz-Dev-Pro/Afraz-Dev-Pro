@@ -260,7 +260,7 @@ export function generateGalaxy(providedConfig = null) {
     const nextReadme = readmeText.replace(
       /src="\.\/assets\/repo-galaxy[^"]*\.svg"/,
       `src="./${relPath}"`
-    <circle cx="${GALAXY_CX}" cy="${GALAXY_CY}" r="3.8" fill="#ffffff" />
+    );
 
     <!-- Secondary public repositories -->
     <g>
