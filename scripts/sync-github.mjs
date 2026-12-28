@@ -100,7 +100,7 @@ query($login: String!, $cursor: String) {
   }
 }
 `;
-}
+
 
 export function computeCalendarSummary(weeks) {
   const flatDays = [];
