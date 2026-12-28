@@ -124,7 +124,7 @@ export function computeCalendarSummary(weeks) {
       activeNights: 0,
     };
   }
-    .map(([name, size]) => ({
+
       name,
       percent: Math.round((size / totalBytes) * 100),
       color: existingColors.get(name) || LANGUAGE_PALETTE[name] || githubColors.get(name) || "#60a5fa",
