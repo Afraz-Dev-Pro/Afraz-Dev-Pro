@@ -237,3 +237,4 @@ export function buildConstellationCosmosSvg(config) {
     <rect width="${W}" height="${H}" fill="url(#nebulaC)"/>
 
     <g>${farStars.join("")}</g>
+    <g>
