@@ -306,3 +306,4 @@ export function buildDeepSpaceGravitySvg(config) {
       </g>
       <circle cx="${p.x}" cy="${p.y}" r="30" fill="url(#pg${idx})"/>
       <circle cx="${p.x}" cy="${p.y}" r="5.5" fill="${p.core}"/>
+      <path d="${flarePath(p.x, p.y, 16)}" fill="${p.core}" opacity="0.88"/>
