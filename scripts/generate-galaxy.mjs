@@ -132,7 +132,7 @@ function renderFeaturedRepos(repos) {
         <stop offset="0%" stop-color="${repo.color}" stop-opacity="0.72" />
         <stop offset="45%" stop-color="${repo.color}" stop-opacity="0.24" />
         <stop offset="100%" stop-color="${repo.color}" stop-opacity="0" />
-        `    <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(repo.r * 0.45)}" fill="#ffffff" opacity="0.85" />`,
+      </radialGradient>
       ].join("\n");
     })
     .join("\n");
