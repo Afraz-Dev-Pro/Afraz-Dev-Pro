@@ -96,7 +96,7 @@ function generateSpiralArms(rng, exclusions, arms) {
       );
     }
   }
-  const sinT = Math.sin(tilt);
+  return particles.join("\n");
 
   for (const arm of armSpecs) {
     for (let i = 0; i < arm.count; i++) {
