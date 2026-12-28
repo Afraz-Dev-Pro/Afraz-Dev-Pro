@@ -151,3 +151,4 @@ export function buildConstellationCosmosSvg(config) {
       sy = Math.max(10, Math.min(H - 12, sy));
 
       if (layerRoll < 0.60) {
+        const r = 0.42 + rng() * 0.45;
