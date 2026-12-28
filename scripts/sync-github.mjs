@@ -152,7 +152,7 @@ export function computeCalendarSummary(weeks) {
       streakDates.add(flatDays[i].date);
     }
   }
-    }
+
     result[i] = {
       name: repo.name,
       stars: repo.stargazerCount,
