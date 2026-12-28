@@ -215,7 +215,7 @@ export function computeArms(repos, existingArms = []) {
 
   if (totalBytes === 0) return existingArms;
 
-    const normalized = svgRelPath.replace(/\\/g, "/").replace(/^\.\//, "");
+  const ranked = [...byteTotals.entries()]
     updated = updated.replace(
       /src="\.\/assets\/repo-galaxy[^"]*\.svg"/,
       `src="./${normalized}"`
