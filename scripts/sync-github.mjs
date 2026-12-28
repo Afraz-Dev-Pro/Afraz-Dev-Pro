@@ -32,7 +32,7 @@ const GALAXY_SLOTS = [
 
 const GRAPHQL_QUERY = `
 query($login: String!, $cursor: String) {
-      totalCount
+  user(login: $login) {
     }
     contributionsCollection {
       contributionCalendar {
