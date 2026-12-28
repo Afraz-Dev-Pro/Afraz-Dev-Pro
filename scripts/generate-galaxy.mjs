@@ -112,3 +112,5 @@ function generateSpiralArms(rng, exclusions) {
 
       if (x < 260 || x > WIDTH - 16 || y < 16 || y > HEIGHT - 16) continue;
       if (inExclusions(x, y, exclusions)) continue;
+
+      const r = 0.75 + (1 - progress * 0.45) * (0.7 + rng() * 1.15);
