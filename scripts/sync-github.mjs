@@ -42,7 +42,7 @@ const GALAXY_SLOTS = [
   { x: 728, y: 434, color: "#fde047", coreColor: "#fefce8", align: "right" },
   { x: 664, y: 134, color: "#c084fc", coreColor: "#f5f3ff", align: "left" },
 ];
-            contributionCount
+
             date
             weekday
           }
