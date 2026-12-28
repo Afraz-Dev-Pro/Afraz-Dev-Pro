@@ -60,3 +60,4 @@ function resolveCalendarData(config) {
       activeDays: cal.activeDays,
       months: cal.months,
       activeNights: cal.activeNights ?? cal.activeDays.length,
+    };
