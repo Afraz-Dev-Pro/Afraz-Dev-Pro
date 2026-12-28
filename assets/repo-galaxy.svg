@@ -532,3 +532,4 @@
     <text x="52" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.4" fill="#7c8eb6">REPO GALAXY</text>
     <text x="52" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="-0.6" fill="#f8fafc">@afraz-dev-pro</text>
     <text x="52" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#cbd5e1">14 stars &#183; 10 repositories</text>
+    <text x="52" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#7889ae">Each star is a repository, sized by its stars.</text>
