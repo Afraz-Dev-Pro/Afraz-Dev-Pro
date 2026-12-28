@@ -296,6 +296,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
   return result;
 }
 
+export function computeMinorRepos(repos) {
   };
 
   if (calendarSummary) {
