@@ -241,7 +241,7 @@ export function computeArms(repos, existingArms = []) {
     .slice(0, 4)
     .map(([name, size]) => ({
       name,
-    if (!prev) return;
+      percent: Math.round((size / totalBytes) * 100),
     const slotIdx = GALAXY_SLOTS.findIndex((s) => s.x === prev.x && s.y === prev.y);
     if (slotIdx !== -1 && !usedSlots.has(slotIdx)) {
       usedSlots.add(slotIdx);
