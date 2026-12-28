@@ -234,3 +234,4 @@ export function buildConstellationCosmosSvg(config) {
     <rect width="${W}" height="${H}" fill="url(#obsidianBg)"/>
     <rect width="${W}" height="${H}" fill="url(#nebulaA)"/>
     <rect width="${W}" height="${H}" fill="url(#nebulaB)"/>
+    <rect width="${W}" height="${H}" fill="url(#nebulaC)"/>
