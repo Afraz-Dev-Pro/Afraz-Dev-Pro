@@ -189,7 +189,7 @@ export function computeCalendarSummary(weeks) {
     months,
     activeDays,
     activeNights: activeDays.length,
-  const longestStreakDays = calendar?.weeks
+  };
     ? computeLongestStreak(calendar.weeks)
     : config.longestStreakDays;
   const followers = userData.followers?.totalCount ?? config.followers;
