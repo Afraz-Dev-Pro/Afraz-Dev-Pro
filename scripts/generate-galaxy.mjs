@@ -142,7 +142,7 @@ function renderFeaturedRepos(repos) {
       <tspan fill="#f1f5f9">${escapeXml(repo.name)}</tspan><tspan fill="#7c8eb6" font-weight="500">  &#9733; ${repo.stars}</tspan>
     </text>
   </g>`;
-      const coreR = 2.6 + starScale * 1.45;
+    })
       const midR = coreR * 2.15;
       const outerR = coreR * 4.4;
       const gradId = `starHalo${idx}`;
