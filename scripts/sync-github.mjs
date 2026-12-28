@@ -60,7 +60,7 @@ query($login: String!, $cursor: String) {
       pageInfo {
         hasNextPage
         endCursor
-        isFork
+      }
         languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
           edges {
             size
