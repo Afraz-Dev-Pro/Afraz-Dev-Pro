@@ -126,3 +126,4 @@
       <circle cx="664" cy="112" r="38" fill="none" stroke="#eab308" stroke-width="0.65" stroke-dasharray="1 6" opacity="0.3"/>
       <g transform="translate(664 112) rotate(-24)">
         <rect x="-1.4" y="-44" width="2.8" height="88" rx="1.4" fill="url(#jet2)"/>
+        <ellipse cx="0" cy="0" rx="22" ry="7" fill="none" stroke="#fb923c" stroke-width="0.9" opacity="0.32"/>
