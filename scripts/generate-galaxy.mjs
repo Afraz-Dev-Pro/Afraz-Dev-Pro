@@ -110,7 +110,7 @@ function renderMinorRepos(minorRepos) {
       ].join("\n");
     })
     .join("\n");
-      const y = GALAXY_CY + (lx * sinT + ly * cosT);
+}
 
       if (x < 260 || x > WIDTH - 16 || y < 16 || y > HEIGHT - 16) continue;
       if (inExclusions(x, y, exclusions)) continue;
