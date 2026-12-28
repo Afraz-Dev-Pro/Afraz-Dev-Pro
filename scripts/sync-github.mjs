@@ -248,7 +248,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
     }
     result[i] = {
       name: repo.name,
-      }),
+      stars: repo.stargazerCount,
     });
 
     if (!res.ok) {
