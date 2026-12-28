@@ -268,7 +268,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
     if (slotIdx === -1 || usedSlots.has(slotIdx)) return;
     usedSlots.add(slotIdx);
     result[i] = {
-      ...slot,
+      name: repo.name,
     };
   }
 
