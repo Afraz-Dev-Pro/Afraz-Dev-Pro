@@ -136,7 +136,7 @@ export function computeCalendarSummary(weeks) {
     if (flatDays[i].count > 0) {
       if (runLen === 0) runStart = i;
       runLen += 1;
-    .sort((a, b) => b.stargazerCount - a.stargazerCount || a.name.localeCompare(b.name))
+      if (runLen >= longest) {
     .slice(0, GALAXY_SLOTS.length);
 
   if (topRepos.length === 0) return existingFeatured;
