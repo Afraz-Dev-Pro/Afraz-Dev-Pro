@@ -380,3 +380,4 @@ export function generateCosmosCards(providedConfig = null) {
   const cosmosRelPath = writeHashedSvg(assetsDir, "constellation-cosmos", buildConstellationCosmosSvg(config));
   const gravityRelPath = writeHashedSvg(assetsDir, "deep-space-gravity", buildDeepSpaceGravitySvg(config));
   return { cosmosRelPath, gravityRelPath };
+}
