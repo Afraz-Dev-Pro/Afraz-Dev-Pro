@@ -193,3 +193,4 @@ function buildSvg() {
   const spiralParticles = generateSpiralArms(rng, exclusions);
   const minorRepos = renderMinorRepos(config.minorRepos || []);
   const featuredRepos = renderFeaturedRepos(config.featuredRepos);
+  const armsLegend = renderArmsLegend(config.arms);
