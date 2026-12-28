@@ -353,6 +353,7 @@ export function updateReadmeStats(readmeText, config, svgPaths = null) {
     newStatsLine
   );
   return updated;
+}
   );
 }
 
