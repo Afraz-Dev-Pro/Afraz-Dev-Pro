@@ -42,3 +42,4 @@ function fmt(num) {
 /** Label safety boxes so dust particles don't obscure repo text. */
 function getLabelExclusions(repos) {
   return repos.map((repo) => {
+    const labelLen = repo.name.length * 7.6 + 34;
