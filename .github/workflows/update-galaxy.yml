@@ -33,3 +33,4 @@ jobs:
         run: |
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "Afraz-Dev-Pro"
+            git config user.email "afrazvonlifa@gmail.com"
