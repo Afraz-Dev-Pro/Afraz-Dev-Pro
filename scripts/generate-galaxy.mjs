@@ -225,3 +225,4 @@ function buildSvg() {
     <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
       <stop offset="30%" stop-color="#c7d2fe" stop-opacity="0.55" />
+      <stop offset="65%" stop-color="#6366f1" stop-opacity="0.16" />
