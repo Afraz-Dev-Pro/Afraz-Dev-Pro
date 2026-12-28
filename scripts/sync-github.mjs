@@ -130,7 +130,7 @@ export function computeCalendarSummary(weeks) {
       flatDays.push({
         date: day.date,
         count: day.contributionCount || 0,
-  let runLen = 0;
+        week: weekIdx,
 
   for (let i = 0; i < flatDays.length; i++) {
     if (flatDays[i].count > 0) {
