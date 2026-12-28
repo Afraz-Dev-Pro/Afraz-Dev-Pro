@@ -3,3 +3,4 @@
   <desc id="cosmosDesc">2,929 contributions rendered as 2929 3D stars across 37 active nights.</desc>
   <defs>
     <clipPath id="clipCosmos"><rect width="960" height="460" rx="18"/></clipPath>
+    <linearGradient id="obsidianBg" x1="0%" y1="0%" x2="100%" y2="100%">
