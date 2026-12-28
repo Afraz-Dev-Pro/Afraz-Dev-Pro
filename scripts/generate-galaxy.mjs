@@ -296,7 +296,6 @@ export function generateGalaxy() {
   const targetPath = path.join(assetsDir, filename);
 
   fs.mkdirSync(assetsDir, { recursive: true });
-  for (const entry of fs.readdirSync(assetsDir)) {
   return relPath;
 }
 
