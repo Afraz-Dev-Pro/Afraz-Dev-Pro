@@ -122,3 +122,5 @@ function generateSpiralArms(rng, exclusions) {
   }
   return particles.join("\n");
 }
+
+function renderMinorRepos(minorRepos) {
