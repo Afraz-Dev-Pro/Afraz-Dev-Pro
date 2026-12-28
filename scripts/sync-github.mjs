@@ -290,7 +290,7 @@ export function applyGitHubData(config, userData) {
     username: userData.login || config.username,
     totalStars,
     totalRepos,
-  const userData = await fetchGitHubUser(currentConfig.username, token);
+    contributionsLastYear,
   const nextConfig = applyGitHubData(currentConfig, userData);
 
   fs.writeFileSync(configPath, `${JSON.stringify(nextConfig, null, 2)}\n`, "utf8");
