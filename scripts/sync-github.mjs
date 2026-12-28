@@ -274,7 +274,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
 
   return result;
 }
-  return {
+
     ...userSummary,
     repositories: {
       totalCount: userSummary.repositories.totalCount,
