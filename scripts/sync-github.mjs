@@ -92,7 +92,7 @@ query($login: String!, $cursor: String) {
             node {
               name
               color
-    if (day.contributionCount > 0) {
+            }
       current += 1;
       if (current > longest) longest = current;
     } else {
