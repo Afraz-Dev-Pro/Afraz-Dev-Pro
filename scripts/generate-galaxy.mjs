@@ -1,3 +1,4 @@
+import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -5,7 +6,8 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, "..");
 const configPath = path.join(rootDir, "galaxy.config.json");
-const outPath = path.join(rootDir, "assets", "repo-galaxy-v2.svg");
+const assetsDir = path.join(rootDir, "assets");
+const readmePath = path.join(rootDir, "README.md");
 
 const WIDTH = 960;
 const HEIGHT = 480;
@@ -288,9 +290,32 @@ ${armsLegend}
 
 export function generateGalaxy() {
   const config = JSON.parse(fs.readFileSync(configPath, "utf8"));
-  fs.mkdirSync(path.dirname(outPath), { recursive: true });
-  fs.writeFileSync(outPath, buildSvg(config), "utf8");
-  return path.relative(rootDir, outPath);
+  const svgContent = buildSvg(config);
+  const hash = crypto.createHash("sha256").update(svgContent, "utf8").digest("hex").slice(0, 8);
+  const filename = `repo-galaxy-${hash}.svg`;
+  const targetPath = path.join(assetsDir, filename);
+
+  fs.mkdirSync(assetsDir, { recursive: true });
+  for (const entry of fs.readdirSync(assetsDir)) {
+    if (/^repo-galaxy.*\.svg$/.test(entry) && entry !== filename) {
+      fs.unlinkSync(path.join(assetsDir, entry));
+    }
+  }
+  fs.writeFileSync(targetPath, svgContent, "utf8");
+
+  const relPath = `assets/${filename}`;
+  if (fs.existsSync(readmePath)) {
+    const readmeText = fs.readFileSync(readmePath, "utf8");
+    const nextReadme = readmeText.replace(
+      /src="\.\/assets\/repo-galaxy[^"]*\.svg"/,
+      `src="./${relPath}"`
+    );
+    if (nextReadme !== readmeText) {
+      fs.writeFileSync(readmePath, nextReadme, "utf8");
+    }
+  }
+
+  return relPath;
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
