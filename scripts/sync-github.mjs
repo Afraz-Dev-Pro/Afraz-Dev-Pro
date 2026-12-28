@@ -191,3 +191,4 @@ export function applyGitHubData(config, userData) {
   const contributionsLastYear = calendar?.totalContributions ?? config.contributionsLastYear;
   const longestStreakDays = calendar?.weeks
     ? computeLongestStreak(calendar.weeks)
+    : config.longestStreakDays;
