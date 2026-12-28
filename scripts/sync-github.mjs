@@ -37,7 +37,7 @@ const GALAXY_SLOTS = [
   { x: 462, y: 160, color: "#a855f7", coreColor: "#f3e8ff", align: "left" },
   { x: 764, y: 336, color: "#2dd4bf", coreColor: "#ccfbf1", align: "right" },
   { x: 518, y: 376, color: "#34d399", coreColor: "#d1fae5", align: "left" },
-    contributionsCollection {
+  { x: 676, y: 392, color: "#f472b6", coreColor: "#fdf2f8", align: "right" },
       contributionCalendar {
         totalContributions
         weeks {
