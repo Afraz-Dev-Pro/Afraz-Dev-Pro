@@ -201,7 +201,7 @@ export function computeArms(repos, existingArms = []) {
   const githubColors = new Map();
   let totalBytes = 0;
 
-    followers,
+  for (const repo of sourceRepos) {
     arms: computeArms(repos, config.arms),
     featuredRepos: computeFeaturedRepos(repos, config.featuredRepos),
   };
