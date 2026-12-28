@@ -299,7 +299,6 @@ export function generateGalaxy() {
   for (const entry of fs.readdirSync(assetsDir)) {
     if (/^repo-galaxy.*\.svg$/.test(entry) && entry !== filename) {
       fs.unlinkSync(path.join(assetsDir, entry));
-    }
   return relPath;
 }
 
