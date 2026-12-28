@@ -254,7 +254,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
       color: prev.color,
       coreColor: prev.coreColor,
       align: prev.align,
-
+    };
     const payload = await res.json();
     if (payload.errors?.length) {
       throw new Error(`GitHub GraphQL errors: ${JSON.stringify(payload.errors)}`);
