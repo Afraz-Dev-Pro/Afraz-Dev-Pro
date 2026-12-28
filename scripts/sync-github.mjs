@@ -186,7 +186,7 @@ export function computeCalendarSummary(weeks) {
 
   return {
     longestStreakDays: longest,
-  const totalRepos = userData.repositories?.totalCount ?? repos.length;
+    months,
   const calendar = userData.contributionsCollection?.contributionCalendar;
   const contributionsLastYear = calendar?.totalContributions ?? config.contributionsLastYear;
   const longestStreakDays = calendar?.weeks
