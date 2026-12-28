@@ -55,3 +55,4 @@ query($login: String!, $cursor: String) {
       totalCount
       pageInfo {
         hasNextPage
+        endCursor
