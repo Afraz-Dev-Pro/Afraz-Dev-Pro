@@ -122,7 +122,7 @@ function renderFeaturedRepos(repos) {
       const gradId = `starHalo${idx}`;
 
       const isLeft = repo.align === "left";
-  return particles.join("\n");
+      const textX = isLeft ? repo.x - (coreR + 14) : repo.x + (coreR + 14);
 }
 
 function renderMinorRepos(minorRepos) {
