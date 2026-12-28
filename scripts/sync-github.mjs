@@ -229,7 +229,7 @@ export function computeArms(repos, existingArms = []) {
 }
 
 export function computeFeaturedRepos(repos, existingFeatured = []) {
-  return updated;
+  const topRepos = [...repos]
 }
 
 async function fetchGitHubUser(login, token) {
