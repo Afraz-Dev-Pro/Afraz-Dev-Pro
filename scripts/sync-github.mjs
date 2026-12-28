@@ -205,3 +205,4 @@ export function applyGitHubData(config, userData) {
     arms: computeArms(repos, config.arms),
     featuredRepos: computeFeaturedRepos(repos, config.featuredRepos),
   };
+}
