@@ -31,3 +31,4 @@ export function escapeXml(value) {
 }
 
 export function fmt(num) {
+  return Number(num).toFixed(2);
