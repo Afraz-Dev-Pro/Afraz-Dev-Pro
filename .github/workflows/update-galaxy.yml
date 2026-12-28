@@ -31,3 +31,4 @@ jobs:
 
       - name: Commit and push updated stats
         run: |
+          if [ -n "$(git status --porcelain)" ]; then
