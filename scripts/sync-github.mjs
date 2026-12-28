@@ -63,7 +63,7 @@ query($login: String!, $cursor: String) {
       }
       nodes {
         name
-            size
+        stargazerCount
             node {
               name
               color
