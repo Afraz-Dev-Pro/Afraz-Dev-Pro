@@ -4,7 +4,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { generateCosmosCards } from "./generate-cosmos.mjs";
 import { generateGalaxy } from "./generate-galaxy.mjs";
 
-const rootDir = path.resolve(__dirname, "..");
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const configPath = path.join(rootDir, "galaxy.config.json");
 const readmePath = path.join(rootDir, "README.md");
 
