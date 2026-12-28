@@ -87,3 +87,4 @@ function generateSpiralArms(rng, exclusions) {
   // Four tilted spiral arms matching the 4 language arm colors
   const armSpecs = [
     { baseAngle: 2.85, color: "#3b82f6", count: 95, maxR: 270, turns: 1.15 }, // TypeScript (blue sweep)
+    { baseAngle: -0.35, color: "#eab308", count: 85, maxR: 260, turns: 1.18 }, // JavaScript (yellow upper arc)
