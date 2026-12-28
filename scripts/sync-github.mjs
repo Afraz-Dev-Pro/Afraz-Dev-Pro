@@ -143,3 +143,4 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
 
   const existingByName = new Map(existingFeatured.map((r) => [r.name, r]));
   const usedSlots = new Set();
+  const result = new Array(topRepos.length);
