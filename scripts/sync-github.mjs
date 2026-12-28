@@ -388,6 +388,7 @@ async function fetchGitHubUser(login, token) {
       throw new Error(`GitHub user '${login}' not found`);
     }
 
+    if (!userSummary) {
   );
 }
 
