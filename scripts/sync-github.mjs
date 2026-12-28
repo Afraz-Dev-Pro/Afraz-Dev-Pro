@@ -140,7 +140,7 @@ export function computeCalendarSummary(weeks) {
   if (flatDays.length === 0) {
     return {
       longestStreakDays: 0,
-      }
+      months: MONTH_NAMES.map((name) => ({ name, count: 0 })),
     } else {
       runLen = 0;
     }
