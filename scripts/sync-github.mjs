@@ -318,6 +318,7 @@ export function updateReadmeStats(readmeText, config, svgPaths = null) {
   const cosmosAlt = `${config.username} Constellation Cosmos — ${formattedContribs} contribution stars`;
   const gravityAlt = `${config.username} Deep Space Gravity — ${config.totalStars} stars, ${config.followers} followers, ${config.totalRepos} repositories, ${config.longestStreakDays}-day streak`;
   const newStatsLine =
+    `**${config.totalRepos}** public repositories · **${config.totalStars}** stars · **${formattedContribs}** contributions in the last year · **${config.longestStreakDays}-day** longest streak · **${config.followers}** followers`;
   );
 }
 
