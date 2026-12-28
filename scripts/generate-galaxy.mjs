@@ -159,7 +159,7 @@ function renderArmsLegend(arms) {
     <text x="234" y="${y}" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#7c8eb6">${arm.percent}%</text>
   </g>`;
     })
-    </defs>
+    .join("\n");
     <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(outerR)}" fill="url(#${gradId})" />
     <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(midR)}" fill="${repo.color}" opacity="0.34" />
     <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(coreR)}" fill="${repo.color}" />
