@@ -201,7 +201,7 @@ export function computeCalendarSummary(weeks) {
         day: d.day,
         count: d.count,
         inStreak: streakDates.has(d.date),
-  for (const repo of sourceRepos) {
+      });
     for (const edge of repo.languages?.edges || []) {
       const name = edge.node?.name;
       if (!name || !edge.size) continue;
