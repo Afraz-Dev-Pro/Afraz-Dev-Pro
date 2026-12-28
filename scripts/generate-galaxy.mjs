@@ -231,7 +231,7 @@ ${spiralParticles}
     <circle cx="${GALAXY_CX}" cy="${GALAXY_CY}" r="3.8" fill="#ffffff" />
 
     <g>
-    </radialGradient>
+${minorRepos}
   </defs>
 
   <g clip-path="url(#cardClip)">
