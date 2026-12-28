@@ -151,7 +151,7 @@ function renderArmsLegend(arms) {
   const rowPitch = 30;
   return arms
     .map((arm, idx) => {
-
+      const y = startY + idx * rowPitch;
       return `  <g>
     <defs>
       <radialGradient id="${gradId}" cx="50%" cy="50%" r="50%">
