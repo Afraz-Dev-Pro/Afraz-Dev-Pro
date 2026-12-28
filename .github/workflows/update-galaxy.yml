@@ -2,3 +2,4 @@ name: Update Repo Galaxy
 
 on:
   schedule:
+    - cron: "0 */6 * * *"
