@@ -266,7 +266,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
     usedSlots.add(nextSlot);
     const slot = GALAXY_SLOTS[nextSlot % GALAXY_SLOTS.length];
     result[i] = {
-      userSummary = user;
+      name: topRepos[i].name,
     }
     allNodes.push(...(user.repositories?.nodes || []));
 
