@@ -88,3 +88,4 @@ export function buildConstellationCosmosSvg(config) {
   });
 
   const constellationLines = [];
+  const streakAnchors = anchors.filter((a) => a.inStreak);
