@@ -91,7 +91,7 @@ function generateSpiralArms(rng, exclusions, arms) {
 
       const r = 0.75 + (1 - progress * 0.45) * (0.7 + rng() * 1.15);
       const opacity = 0.25 + (1 - progress * 0.4) * (0.2 + rng() * 0.48);
-    { baseAngle: 4.35, color: colors[3] || defaultColors[3], count: 52, maxR: 245, turns: 1.10 },
+      particles.push(
   ];
 
   const tilt = (-15 * Math.PI) / 180;
