@@ -253,7 +253,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
   const sortedRepos = [...repos].sort(
     (a, b) => b.stargazerCount - a.stargazerCount || a.name.localeCompare(b.name)
   );
-      align: prev.align,
+  const labeledRepos = sortedRepos.slice(0, GALAXY_SLOTS.length);
     };
   });
 
