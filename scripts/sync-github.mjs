@@ -75,7 +75,7 @@ query($login: String!, $cursor: String) {
           }
         }
       }
-
+    }
 export function computeLongestStreak(weeks) {
   const days = [];
   for (const week of weeks || []) {
