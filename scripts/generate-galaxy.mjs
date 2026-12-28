@@ -58,3 +58,4 @@ function getLabelExclusions(repos) {
       y2: repo.y + 14,
     };
   });
+}
