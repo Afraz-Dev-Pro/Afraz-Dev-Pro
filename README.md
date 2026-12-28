@@ -13,6 +13,7 @@
 <br />
 
 <a href="https://github.com/Afraz-Dev-Pro">
+  <img src="./assets/deep-space-gravity-45597e6a.svg" alt="Afraz-Dev-Pro Deep Space Gravity — 18 stars, 5 followers, 12 repositories, 12-day streak" width="100%" />
 </a>
 
 <br />
