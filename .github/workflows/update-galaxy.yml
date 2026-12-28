@@ -38,3 +38,4 @@ jobs:
             git commit -m "Sync GitHub stats for Repo Galaxy"
             git push
           else
+            echo "No stat changes detected."
