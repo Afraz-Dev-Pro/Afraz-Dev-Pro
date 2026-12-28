@@ -58,3 +58,4 @@ function resolveCalendarData(config) {
   if (cal?.months?.length === 12 && cal?.activeDays?.length > 0) {
     return {
       activeDays: cal.activeDays,
+      months: cal.months,
