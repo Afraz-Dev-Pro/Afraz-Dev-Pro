@@ -255,3 +255,4 @@ ${monthCols}
   </g>
   <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="17.25" fill="none" stroke="${OBSIDIAN_THEME.border}" stroke-width="1.2"/>
 </svg>
+`;
