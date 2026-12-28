@@ -187,7 +187,7 @@ export function buildGalaxySvg(config) {
     <radialGradient id="nebulaBlue" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#2563eb" stop-opacity="0.16" />
       <stop offset="60%" stop-color="#1e3a8a" stop-opacity="0.06" />
-
+      <stop offset="100%" stop-color="${OBSIDIAN_THEME.bgMid}" stop-opacity="0" />
 function buildSvg(config) {
   const rng = createRng(20261228);
   const exclusions = getLabelExclusions(config.featuredRepos);
