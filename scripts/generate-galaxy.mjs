@@ -228,3 +228,4 @@ function buildSvg() {
       <stop offset="65%" stop-color="#6366f1" stop-opacity="0.16" />
       <stop offset="100%" stop-color="#312e81" stop-opacity="0" />
     </radialGradient>
+  </defs>
