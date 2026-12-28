@@ -154,3 +154,4 @@ export function buildConstellationCosmosSvg(config) {
         const r = 0.42 + rng() * 0.45;
         const op = 0.28 + rng() * 0.46;
         const col = farColors[Math.floor(rng() * farColors.length)];
+        farStars.push(`<circle cx="${fmt(sx)}" cy="${fmt(sy)}" r="${fmt(r)}" fill="${col}" opacity="${fmt(op)}"/>`);
