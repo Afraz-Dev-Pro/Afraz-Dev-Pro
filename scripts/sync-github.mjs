@@ -178,7 +178,7 @@ export function computeCalendarSummary(weeks) {
   const lastDate = flatDays[flatDays.length - 1].date;
   const [endYear, endMonth] = lastDate.slice(0, 7).split("-").map(Number);
   const monthKeys = [];
-        count: d.count,
+  const months = [];
         inStreak: streakDates.has(d.date),
       });
     }
