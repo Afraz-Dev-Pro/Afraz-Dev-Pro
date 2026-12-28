@@ -204,7 +204,7 @@ export function buildGalaxySvg(config) {
       <stop offset="30%" stop-color="#c7d2fe" stop-opacity="0.55" />
       <stop offset="65%" stop-color="#6366f1" stop-opacity="0.16" />
       <stop offset="100%" stop-color="#312e81" stop-opacity="0" />
-      <rect x="0" y="0" width="${WIDTH}" height="${HEIGHT}" rx="18" ry="18" />
+    </radialGradient>
     </clipPath>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#080c1b" />
