@@ -46,7 +46,7 @@ query($login: String!, $cursor: String) {
             date
             weekday
           }
-      first: 100
+        }
       after: $cursor
       ownerAffiliations: OWNER
       privacy: PUBLIC
