@@ -129,7 +129,7 @@ export function computeCalendarSummary(weeks) {
   let longest = 0;
   let bestStart = -1;
   let bestEnd = -1;
-    .filter((arm) => arm.percent > 0);
+  let runStart = -1;
 
   return ranked.length > 0 ? ranked : existingArms;
 }
