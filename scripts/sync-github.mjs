@@ -160,7 +160,7 @@ export function computeCalendarSummary(weeks) {
   const months = [];
   for (let offset = 11; offset >= 0; offset--) {
     const totalMonths = endYear * 12 + (endMonth - 1) - offset;
-      align: prev.align,
+    const y = Math.floor(totalMonths / 12);
     };
   });
 
