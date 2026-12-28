@@ -146,3 +146,5 @@ export function buildConstellationCosmosSvg(config) {
         sx = 14 + rng() * (W - 28);
         sy = 14 + rng() * (H - 40);
       }
+
+      sx = Math.max(10, Math.min(W - 10, sx));
