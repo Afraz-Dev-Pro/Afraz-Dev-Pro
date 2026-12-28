@@ -146,7 +146,7 @@ export function computeCalendarSummary(weeks) {
     }
   }
 
-  topRepos.forEach((repo, i) => {
+  const streakDates = new Set();
     const prev = existingByName.get(repo.name);
     if (!prev) return;
     const slotIdx = GALAXY_SLOTS.findIndex((s) => s.x === prev.x && s.y === prev.y);
