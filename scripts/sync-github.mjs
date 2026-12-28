@@ -273,7 +273,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
       x: prev.x,
       y: prev.y,
       color: prev.color,
-}
+      coreColor: prev.coreColor,
 
 export function applyGitHubData(config, userData) {
   const repos = userData.repositories?.nodes || [];
