@@ -32,7 +32,7 @@ function getLabelExclusions(repos) {
       x2: repo.x + 16 + labelLen,
       y1: repo.y - 13,
       y2: repo.y + 13,
-  });
+    };
 }
 
 function inExclusions(x, y, boxes) {
