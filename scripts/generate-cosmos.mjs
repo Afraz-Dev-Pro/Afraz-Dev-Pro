@@ -356,3 +356,4 @@ export function buildDeepSpaceGravitySvg(config) {
     <text x="52" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.4" fill="#7c8eb6">DEEP SPACE GRAVITY</text>
 
     <circle cx="114" cy="${centerY + 8}" r="88" fill="url(#bhHalo)"/>
+    <g transform="translate(114 ${centerY + 8}) rotate(-14)">
