@@ -205,7 +205,7 @@ export function computeCalendarSummary(weeks) {
     }
   }
 
-      byteTotals.set(name, (byteTotals.get(name) || 0) + edge.size);
+  return {
       if (edge.node.color && !githubColors.has(name)) {
         githubColors.set(name, edge.node.color);
       }
