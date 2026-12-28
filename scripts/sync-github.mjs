@@ -251,7 +251,7 @@ export function computeArms(repos, existingArms = []) {
 
 export function computeFeaturedRepos(repos, existingFeatured = []) {
   const sortedRepos = [...repos].sort(
-      color: prev.color,
+    (a, b) => b.stargazerCount - a.stargazerCount || a.name.localeCompare(b.name)
       coreColor: prev.coreColor,
       align: prev.align,
     };
