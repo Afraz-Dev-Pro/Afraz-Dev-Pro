@@ -510,7 +510,7 @@
         <stop offset="0%" stop-color="#ef5b25" stop-opacity="0.72" />
         <stop offset="45%" stop-color="#ef5b25" stop-opacity="0.24" />
         <stop offset="100%" stop-color="#ef5b25" stop-opacity="0" />
-  </g>
+      </radialGradient>
   <g>
     <defs>
       <radialGradient id="starHalo4" cx="50%" cy="50%" r="50%">
