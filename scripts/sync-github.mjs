@@ -257,7 +257,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
     };
   });
 
-      throw new Error(`GitHub GraphQL errors: ${JSON.stringify(payload.errors)}`);
+  let nextSlot = 0;
     }
 
     const user = payload.data?.user;
