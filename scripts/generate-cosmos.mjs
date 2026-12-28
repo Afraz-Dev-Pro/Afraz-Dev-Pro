@@ -293,3 +293,4 @@ export function buildDeepSpaceGravitySvg(config) {
         </radialGradient>
         <linearGradient id="jet${idx}" x1="0%" y1="0%" x2="0%" y2="100%">
           <stop offset="0%" stop-color="${p.color}" stop-opacity="0"/>
+          <stop offset="48%" stop-color="${p.core}" stop-opacity="0.65"/>
