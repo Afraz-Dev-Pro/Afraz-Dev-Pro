@@ -217,7 +217,7 @@ export function buildGalaxySvg(config) {
     <g>
 ${backgroundStars}
     </g>
-      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.15" />
+
       <stop offset="60%" stop-color="#4c1d95" stop-opacity="0.05" />
       <stop offset="100%" stop-color="#0d142c" stop-opacity="0" />
     </radialGradient>
