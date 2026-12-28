@@ -54,7 +54,7 @@ function generateBackgroundStars(rng, exclusions) {
       `    <circle cx="${fmt(x)}" cy="${fmt(y)}" r="${fmt(r)}" fill="${color}" opacity="${fmt(opacity)}" />`
     );
   }
-      y1: repo.y - 14,
+  return stars.join("\n");
       y2: repo.y + 14,
     };
   });
