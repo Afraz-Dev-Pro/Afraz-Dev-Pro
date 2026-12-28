@@ -150,7 +150,7 @@ export function computeCalendarSummary(weeks) {
   if (bestStart !== -1 && bestEnd >= bestStart) {
     for (let i = bestStart; i <= bestEnd; i++) {
       streakDates.add(flatDays[i].date);
-    if (slotIdx !== -1 && !usedSlots.has(slotIdx)) {
+    }
       usedSlots.add(slotIdx);
     }
     result[i] = {
