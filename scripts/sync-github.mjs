@@ -49,7 +49,7 @@ query($login: String!, $cursor: String) {
         }
       }
     }
-      privacy: PUBLIC
+    repositories(
       orderBy: { field: STARGAZERS, direction: DESC }
     ) {
       totalCount
