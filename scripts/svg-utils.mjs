@@ -3,3 +3,4 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const OBSIDIAN_THEME = {
+  bgStart: "#05060a",
