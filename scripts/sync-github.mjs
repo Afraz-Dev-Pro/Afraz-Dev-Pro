@@ -219,3 +219,4 @@ export function updateReadmeStats(readmeText, config) {
   );
   updated = updated.replace(
     /\*\*\d[\d,]*\*\* public repositories · \*\*\d[\d,]*\*\* stars · \*\*\d[\d,]*\*\* contributions in the last year · \*\*\d+-day\*\* longest streak · \*\*\d[\d,]*\*\* followers/,
+    newStatsLine
