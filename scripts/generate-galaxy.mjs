@@ -190,7 +190,7 @@ export function buildGalaxySvg(config) {
       <stop offset="100%" stop-color="${OBSIDIAN_THEME.bgMid}" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="nebulaPurple" cx="50%" cy="50%" r="50%">
-  const exclusions = getLabelExclusions(config.featuredRepos);
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.15" />
   const backgroundStars = generateBackgroundStars(rng, exclusions);
   const spiralParticles = generateSpiralArms(rng, exclusions, config.arms);
   const minorRepos = renderMinorRepos(config.minorRepos || []);
