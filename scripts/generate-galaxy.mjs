@@ -106,7 +106,7 @@ function renderMinorRepos(minorRepos) {
       return [
         `    <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(haloR)}" fill="${repo.color}" opacity="0.22" />`,
         `    <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(repo.r)}" fill="${repo.color}" opacity="0.92" />`,
-      const lx = (radius + radialJitter) * Math.cos(theta) + spread * Math.cos(theta + Math.PI / 2);
+        `    <circle cx="${repo.x}" cy="${repo.y}" r="${fmt(repo.r * 0.45)}" fill="#ffffff" opacity="0.85" />`,
       const ly = ((radius + radialJitter) * Math.sin(theta) + spread * Math.sin(theta + Math.PI / 2)) * 0.62;
 
       const x = GALAXY_CX + (lx * cosT - ly * sinT);
