@@ -241,3 +241,4 @@ export function buildConstellationCosmosSvg(config) {
 ${constellationLines.join("\n")}
     </g>
     <g>${midStars.join("")}</g>
+    <g>${nearStars.join("")}</g>
