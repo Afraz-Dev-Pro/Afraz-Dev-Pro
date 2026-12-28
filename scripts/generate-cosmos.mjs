@@ -46,3 +46,4 @@ function synthesizeFallbackCalendar(totalTarget, longestStreakDays) {
   }
 
   const months = monthNames.map((name, idx) => ({
+    name,
