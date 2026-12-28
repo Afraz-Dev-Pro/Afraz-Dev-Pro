@@ -187,3 +187,4 @@ function renderArmsLegend(arms) {
 }
 
 function buildSvg() {
+  const rng = createRng(20261228);
