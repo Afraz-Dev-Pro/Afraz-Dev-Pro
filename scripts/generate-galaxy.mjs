@@ -284,3 +284,4 @@ ${armsLegend}
 }
 
 fs.mkdirSync(path.dirname(outPath), { recursive: true });
+fs.writeFileSync(outPath, buildSvg(), "utf8");
