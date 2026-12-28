@@ -229,7 +229,7 @@ ${spiralParticles}
     </g>
     <circle cx="${GALAXY_CX}" cy="${GALAXY_CY}" r="24" fill="url(#coreGlow)" />
     <circle cx="${GALAXY_CX}" cy="${GALAXY_CY}" r="3.8" fill="#ffffff" />
-      <stop offset="65%" stop-color="#6366f1" stop-opacity="0.16" />
+
       <stop offset="100%" stop-color="#312e81" stop-opacity="0" />
     </radialGradient>
   </defs>
