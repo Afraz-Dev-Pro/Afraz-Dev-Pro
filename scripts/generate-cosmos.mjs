@@ -244,3 +244,5 @@ ${constellationLines.join("\n")}
     <g>${nearStars.join("")}</g>
 
     <rect x="0" y="294" width="${W}" height="166" fill="url(#textScrim)"/>
+
+    <line x1="52" y1="312" x2="908" y2="312" stroke="url(#monthLineGrad)" stroke-width="1"/>
