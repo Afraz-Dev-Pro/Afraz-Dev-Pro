@@ -252,7 +252,7 @@ ${armsLegend}
 }
 
 export function generateGalaxy(providedConfig = null) {
-
+  const config = providedConfig || JSON.parse(fs.readFileSync(configPath, "utf8"));
     <!-- Tilted galactic core -->
     <g transform="translate(${GALAXY_CX} ${GALAXY_CY}) rotate(-15)">
       <ellipse cx="0" cy="0" rx="88" ry="34" fill="#4338ca" opacity="0.11" />
