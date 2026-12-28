@@ -148,3 +148,4 @@ function renderFeaturedRepos(repos) {
       const isLeft = repo.align === "left";
       const textX = isLeft ? repo.x - (coreR + 14) : repo.x + (coreR + 14);
       const anchor = isLeft ? "end" : "start";
+      const textY = repo.y + 4.5;
