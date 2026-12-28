@@ -425,6 +425,7 @@ async function main() {
     const readmeText = fs.readFileSync(readmePath, "utf8");
     const nextReadme = updateReadmeStats(readmeText, nextConfig, {
       galaxyRelPath,
+      cosmosRelPath,
   );
 }
 
