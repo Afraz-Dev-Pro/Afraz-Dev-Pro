@@ -248,3 +248,5 @@ ${backgroundStars}
     <g>
 ${spiralParticles}
     </g>
+
+    <!-- Tilted galactic core -->
