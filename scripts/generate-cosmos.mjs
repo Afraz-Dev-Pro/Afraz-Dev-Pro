@@ -317,3 +317,4 @@ export function buildDeepSpaceGravitySvg(config) {
   <title id="gravityTitle">@${escapeXml(config.username)} Deep Space Gravity</title>
   <desc id="gravityDesc">${config.totalStars} stars, ${config.followers} followers, ${config.totalRepos} repositories, ${config.longestStreakDays} days in a row.</desc>
   <defs>
+    <clipPath id="clipAC"><rect width="${W}" height="${H}" rx="18"/></clipPath>
