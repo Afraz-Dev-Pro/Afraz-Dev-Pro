@@ -239,7 +239,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
   const usedSlots = new Set();
   const result = new Array(topRepos.length);
 
-      method: "POST",
+  topRepos.forEach((repo, i) => {
       headers: {
         Authorization: `Bearer ${token}`,
         "Content-Type": "application/json",
