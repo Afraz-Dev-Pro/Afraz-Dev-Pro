@@ -220,7 +220,7 @@ export function computeArms(repos, existingArms = []) {
 
   const byteTotals = new Map();
   const githubColors = new Map();
-      percent: Math.round((size / totalBytes) * 100),
+  let totalBytes = 0;
       color: existingColors.get(name) || LANGUAGE_PALETTE[name] || githubColors.get(name) || "#60a5fa",
     }))
     .filter((arm) => arm.percent > 0);
