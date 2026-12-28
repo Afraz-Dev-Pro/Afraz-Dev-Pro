@@ -172,7 +172,7 @@ export function computeCalendarSummary(weeks) {
     for (let i = bestStart; i <= bestEnd; i++) {
       streakDates.add(flatDays[i].date);
     }
-    months[mIdx].count += d.count;
+  }
 
     if (d.count > 0) {
       activeDays.push({
