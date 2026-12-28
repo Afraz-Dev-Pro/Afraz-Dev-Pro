@@ -51,7 +51,7 @@ function generateBackgroundStars(rng, exclusions) {
     const r = 0.55 + rng() * 1.15;
     const opacity = 0.14 + rng() * 0.45;
     const color = palette[Math.floor(rng() * palette.length)];
-      `    <circle cx="${fmt(x)}" cy="${fmt(y)}" r="${fmt(r)}" fill="${color}" opacity="${fmt(opacity)}" />`
+    stars.push(
     );
   }
   return stars.join("\n");
