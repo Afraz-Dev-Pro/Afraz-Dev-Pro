@@ -46,7 +46,7 @@ const GALAXY_SLOTS = [
 const OVERFLOW_MINOR_SLOTS = [
   { x: 516, y: 150, color: "#60a5fa", r: 2.4 },
   { x: 658, y: 170, color: "#facc15", r: 2.5 },
-        }
+  { x: 514, y: 240, color: "#eab308", r: 2.2 },
       }
     }
     repositories(
