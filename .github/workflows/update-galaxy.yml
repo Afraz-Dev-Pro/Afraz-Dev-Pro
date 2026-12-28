@@ -28,3 +28,5 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GH_STATS_TOKEN || github.token }}
         run: node scripts/sync-github.mjs
+
+      - name: Commit and push updated stats
