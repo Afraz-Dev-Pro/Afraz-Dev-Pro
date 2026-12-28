@@ -178,3 +178,4 @@ function renderArmsLegend(arms) {
       const y = startY + idx * rowPitch;
       return `  <g>
     <circle cx="58" cy="${y - 4}" r="8.5" fill="${arm.color}" opacity="0.18" />
+    <circle cx="58" cy="${y - 4}" r="4.6" fill="${arm.color}" />
