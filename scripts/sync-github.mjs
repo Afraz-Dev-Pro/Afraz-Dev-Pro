@@ -239,7 +239,7 @@ export function computeArms(repos, existingArms = []) {
   const ranked = [...byteTotals.entries()]
     .sort((a, b) => b[1] - a[1])
     .slice(0, 4)
-  topRepos.forEach((repo, i) => {
+    .map(([name, size]) => ({
     const prev = existingByName.get(repo.name);
     if (!prev) return;
     const slotIdx = GALAXY_SLOTS.findIndex((s) => s.x === prev.x && s.y === prev.y);
