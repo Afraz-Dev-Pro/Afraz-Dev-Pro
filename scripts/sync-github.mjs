@@ -94,3 +94,4 @@ export function computeLongestStreak(weeks) {
     } else {
       current = 0;
     }
+  }
