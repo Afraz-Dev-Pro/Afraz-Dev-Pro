@@ -191,3 +191,4 @@ export function buildConstellationCosmosSvg(config) {
       const dotColor = isPeak ? "#facc15" : hasActivity ? "#38bdf8" : "#334155";
       return `    <g>
       <circle cx="${fmt(x)}" cy="312" r="${isPeak ? 3.2 : 2.1}" fill="${dotColor}" opacity="${hasActivity ? 0.95 : 0.45}"/>
+      <text x="${fmt(x)}" y="330" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="${labelColor}">${escapeXml(m.name)}</text>
