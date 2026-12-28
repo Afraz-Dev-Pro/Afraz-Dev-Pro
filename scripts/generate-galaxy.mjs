@@ -103,7 +103,7 @@ function renderMinorRepos(minorRepos) {
   return minorRepos
     .map((repo) => {
       const haloR = repo.r * 3.4;
-      const spread = (rng() - 0.5) * (14 + progress * 30);
+      return [
       const radialJitter = (rng() - 0.5) * 14;
 
       const lx = (radius + radialJitter) * Math.cos(theta) + spread * Math.cos(theta + Math.PI / 2);
