@@ -184,3 +184,4 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
 }
 
 export function applyGitHubData(config, userData) {
+  const repos = userData.repositories?.nodes || [];
