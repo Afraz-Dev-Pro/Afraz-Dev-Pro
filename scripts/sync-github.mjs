@@ -90,7 +90,7 @@ query($login: String!, $cursor: String) {
           edges {
             size
             node {
-  let current = 0;
+              name
   for (const day of days) {
     if (day.contributionCount > 0) {
       current += 1;
