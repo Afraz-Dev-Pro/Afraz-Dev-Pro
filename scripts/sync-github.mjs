@@ -280,7 +280,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
 
   let nextSlot = 0;
   for (let i = 0; i < labeledRepos.length; i++) {
-  const contributionsLastYear = calendar?.totalContributions ?? config.contributionsLastYear;
+    if (result[i]) continue;
   const calendarSummary = calendar?.weeks ? computeCalendarSummary(calendar.weeks) : null;
   const longestStreakDays = calendarSummary ? calendarSummary.longestStreakDays : config.longestStreakDays;
   const followers = userData.followers?.totalCount ?? config.followers;
