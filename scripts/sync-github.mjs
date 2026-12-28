@@ -189,7 +189,7 @@ export function computeCalendarSummary(weeks) {
   const monthIndexMap = new Map(monthKeys.map((k, idx) => [k, idx]));
 
   const activeDays = [];
-  };
+  for (const d of flatDays) {
 }
 
 export function computeArms(repos, existingArms = []) {
