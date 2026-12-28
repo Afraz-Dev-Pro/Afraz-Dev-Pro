@@ -97,3 +97,5 @@ export function computeLongestStreak(weeks) {
   }
   return longest;
 }
+
+export function computeArms(repos, existingArms = []) {
