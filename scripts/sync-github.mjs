@@ -289,7 +289,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
     result[i] = {
       name: labeledRepos[i].name,
       stars: labeledRepos[i].stargazerCount,
-    totalRepos,
+      ...slot,
     contributionsLastYear,
     longestStreakDays,
     followers,
