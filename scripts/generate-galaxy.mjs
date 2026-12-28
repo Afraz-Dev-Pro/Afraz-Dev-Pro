@@ -55,7 +55,7 @@ function generateBackgroundStars(rng, exclusions) {
     );
   }
   return stars.join("\n");
-      y2: repo.y + 14,
+}
     };
   });
 }
