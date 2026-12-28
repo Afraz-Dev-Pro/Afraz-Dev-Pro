@@ -252,3 +252,4 @@ ${spiralParticles}
     <!-- Tilted galactic core -->
     <g transform="translate(${GALAXY_CX} ${GALAXY_CY}) rotate(-15)">
       <ellipse cx="0" cy="0" rx="88" ry="34" fill="#4338ca" opacity="0.11" />
+      <ellipse cx="0" cy="0" rx="50" ry="20" fill="#6366f1" opacity="0.22" />
