@@ -285,3 +285,4 @@ export function buildDeepSpaceGravitySvg(config) {
     .map(
       (p, idx) => `    <g>
       <defs>
+        <radialGradient id="pg${idx}" cx="50%" cy="50%" r="50%">
