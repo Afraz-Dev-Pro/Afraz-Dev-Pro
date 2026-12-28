@@ -179,3 +179,5 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
       ...slot,
     };
   }
+
+  return result;
