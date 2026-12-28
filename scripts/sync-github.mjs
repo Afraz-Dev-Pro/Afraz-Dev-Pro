@@ -208,7 +208,7 @@ export function computeCalendarSummary(weeks) {
   return {
     longestStreakDays: longest,
     months,
-      }
+    activeDays,
       totalBytes += edge.size;
     }
   }
