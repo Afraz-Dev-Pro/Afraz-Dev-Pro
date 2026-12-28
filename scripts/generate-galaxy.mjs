@@ -241,7 +241,7 @@ ${featuredRepos}
     <text x="52" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#cbd5e1">${config.totalStars} stars &#183; ${config.totalRepos} repositories</text>
     <text x="52" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#93c5fd">${formattedContributions} total contributions</text>
     <text x="52" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#7889ae">Each star is a repository, sized by its stars.</text>
-    <circle cx="${GALAXY_CX - 65}" cy="${GALAXY_CY - 48}" r="185" fill="url(#nebulaGold)" />
+
 
     <!-- Distant background starfield -->
     <g>
