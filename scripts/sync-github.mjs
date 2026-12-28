@@ -31,7 +31,7 @@ const GALAXY_SLOTS = [
   { x: 706, y: 278, color: "#a855f7", coreColor: "#f3e8ff", align: "right" },
   // Outer spiral ring (remaining public repositories)
   { x: 616, y: 62, color: "#38bdf8", coreColor: "#e0f2fe", align: "left" },
-query($login: String!, $cursor: String) {
+  { x: 712, y: 92, color: "#60a5fa", coreColor: "#eff6ff", align: "right" },
   user(login: $login) {
     login
     followers {
