@@ -195,3 +195,4 @@ export function applyGitHubData(config, userData) {
   const followers = userData.followers?.totalCount ?? config.followers;
 
   return {
+    ...config,
