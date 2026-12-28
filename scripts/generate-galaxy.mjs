@@ -266,7 +266,6 @@ export function generateGalaxy(providedConfig = null) {
     }
   }
     </g>
-
   return relPath;
 }
 
