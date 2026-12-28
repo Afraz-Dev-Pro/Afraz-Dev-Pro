@@ -134,3 +134,4 @@ function renderMinorRepos(minorRepos) {
       ].join("\n");
     })
     .join("\n");
+}
