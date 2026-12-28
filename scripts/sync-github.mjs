@@ -275,7 +275,7 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
   return result;
 }
 
-    ...userSummary,
+export function applyGitHubData(config, userData) {
     repositories: {
       totalCount: userSummary.repositories.totalCount,
       nodes: allNodes,
