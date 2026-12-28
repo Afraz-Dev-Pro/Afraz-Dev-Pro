@@ -404,6 +404,7 @@ async function fetchGitHubUser(login, token) {
       nodes: allNodes,
     },
   };
+}
   );
 }
 
