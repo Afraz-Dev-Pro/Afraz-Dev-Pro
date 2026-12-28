@@ -372,6 +372,7 @@ async function fetchGitHubUser(login, token) {
         query: GRAPHQL_QUERY,
         variables: { login, cursor },
       }),
+    });
   );
 }
 
