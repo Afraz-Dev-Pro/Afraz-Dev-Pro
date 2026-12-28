@@ -297,3 +297,4 @@ async function main() {
   }
 
   console.log(
+    `Synced @${nextConfig.username}: ${nextConfig.totalRepos} repos, ${nextConfig.totalStars} stars, ${nextConfig.contributionsLastYear} contributions, ${nextConfig.longestStreakDays}d streak, ${nextConfig.followers} followers -> ${svgRelPath}`
