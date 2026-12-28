@@ -7,13 +7,13 @@ Frontend &amp; Full-Stack Engineer · TypeScript · JavaScript · Kotlin
 <hr />
 
 <a href="https://github.com/afraz-dev-pro?tab=repositories">
-  <img src="./assets/repo-galaxy.svg" alt="afraz-dev-pro Repo Galaxy — 14 stars across 10 repositories" width="100%" />
+  <img src="./assets/repo-galaxy.svg" alt="Afraz-Dev-Pro Repo Galaxy — 14 stars across 10 repositories and 2,589 contributions" width="100%" />
 </a>
 
 <br />
 <br />
 
-**10** public repositories · **14** stars · **1,676** contributions in the last year · **12-day** longest streak · **5** followers
+**10** public repositories · **14** stars · **2,589** contributions in the last year · **12-day** longest streak · **5** followers
 
 </div>
 
