@@ -209,7 +209,7 @@ export function computeArms(repos, existingArms = []) {
       if (edge.node.color && !githubColors.has(name)) {
         githubColors.set(name, edge.node.color);
       }
-  const newAlt = `${config.username} Repo Galaxy — ${config.totalStars} stars across ${config.totalRepos} repositories and ${formattedContribs} contributions`;
+      totalBytes += edge.size;
   const newStatsLine =
     `**${config.totalRepos}** public repositories · **${config.totalStars}** stars · **${formattedContribs}** contributions in the last year · **${config.longestStreakDays}-day** longest streak · **${config.followers}** followers`;
 
