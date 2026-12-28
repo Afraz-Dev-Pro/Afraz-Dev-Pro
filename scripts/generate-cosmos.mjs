@@ -100,3 +100,4 @@ export function buildConstellationCosmosSvg(config) {
       );
     }
     if (i + 2 < regularAnchors.length) {
+      const c = regularAnchors[i + 2];
