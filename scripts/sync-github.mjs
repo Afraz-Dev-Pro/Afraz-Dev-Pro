@@ -193,7 +193,7 @@ export function computeCalendarSummary(weeks) {
 }
 
 export function computeArms(repos, existingArms = []) {
-
+  const existingColors = new Map(existingArms.map((a) => [a.name, a.color]));
   return {
     ...config,
     username: userData.login || config.username,
