@@ -241,3 +241,4 @@ function buildSvg() {
 
     <!-- Distant background starfield -->
     <g>
+${backgroundStars}
