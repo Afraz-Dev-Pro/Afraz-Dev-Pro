@@ -514,7 +514,7 @@
     </defs>
     <circle cx="714" cy="214" r="22.49" fill="url(#starHalo4)" />
     <circle cx="714" cy="214" r="10.99" fill="#ef5b25" opacity="0.34" />
-        <stop offset="0%" stop-color="#ef5b25" stop-opacity="0.72" />
+    <circle cx="714" cy="214" r="5.11" fill="#ef5b25" />
         <stop offset="45%" stop-color="#ef5b25" stop-opacity="0.24" />
         <stop offset="100%" stop-color="#ef5b25" stop-opacity="0" />
       </radialGradient>
