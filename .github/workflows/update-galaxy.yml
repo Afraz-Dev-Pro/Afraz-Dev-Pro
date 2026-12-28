@@ -25,3 +25,4 @@ jobs:
           node-version: "22"
 
       - name: Sync GitHub stats and regenerate SVG
+        env:
