@@ -153,7 +153,7 @@ export function computeCalendarSummary(weeks) {
   let runStart = -1;
   let runLen = 0;
 
-  // Build 12 chronological month slots ending at the latest calendar date
+  for (let i = 0; i < flatDays.length; i++) {
   const lastDate = flatDays[flatDays.length - 1].date;
   const [endYear, endMonth] = lastDate.slice(0, 7).split("-").map(Number);
   const monthKeys = [];
