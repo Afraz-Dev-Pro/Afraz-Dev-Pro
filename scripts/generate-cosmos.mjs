@@ -369,3 +369,4 @@ export function buildDeepSpaceGravitySvg(config) {
     </g>
 
 ${pulsarNodes}
+  </g>
