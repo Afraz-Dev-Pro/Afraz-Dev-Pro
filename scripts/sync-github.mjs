@@ -384,6 +384,7 @@ async function fetchGitHubUser(login, token) {
     }
 
     const user = payload.data?.user;
+    if (!user) {
   );
 }
 
