@@ -67,3 +67,4 @@ query($login: String!, $cursor: String) {
             node {
               name
               color
+            }
