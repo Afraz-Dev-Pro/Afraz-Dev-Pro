@@ -159,7 +159,7 @@ export function computeCalendarSummary(weeks) {
       runLen += 1;
       if (runLen >= longest) {
         longest = runLen;
-    const totalMonths = endYear * 12 + (endMonth - 1) - offset;
+        bestStart = runStart;
     const y = Math.floor(totalMonths / 12);
     const m = (totalMonths % 12) + 1;
     monthKeys.push(`${y}-${String(m).padStart(2, "0")}`);
