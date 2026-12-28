@@ -186,3 +186,4 @@ export function buildConstellationCosmosSvg(config) {
       const x = 62 + (idx / 11) * (W - 124);
       const isPeak = m.count > 0 && m.count >= maxMonth * 0.75;
       const hasActivity = m.count > 0;
+      const labelColor = isPeak ? "#fde047" : hasActivity ? "#94a3b8" : "#475569";
