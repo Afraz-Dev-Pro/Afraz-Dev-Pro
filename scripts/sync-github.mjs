@@ -369,6 +369,7 @@ async function fetchGitHubUser(login, token) {
         "User-Agent": `${login}-readme-sync`,
       },
       body: JSON.stringify({
+        query: GRAPHQL_QUERY,
   );
 }
 
