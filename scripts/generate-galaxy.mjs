@@ -145,7 +145,7 @@ function renderFeaturedRepos(repos) {
     })
     .join("\n");
 }
-      const gradId = `starHalo${idx}`;
+
 
       const isLeft = repo.align === "left";
       const textX = isLeft ? repo.x - (coreR + 14) : repo.x + (coreR + 14);
