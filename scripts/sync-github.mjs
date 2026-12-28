@@ -286,3 +286,4 @@ async function main() {
   const nextConfig = applyGitHubData(currentConfig, userData);
 
   fs.writeFileSync(configPath, `${JSON.stringify(nextConfig, null, 2)}\n`, "utf8");
+  const svgRelPath = generateGalaxy();
