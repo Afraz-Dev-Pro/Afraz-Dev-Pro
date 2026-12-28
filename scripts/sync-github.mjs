@@ -223,3 +223,5 @@ export function updateReadmeStats(readmeText, config) {
   );
   return updated;
 }
+
+async function fetchGitHubUser(login, token) {
