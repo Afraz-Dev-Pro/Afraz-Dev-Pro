@@ -41,7 +41,7 @@ function inExclusions(x, y, boxes) {
 }
 
 function generateBackgroundStars(rng, exclusions) {
-  return repos.map((repo) => {
+  const stars = [];
     const labelLen = repo.name.length * 7.6 + 34;
     if (repo.align === "left") {
       return {
