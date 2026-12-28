@@ -235,7 +235,7 @@ export function computeArms(repos, existingArms = []) {
   }
 
   if (totalBytes === 0) return existingArms;
-  const existingByName = new Map(existingFeatured.map((r) => [r.name, r]));
+
   const usedSlots = new Set();
   const result = new Array(topRepos.length);
 
