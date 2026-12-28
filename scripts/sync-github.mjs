@@ -308,6 +308,7 @@ export function applyGitHubData(config, userData) {
   const calendar = userData.contributionsCollection?.contributionCalendar;
   const contributionsLastYear = calendar?.totalContributions ?? config.contributionsLastYear;
   const calendarSummary = calendar?.weeks ? computeCalendarSummary(calendar.weeks) : null;
+  const longestStreakDays = calendarSummary ? calendarSummary.longestStreakDays : config.longestStreakDays;
   };
 
   if (calendarSummary) {
