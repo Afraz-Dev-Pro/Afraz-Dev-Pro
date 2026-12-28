@@ -88,7 +88,7 @@ query($login: String!, $cursor: String) {
         isFork
         languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
           edges {
-
+            size
   let longest = 0;
   let current = 0;
   for (const day of days) {
