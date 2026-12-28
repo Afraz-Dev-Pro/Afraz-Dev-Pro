@@ -149,3 +149,4 @@ export function computeFeaturedRepos(repos, existingFeatured = []) {
   topRepos.forEach((repo, i) => {
     const prev = existingByName.get(repo.name);
     if (!prev) return;
+    const slotIdx = GALAXY_SLOTS.findIndex((s) => s.x === prev.x && s.y === prev.y);
