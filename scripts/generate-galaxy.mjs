@@ -234,7 +234,7 @@ ${spiralParticles}
 ${minorRepos}
     </g>
 
-  <g clip-path="url(#cardClip)">
+${featuredRepos}
     <!-- Deep space card background -->
     <rect x="0" y="0" width="${WIDTH}" height="${HEIGHT}" fill="url(#bgGrad)" />
 
