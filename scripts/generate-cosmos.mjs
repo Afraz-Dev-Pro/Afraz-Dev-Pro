@@ -55,3 +55,4 @@ function synthesizeFallbackCalendar(totalTarget, longestStreakDays) {
 
 function resolveCalendarData(config) {
   const cal = config.calendar;
+  if (cal?.months?.length === 12 && cal?.activeDays?.length > 0) {
