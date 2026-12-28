@@ -61,7 +61,7 @@ query($login: String!, $cursor: String) {
         hasNextPage
         endCursor
       }
-        languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
+      nodes {
           edges {
             size
             node {
