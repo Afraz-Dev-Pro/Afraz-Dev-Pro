@@ -451,7 +451,7 @@
     <circle cx="706" cy="278" r="24.20" fill="url(#starHalo0)" />
     <circle cx="706" cy="278" r="11.82" fill="#a855f7" opacity="0.34" />
     <circle cx="706" cy="278" r="5.50" fill="#a855f7" />
-        <stop offset="45%" stop-color="#a855f7" stop-opacity="0.24" />
+    <circle cx="706" cy="278" r="2.64" fill="#f3e8ff" />
         <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
       </radialGradient>
     </defs>
