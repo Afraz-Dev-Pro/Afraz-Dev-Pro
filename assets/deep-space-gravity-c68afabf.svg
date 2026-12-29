@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 270" width="960" height="270" role="img" aria-labelledby="gravityTitle gravityDesc">
   <title id="gravityTitle">@Afraz-Dev-Pro Deep Space Gravity</title>
-  <desc id="gravityDesc">18 stars, 5 followers, 12 repositories, 12 days in a row.</desc>
+  <desc id="gravityDesc">18 stars, 5 followers, 13 repositories, 12 days in a row.</desc>
   <defs>
     <clipPath id="clipAC"><rect width="960" height="270" rx="18"/></clipPath>
     <linearGradient id="bgAC" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -131,7 +131,7 @@
       <circle cx="664" cy="112" r="30" fill="url(#pg2)"/>
       <circle cx="664" cy="112" r="5.5" fill="#fff7ed"/>
       <path d="M 664.00 96.00 Q 666.88 109.12 680.00 112.00 Q 666.88 114.88 664.00 128.00 Q 661.12 114.88 648.00 112.00 Q 661.12 109.12 664.00 96.00 Z" fill="#fff7ed" opacity="0.88"/>
-      <text x="664" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="27" font-weight="800" fill="#f8fafc">12</text>
+      <text x="664" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="27" font-weight="800" fill="#f8fafc">13</text>
       <text x="664" y="203" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13" fill="#8899be">repositories</text>
     </g>
     <g>

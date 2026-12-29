@@ -1,24 +1,24 @@
 <div align="center">
 
 <a href="https://github.com/Afraz-Dev-Pro?tab=repositories">
-  <img src="./assets/repo-galaxy-d36031cb.svg" alt="Afraz-Dev-Pro Repo Galaxy — 18 stars across 12 repositories and 4,364 contributions" width="100%" />
+  <img src="./assets/repo-galaxy-8d062b74.svg" alt="Afraz-Dev-Pro Repo Galaxy — 18 stars across 13 repositories and 4,370 contributions" width="100%" />
 </a>
 
 <br />
 
 <a href="https://github.com/Afraz-Dev-Pro">
-  <img src="./assets/constellation-cosmos-7ebdd273.svg" alt="Afraz-Dev-Pro Constellation Cosmos — 4,364 contribution stars" width="100%" />
+  <img src="./assets/constellation-cosmos-d5e2e3b7.svg" alt="Afraz-Dev-Pro Constellation Cosmos — 4,370 contribution stars" width="100%" />
 </a>
 
 <br />
 
 <a href="https://github.com/Afraz-Dev-Pro">
-  <img src="./assets/deep-space-gravity-45597e6a.svg" alt="Afraz-Dev-Pro Deep Space Gravity — 18 stars, 5 followers, 12 repositories, 12-day streak" width="100%" />
+  <img src="./assets/deep-space-gravity-c68afabf.svg" alt="Afraz-Dev-Pro Deep Space Gravity — 18 stars, 5 followers, 13 repositories, 12-day streak" width="100%" />
 </a>
 
 <br />
 <br />
 
-**12** public repositories · **18** stars · **4,364** contributions in the last year · **12-day** longest streak · **5** followers
+**13** public repositories · **18** stars · **4,370** contributions in the last year · **12-day** longest streak · **5** followers
 
 </div>
