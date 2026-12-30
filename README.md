@@ -1,13 +1,13 @@
 <div align="center">
 
 <a href="https://github.com/Afraz-Dev-Pro?tab=repositories">
-  <img src="./assets/repo-galaxy-93e35110.svg" alt="Afraz-Dev-Pro Repo Galaxy — 18 stars across 13 repositories and 8,264 contributions" width="100%" />
+  <img src="./assets/repo-galaxy-f62bcc28.svg" alt="Afraz-Dev-Pro Repo Galaxy — 18 stars across 13 repositories and 8,331 contributions" width="100%" />
 </a>
 
 <br />
 
 <a href="https://github.com/Afraz-Dev-Pro">
-  <img src="./assets/constellation-cosmos-19e17cfa.svg" alt="Afraz-Dev-Pro Constellation Cosmos — 8,264 contribution stars" width="100%" />
+  <img src="./assets/constellation-cosmos-52c75081.svg" alt="Afraz-Dev-Pro Constellation Cosmos — 8,331 contribution stars" width="100%" />
 </a>
 
 <br />
@@ -19,6 +19,6 @@
 <br />
 <br />
 
-**13** public repositories · **18** stars · **8,264** contributions in the last year · **12-day** longest streak · **5** followers
+**13** public repositories · **18** stars · **8,331** contributions in the last year · **12-day** longest streak · **5** followers
 
 </div>
