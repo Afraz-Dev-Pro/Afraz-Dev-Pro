@@ -4,7 +4,7 @@
   "tagline": "Frontend or full-stack engineer",
   "totalStars": 18,
   "totalRepos": 13,
-  "contributionsLastYear": 8340,
+  "contributionsLastYear": 10343,
   "longestStreakDays": 12,
   "followers": 5,
   "arms": [
@@ -15,7 +15,7 @@
     },
     {
       "name": "JavaScript",
-      "percent": 23,
+      "percent": 22,
       "color": "#eab308"
     },
     {
@@ -152,10 +152,6 @@
   "calendar": {
     "months": [
       {
-        "name": "JAN",
-        "count": 0
-      },
-      {
         "name": "FEB",
         "count": 0
       },
@@ -197,7 +193,11 @@
       },
       {
         "name": "DEC",
-        "count": 7921
+        "count": 8923
+      },
+      {
+        "name": "JAN",
+        "count": 1001
       }
     ],
     "activeDays": [
@@ -438,10 +438,16 @@
       {
         "week": 52,
         "day": 4,
-        "count": 8,
+        "count": 1010,
+        "inStreak": false
+      },
+      {
+        "week": 52,
+        "day": 5,
+        "count": 1001,
         "inStreak": false
       }
     ],
-    "activeNights": 40
+    "activeNights": 41
   }
 }
