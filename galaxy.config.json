@@ -4,23 +4,23 @@
   "tagline": "Frontend or full-stack engineer",
   "totalStars": 18,
   "totalRepos": 13,
-  "contributionsLastYear": 10385,
+  "contributionsLastYear": 10387,
   "longestStreakDays": 12,
   "followers": 5,
   "arms": [
     {
       "name": "TypeScript",
-      "percent": 58,
+      "percent": 59,
       "color": "#3b82f6"
     },
     {
       "name": "JavaScript",
-      "percent": 22,
+      "percent": 21,
       "color": "#eab308"
     },
     {
       "name": "Kotlin",
-      "percent": 14,
+      "percent": 13,
       "color": "#a855f7"
     },
     {
@@ -197,7 +197,7 @@
       },
       {
         "name": "JAN",
-        "count": 1026
+        "count": 1028
       }
     ],
     "activeDays": [
@@ -446,8 +446,14 @@
         "day": 5,
         "count": 1026,
         "inStreak": false
+      },
+      {
+        "week": 52,
+        "day": 6,
+        "count": 2,
+        "inStreak": false
       }
     ],
-    "activeNights": 41
+    "activeNights": 42
   }
 }
